@@ -124,7 +124,7 @@ def risk_editor():
     parts.append(select_field('monthStatus', '月亏15%谨慎状态', [('', '待核'), ('clear', '未达15%'), ('caution', '已达15%，谨慎降档')]))
     for key, label in [('accountStatus', '账户15%独立红线'), ('retreatStatus', '退潮15%独立红线')]:
         parts.append(select_field(key, label, [('', '待核'), ('clear', '已核未触发'), ('hit', '已触发，新增预算0')]))
-    parts.append('<label>扣除已有占用及其他约束后的新增总上限（%）<input inputmode="decimal" data-preflight-field="stricterCap"></label>')
+    parts.append('<label>扣除已有持仓/已占用风险后的可新增总上限（%）<input inputmode="decimal" data-preflight-field="stricterCap"></label>')
     parts.append(select_field('stricterStatus', '更严风控与总预算核验', [('', '待核'), ('reviewed', '已核验全部更严限制')]))
     parts.append('<label class="preflight-span-full">月度、账户、退潮及更严限仓依据<textarea rows="3" data-preflight-field="riskBasis"></textarea></label></div>')
     return ''.join(parts)
@@ -133,7 +133,7 @@ def risk_editor():
 def exception_editor():
     return ('<section class="preflight-exception-grid"><h4>冰点转暖 · 受控例外</h4>'
         '<p>常规预算锁定不等于例外已获准。盘前记录冻结名单与额度，盘中逐项核验；全部例外合计不超过20%，已有占用与更严上限优先。</p>'
-        '<label class="preflight-span-full">盘前强信号定义、失效条件与允许模式<textarea rows="3" data-preflight-field="exceptionDefinition"></textarea></label>'
+        '<label class="preflight-span-full">盘前强信号定义、失效条件与允许模式（不能只填标的名）<textarea rows="3" data-preflight-field="exceptionDefinition"></textarea></label>'
         '<div class="preflight-risk-grid preflight-span-full" data-exception-roster></div>'
         '<button type="button" data-exception-prepare>记录盘前定义与额度</button><p data-exception-record>尚无盘前记录；不得盘中补造。</p>'
         '<input type="hidden" data-preflight-field="exceptionRecord"><input type="hidden" data-preflight-field="exceptionSignalDate"><input type="hidden" data-preflight-field="exceptionSignalConfirmedAt"><input type="hidden" data-preflight-field="exceptionStrictConfirmedAt">'
