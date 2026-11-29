@@ -1,0 +1,689 @@
+<!--
+Canonical operation-plan module template for everyday-stocks-doc-review.
+Replace placeholders before inserting:
+  {{MODULE_NUMBER}} -> e.g. 十五
+  {{DATE_ISO}} -> e.g. 2026-06-05
+  {{PLAN_DEFAULTS_JSON}} -> HTML-escaped JSON array of rows
+  {{HOLDING_DEFAULTS_JSON}} -> HTML-escaped JSON array of current-holding rows
+  {{KISS_OPERATION_HTML}} -> three-section KISS operation/emotion HTML
+-->
+<style data-operation-plan-template-style="">
+.plan-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.plan-toolbar button,.plan-row-delete,.plan-row-save{border:0;border-radius:999px;padding:9px 13px;background:#0d9275;color:#fff;font-weight:900;cursor:pointer}
+.plan-toolbar button:nth-child(3){background:#1b7cb3}
+.plan-toolbar button:nth-child(4),.plan-row-delete{background:#f0f5f2;color:#18443c;border:1px solid var(--line)}
+.plan-save-status{margin-left:auto;color:var(--muted);font-size:12px}
+.plan-table-wrap{overflow-x:visible;border:1px solid var(--line);border-radius:var(--r3);background:#fff}
+.plan-table{width:100%;border-collapse:collapse;min-width:0;table-layout:fixed}
+.plan-table th,.plan-table td{padding:8px 8px;border-bottom:1px solid rgba(20,74,66,.1);border-right:1px solid rgba(20,74,66,.08);vertical-align:top;text-align:left;font-size:12px;line-height:1.42;word-break:break-word;overflow-wrap:anywhere}
+.plan-table th{position:sticky;top:0;background:#e9f7f1;color:#0a6259;font-weight:900;z-index:1}
+.plan-table th:nth-child(1),.plan-table td:nth-child(1){width:7%}
+.plan-table th:nth-child(2),.plan-table td:nth-child(2){width:12%}
+.plan-table th:nth-child(3),.plan-table td:nth-child(3){width:11%}
+.plan-table th:nth-child(4),.plan-table td:nth-child(4){width:13%}
+.plan-table th:nth-child(5),.plan-table td:nth-child(5){width:18%}
+.plan-table th:nth-child(6),.plan-table td:nth-child(6){width:18%}
+.plan-table th:nth-child(7),.plan-table td:nth-child(7){width:9%}
+.plan-table th:nth-child(8),.plan-table td:nth-child(8){width:7%}
+.plan-table th:nth-child(9),.plan-table td:nth-child(9){width:5%;text-align:center}
+.plan-table td[contenteditable="true"]{outline:0;background:rgba(255,255,255,.96);cursor:text;border-radius:8px}
+.plan-table td[contenteditable="true"]:hover{background:#f4fbf8;box-shadow:inset 0 0 0 1px rgba(13,146,117,.16)}
+.plan-table td[contenteditable="true"]:focus{background:#fff9df;box-shadow:inset 0 0 0 2px rgba(13,146,117,.26)}
+.multi-select-cell{min-width:0}
+.multi-select-control{display:flex;flex-wrap:wrap;gap:4px}
+.multi-chip{border:1px solid rgba(13,146,117,.24);border-radius:999px;padding:4px 7px;background:#f4fbf8;color:#0b6760;font-size:11px;line-height:1.15;font-weight:800;cursor:pointer}
+.multi-chip.is-selected{background:#0d9275;color:#fff;border-color:#0d9275}
+.multi-add{display:flex;gap:4px;margin-top:6px}
+.multi-add input{width:70px;min-width:0;border:1px solid var(--line);border-radius:999px;padding:5px 7px;color:#18443c;background:#fff;font-size:11px}
+.multi-add button{border:1px solid var(--line);border-radius:999px;padding:5px 7px;background:#f0f5f2;color:#18443c;font-size:11px;font-weight:900;cursor:pointer}
+.plan-row-actions{display:flex;flex-direction:column;gap:5px;align-items:stretch}
+.plan-row-save,.plan-row-delete{padding:6px 7px;border-radius:10px;font-size:11px}
+.plan-row-save{background:#0d9275;color:#fff}
+.plan-row-save:hover,.plan-row-delete:hover{filter:brightness(.97)}
+.holding-plan-editor{margin-top:18px}
+.holding-table-wrap{overflow-x:visible;border:1px solid var(--line);border-radius:var(--r3);background:#fff}
+.holding-table{width:100%;border-collapse:collapse;min-width:0;table-layout:fixed}
+.holding-table th,.holding-table td{padding:7px 7px;border-bottom:1px solid rgba(20,74,66,.1);border-right:1px solid rgba(20,74,66,.08);vertical-align:top;text-align:left;font-size:11.5px;line-height:1.38;word-break:break-word;overflow-wrap:anywhere}
+.holding-table th{position:sticky;top:0;background:#edf8f3;color:#0a6259;font-weight:900;z-index:1}
+.holding-table th:nth-child(1),.holding-table td:nth-child(1){width:6%}
+.holding-table th:nth-child(2),.holding-table td:nth-child(2){width:7%}
+.holding-table th:nth-child(3),.holding-table td:nth-child(3){width:6%}
+.holding-table th:nth-child(4),.holding-table td:nth-child(4){width:7%}
+.holding-table th:nth-child(5),.holding-table td:nth-child(5){width:6%}
+.holding-table th:nth-child(6),.holding-table td:nth-child(6){width:7%}
+.holding-table th:nth-child(7),.holding-table td:nth-child(7){width:8%}
+.holding-table th:nth-child(8),.holding-table td:nth-child(8){width:8%}
+.holding-table th:nth-child(9),.holding-table td:nth-child(9){width:9%}
+.holding-table th:nth-child(10),.holding-table td:nth-child(10){width:8%}
+.holding-table th:nth-child(11),.holding-table td:nth-child(11){width:8%}
+.holding-table th:nth-child(12),.holding-table td:nth-child(12){width:9%}
+.holding-table th:nth-child(13),.holding-table td:nth-child(13){width:11%;text-align:center}
+.holding-table td[contenteditable="true"]{outline:0;background:rgba(255,255,255,.96);cursor:text;border-radius:8px}
+.holding-table td[contenteditable="true"]:hover{background:#f4fbf8;box-shadow:inset 0 0 0 1px rgba(13,146,117,.16)}
+.holding-table td[contenteditable="true"]:focus{background:#fff9df;box-shadow:inset 0 0 0 2px rgba(13,146,117,.26)}
+@media (max-width:1180px){.plan-table-wrap{overflow-x:auto}.plan-table{min-width:1080px}}
+@media (max-width:1180px){.holding-table-wrap{overflow-x:auto}.holding-table{min-width:1480px}}
+</style>
+<section class="section-card plan-section" id="operation-plan">
+<div class="section-kicker">Plan Before Trade</div>
+<h2 class="chapter-title">{{MODULE_NUMBER}}、今日操作计划</h2>
+<p class="body-line">这一模块延续固定复盘结构：先复盘过程，再写书面计划，最后落到可编辑交易表。</p>
+<h3 class="subchapter-title">操作与情绪复盘（KISS模型）</h3>
+<div data-kiss-three-section="" id="personal-operation-emotion">
+    {{KISS_OPERATION_HTML}}
+  </div>
+<h3 class="subchapter-title">正确复盘重点</h3>
+<p class="body-line tone-action">复盘不是证明今天赚了还是亏了，而是复盘自己的决策过程：一笔交易从决定进场到决定离场，中间到底做了哪些动作。</p>
+<p class="body-line tone-action">准备动手之前，必须写清楚具体信号。信号越具体，盘中越不容易临时找理由。</p>
+<p class="body-line tone-risk">每个信号都要标记来源：这是系统里提前规定好的条件，还是盘中临场决定的理由。临场理由必须单独标记，防止把临场冲动包装成系统交易。</p>
+<section aria-labelledby="plan-preconditions-title" class="plan-preconditions" data-plan-preconditions="v2" data-storage-key="a-share-plan-preconditions-{{DATE_ISO}}-v1" id="plan-preconditions"><div class="precondition-heading"><h3 class="subchapter-title" id="plan-preconditions-title">书面计划前置判断 · 天时与地利</h3><span aria-live="polite" data-precondition-save-status="" role="status">待记录</span></div><div class="plan-preconditions-grid"><article data-plan-precondition-group="weather"><header><h4>天时 · 市场允许做什么</h4><fieldset class="precondition-strength"><legend>天时强弱</legend><label><input data-precondition-field="weather-strength" name="precondition-weather-strength" type="radio" value="强天时"/><span>强天时</span></label><label><input data-precondition-field="weather-strength" name="precondition-weather-strength" type="radio" value="中天时"/><span>中天时</span></label><label><input data-precondition-field="weather-strength" name="precondition-weather-strength" type="radio" value="弱天时"/><span>弱天时</span></label><label><input checked="" data-precondition-field="weather-strength" name="precondition-weather-strength" type="radio" value=""/><span>待判</span></label></fieldset></header><div class="precondition-summary"><h5>问：现在的市场，允许我做什么？</h5><div class="precondition-answer-fields"><label for="precondition-weather-answer">答 · 我的判断</label><textarea aria-label="天时 · 市场允许做什么 · 答 · 我的判断" data-precondition-field="weather-answer" id="precondition-weather-answer" rows="2"></textarea><label for="precondition-weather-basis">依据 / 我的思考</label><textarea aria-label="天时 · 市场允许做什么 · 依据 / 我的思考" data-precondition-field="weather-basis" id="precondition-weather-basis" rows="2"></textarea></div></div><div class="precondition-question-list"><details class="precondition-question" data-plan-precondition="weather-1"><summary><span class="precondition-number">01</span><span><strong>赚钱效应 · 最重要</strong><span class="precondition-question-text">问：钱在哪里赚？哪种模式持续有正反馈？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-weather-1-answer">答 · 我的判断</label><textarea aria-label="赚钱效应 · 最重要 · 答 · 我的判断" data-precondition-field="weather-1-answer" id="precondition-weather-1-answer" rows="2"></textarea><label for="precondition-weather-1-basis">依据 / 我的思考</label><textarea aria-label="赚钱效应 · 最重要 · 依据 / 我的思考" data-precondition-field="weather-1-basis" id="precondition-weather-1-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>钱在哪里赚、哪种模式有持续正反馈？先选市场实际奖励的打法。</p></details></details><details class="precondition-question" data-plan-precondition="weather-2"><summary><span class="precondition-number">02</span><span><strong>情绪周期 · 次重要</strong><span class="precondition-question-text">问：现在是冰点、修复、主升、分歧还是退潮？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-weather-2-answer">答 · 我的判断</label><textarea aria-label="情绪周期 · 次重要 · 答 · 我的判断" data-precondition-field="weather-2-answer" id="precondition-weather-2-answer" rows="2"></textarea><label for="precondition-weather-2-basis">依据 / 我的思考</label><textarea aria-label="情绪周期 · 次重要 · 依据 / 我的思考" data-precondition-field="weather-2-basis" id="precondition-weather-2-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>确认冰点、修复、主升、分歧或退潮，并区分新旧周期，不能把单日修复当作主升确认。</p></details></details><details class="precondition-question" data-plan-precondition="weather-3"><summary><span class="precondition-number">03</span><span><strong>亏钱效应</strong><span class="precondition-question-text">问：亏损集中在哪里？负反馈有没有扩散？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-weather-3-answer">答 · 我的判断</label><textarea aria-label="亏钱效应 · 答 · 我的判断" data-precondition-field="weather-3-answer" id="precondition-weather-3-answer" rows="2"></textarea><label for="precondition-weather-3-basis">依据 / 我的思考</label><textarea aria-label="亏钱效应 · 依据 / 我的思考" data-precondition-field="weather-3-basis" id="precondition-weather-3-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>辨认亏损集中在哪些题材、身位和模式，检查极端负反馈是否扩散。</p></details></details><details class="precondition-question" data-plan-precondition="weather-4"><summary><span class="precondition-number">04</span><span><strong>监管压力</strong><span class="precondition-question-text">问：核心面临哪些监管压力？公告核实了吗？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-weather-4-answer">答 · 我的判断</label><textarea aria-label="监管压力 · 答 · 我的判断" data-precondition-field="weather-4-answer" id="precondition-weather-4-answer" rows="2"></textarea><label for="precondition-weather-4-basis">依据 / 我的思考</label><textarea aria-label="监管压力 · 依据 / 我的思考" data-precondition-field="weather-4-basis" id="precondition-weather-4-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>核验公告、异动距离和监管状态；不把经验节点当作固定监管规则。</p></details></details><details class="precondition-question" data-plan-precondition="weather-5"><summary><span class="precondition-number">05</span><span><strong>连板高度限制</strong><span class="precondition-question-text">问：连板空间在哪里受压？晋级与淘汰反馈怎样？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-weather-5-answer">答 · 我的判断</label><textarea aria-label="连板高度限制 · 答 · 我的判断" data-precondition-field="weather-5-answer" id="precondition-weather-5-answer" rows="2"></textarea><label for="precondition-weather-5-basis">依据 / 我的思考</label><textarea aria-label="连板高度限制 · 依据 / 我的思考" data-precondition-field="weather-5-basis" id="precondition-weather-5-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>看实际空间压制、同身位竞争和晋级反馈，不只看最高板数字。</p></details></details><details class="precondition-question" data-plan-precondition="weather-6"><summary><span class="precondition-number">06</span><span><strong>市场主导风格</strong><span class="precondition-question-text">问：市场现在奖励接力、趋势、抱团还是高低切？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-weather-6-answer">答 · 我的判断</label><textarea aria-label="市场主导风格 · 答 · 我的判断" data-precondition-field="weather-6-answer" id="precondition-weather-6-answer" rows="2"></textarea><label for="precondition-weather-6-basis">依据 / 我的思考</label><textarea aria-label="市场主导风格 · 依据 / 我的思考" data-precondition-field="weather-6-basis" id="precondition-weather-6-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>分清短线情绪、机构趋势、容量趋势、抱团、高低切与混沌轮动。</p></details></details><details class="precondition-question" data-plan-precondition="weather-7"><summary><span class="precondition-number">07</span><span><strong>短线炒作情绪</strong><span class="precondition-question-text">问：接力、炸板与断板反馈，允许我参与还是等待？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-weather-7-answer">答 · 我的判断</label><textarea aria-label="短线炒作情绪 · 答 · 我的判断" data-precondition-field="weather-7-answer" id="precondition-weather-7-answer" rows="2"></textarea><label for="precondition-weather-7-basis">依据 / 我的思考</label><textarea aria-label="短线炒作情绪 · 依据 / 我的思考" data-precondition-field="weather-7-basis" id="precondition-weather-7-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>结合接力生态、炸板与断板反馈、封板质量，决定参与还是等待。</p></details></details></div></article><article data-plan-precondition-group="theme"><header><h4>地利 · 哪个题材更有预期</h4><fieldset class="precondition-strength"><legend>地利强弱</legend><label><input data-precondition-field="theme-strength" name="precondition-theme-strength" type="radio" value="强地利"/><span>强地利</span></label><label><input data-precondition-field="theme-strength" name="precondition-theme-strength" type="radio" value="弱地利"/><span>弱地利</span></label><label><input checked="" data-precondition-field="theme-strength" name="precondition-theme-strength" type="radio" value=""/><span>待判</span></label></fieldset></header><div class="precondition-scope"><label for="precondition-theme-scope">题材范围</label><input data-precondition-field="theme-scope" id="precondition-theme-scope" value=""/></div><div class="precondition-summary"><h5>问：哪个题材更有预期，凭什么？</h5><div class="precondition-answer-fields"><label for="precondition-theme-answer">答 · 我的判断</label><textarea aria-label="地利 · 哪个题材更有预期 · 答 · 我的判断" data-precondition-field="theme-answer" id="precondition-theme-answer" rows="2"></textarea><label for="precondition-theme-basis">依据 / 我的思考</label><textarea aria-label="地利 · 哪个题材更有预期 · 依据 / 我的思考" data-precondition-field="theme-basis" id="precondition-theme-basis" rows="2"></textarea></div></div><div class="precondition-question-list"><details class="precondition-question" data-plan-precondition="theme-1"><summary><span class="precondition-number">01</span><span><strong>题材强度</strong><span class="precondition-question-text">问：前排、容量中军、后排和梯队是否一起走强？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-theme-1-answer">答 · 我的判断</label><textarea aria-label="题材强度 · 答 · 我的判断" data-precondition-field="theme-1-answer" id="precondition-theme-1-answer" rows="2"></textarea><label for="precondition-theme-1-basis">依据 / 我的思考</label><textarea aria-label="题材强度 · 依据 / 我的思考" data-precondition-field="theme-1-basis" id="precondition-theme-1-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>同时看前排主动性、后排扩散、容量与高中低梯队，避免单票强等同板块强。</p></details></details><details class="precondition-question" data-plan-precondition="theme-2"><summary><span class="precondition-number">02</span><span><strong>题材预期</strong><span class="precondition-question-text">问：这个题材明天有什么预期？什么信号会证伪？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-theme-2-answer">答 · 我的判断</label><textarea aria-label="题材预期 · 答 · 我的判断" data-precondition-field="theme-2-answer" id="precondition-theme-2-answer" rows="2"></textarea><label for="precondition-theme-2-basis">依据 / 我的思考</label><textarea aria-label="题材预期 · 依据 / 我的思考" data-precondition-field="theme-2-basis" id="precondition-theme-2-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>写清次日预期、催化与验证条件，也写清什么表现会推翻预期。</p></details></details><details class="precondition-question" data-plan-precondition="theme-3"><summary><span class="precondition-number">03</span><span><strong>持续性与节奏</strong><span class="precondition-question-text">问：题材处于什么节奏？回流能否延续？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-theme-3-answer">答 · 我的判断</label><textarea aria-label="持续性与节奏 · 答 · 我的判断" data-precondition-field="theme-3-answer" id="precondition-theme-3-answer" rows="2"></textarea><label for="precondition-theme-3-basis">依据 / 我的思考</label><textarea aria-label="持续性与节奏 · 依据 / 我的思考" data-precondition-field="theme-3-basis" id="precondition-theme-3-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>核验回流、分歧与高潮是否连续，前后排是否同步；检查整体证伪与个股分歧的区别。</p></details></details><details class="precondition-question" data-plan-precondition="theme-4"><summary><span class="precondition-number">04</span><span><strong>题材阶段</strong><span class="precondition-question-text">问：新旧题材、总龙与补涨分别处于哪个阶段？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-theme-4-answer">答 · 我的判断</label><textarea aria-label="题材阶段 · 答 · 我的判断" data-precondition-field="theme-4-answer" id="precondition-theme-4-answer" rows="2"></textarea><label for="precondition-theme-4-basis">依据 / 我的思考</label><textarea aria-label="题材阶段 · 依据 / 我的思考" data-precondition-field="theme-4-basis" id="precondition-theme-4-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>分别标注新题材、旧题材、总龙与补涨的阶段，再选择匹配打法。</p></details></details><details class="precondition-question" data-plan-precondition="theme-5"><summary><span class="precondition-number">05</span><span><strong>市场情绪锚 · 阵眼</strong><span class="precondition-question-text">问：谁是市场阵眼？它与板块共振还是独立运行？</span></span><span class="precondition-answer-status" data-answer-status="">待回答</span></summary><div class="precondition-answer-fields"><label for="precondition-theme-5-answer">答 · 我的判断</label><textarea aria-label="市场情绪锚 · 阵眼 · 答 · 我的判断" data-precondition-field="theme-5-answer" id="precondition-theme-5-answer" rows="2"></textarea><label for="precondition-theme-5-basis">依据 / 我的思考</label><textarea aria-label="市场情绪锚 · 阵眼 · 依据 / 我的思考" data-precondition-field="theme-5-basis" id="precondition-theme-5-basis" rows="2"></textarea></div><details class="precondition-guide"><summary>判断要点</summary><p>找整个市场的情绪核心，并区分板块核心与可能脱离板块的独立情绪锚；独立性须用实际走势验证。</p></details></details></div></article></div><p class="plan-preconditions-rule">先确认天时允许的模式，再确认题材预期与阶段，最后回答计划三问。强弱天时决定仓位上限；关键信息待核或没有熟悉模式内买点，就等待。</p><script data-precondition-defaults="" type="application/json">{}</script></section><h3 class="subchapter-title">书面计划三问</h3>
+<div class="item-card"><span class="item-index">1</span><p>我在什么条件下进场？必须写成可以盘中验证的信号。</p></div>
+<div class="item-card"><span class="item-index">2</span><p>对了怎么办？错了怎么办？上涨后的加减仓、回落后的处理、弱于预期后的离场，都要提前有一句话预案。</p></div>
+<div class="item-card"><span class="item-index">3</span><p>我这笔最多亏多少？进场前先确定最大亏损，不允许进场后临时扩大亏损。</p></div>
+<h3 class="subchapter-title">可编辑交易计划表</h3>
+<section class="plan-editor" data-operation-plan="" data-plan-cache-sanitizer="v1" data-plan-framework="2026-10-05" data-plan-rhythm="v2">
+<div class="plan-toolbar">
+<button data-add-row="目前持仓票" type="button">新增持仓票</button>
+<button data-add-row="计划内票" type="button">新增计划内票</button>
+<button data-export-plan="" type="button">导出CSV</button>
+<button data-reset-plan="" type="button">恢复默认</button>
+<span class="plan-save-status" data-save-status="">本地已保存</span>
+</div>
+<div class="plan-table-wrap"><table class="plan-table">
+<thead><tr><th scope="col">题材</th><th scope="col">阶段</th><th scope="col">个股</th><th scope="col">地位</th><th scope="col">模式</th><th scope="col">仓位（强天时还是弱天时）</th><th scope="col">买点（择日和分时）</th><th scope="col">卖点（择日和分时）</th><th scope="col">策略 / 备注</th><th scope="col">操作</th></tr></thead>
+<tbody data-plan-body=""></tbody>
+</table></div>
+</section>
+<h3 class="subchapter-title">持仓处理计划表</h3>
+<section class="holding-plan-editor" data-holding-plan="">
+<div class="plan-toolbar">
+<button data-add-holding-row="" type="button">新增持仓处理</button>
+<button data-export-holding="" type="button">导出CSV</button>
+<button data-reset-holding="" type="button">恢复默认</button>
+<span class="plan-save-status" data-holding-save-status="">本地已保存</span>
+</div>
+<div class="holding-table-wrap"><table class="holding-table">
+<thead><tr><th>题材</th><th>标的</th><th>仓位比例</th><th>预期定位</th><th>当日涨幅</th><th>封板状态</th><th>隔日开盘预期</th><th>隔日分时预期</th><th>隔日操作策略</th><th>当日题材情况</th><th>隔日题材预期</th><th>止损条件</th><th>操作</th></tr></thead>
+<tbody data-holding-plan-body=""></tbody>
+</table></div>
+</section>
+<h3 class="subchapter-title">今日执行模板</h3>
+<p class="body-line tone-action">进场条件：只有当计划内信号出现时才动手；信号没有出现，只观察，不把盘中波动解释成机会。</p>
+<p class="body-line tone-action">做对后的处理：按预案看承接、看主动性、看板块回流强度；符合继续持有条件才拿，不符合就减仓或止盈。</p>
+<p class="body-line tone-risk">做错后的处理：触发止损就执行，不下移止损，不用“再等等”替代规则。</p>
+<p class="body-line tone-risk">最大亏损：每一笔先写最大亏损，再写收益想象。没有最大亏损边界的交易，不开仓。</p>
+<script data-plan-defaults="" type="application/json">{{PLAN_DEFAULTS_JSON}}</script>
+<script data-holding-defaults="" type="application/json">{{HOLDING_DEFAULTS_JSON}}</script>
+</section>
+<script data-operation-plan-template-script="">
+(function(){
+  const root = document.querySelector('[data-operation-plan]');
+  // NAV_STORAGE_GUARD_V2
+  if(!root) return;
+  const holdingRoot = document.querySelector('[data-holding-plan]');
+  const defaultsNode = document.querySelector('[data-plan-defaults]');
+  const holdingDefaultsNode = document.querySelector('[data-holding-defaults]');
+  const storageKey = 'a-share-operation-plan-{{DATE_ISO}}-v2';
+  const legacyKey = 'a-share-operation-plan-{{DATE_ISO}}-v1';
+  const optionsKey = storageKey + '-options';
+  const holdingStorageKey = 'a-share-holding-plan-{{DATE_ISO}}-v1';
+  const optionDefaults = {
+    position: ['接力套利','龙头预备','观察试错'],
+    nextStrategy: ['冲高兑现套利','龙头核心做T或格局','走弱止损']
+  };
+  const decodeJsonText = text => String(text || '')
+    .replace(/&quot;/g, '"')
+    .replace(/&#34;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&apos;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&');
+  const parseDataJson = (node, fallback) => {
+    const raw = node?.textContent || '';
+    if(!raw.trim()) return fallback;
+    for(const text of [raw, decodeJsonText(raw)]){
+      try { return JSON.parse(text); } catch(error) {}
+    }
+    return fallback;
+  };
+  const defaults = parseDataJson(defaultsNode, []);
+  const suppliedHoldingDefaults = parseDataJson(holdingDefaultsNode, []);
+  const body = root.querySelector('[data-plan-body]');
+  const status = root.querySelector('[data-save-status]');
+  const labels = {type:'类型',stock:'标的',position:'个股预期定位',nextStrategy:'隔日操作策略',entry:'什么条件进场',exit:'什么条件离场',maxLoss:'最多亏多少',note:'备注'};
+  const noteShortcuts = {
+    '唯一五板活口，总龙第一候选，下周一是确认日。':'五板总龙候选',
+    '分支情绪溢价票，不按主线总龙格局。':'分支套利',
+    '名称和持仓属性仍需盘前确认。':'名称待核',
+    '机器人只看三锚，不扩散。':'机器人三锚',
+    'MLCC穿越和高低切观察池。':'MLCC穿越',
+    '玻璃基板只看核心，不看后排。':'玻璃基板核心'
+  };
+  const esc = value => String(value ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+  const unique = values => Array.from(new Set(values.filter(Boolean)));
+  const safeLocalSet = (key, value) => {
+    try { localStorage.setItem(key, value); return true; } catch(error) { return false; }
+  };
+  const rowIndexFromButton = (button, dataName) => {
+    const raw = button?.dataset?.[dataName];
+    if(raw !== undefined && raw !== '') {
+      const parsed = Number(raw);
+      if(Number.isInteger(parsed) && parsed >= 0) return parsed;
+    }
+    const row = button?.closest('tr');
+    return row?.parentElement ? Array.from(row.parentElement.children).indexOf(row) : -1;
+  };
+  const normalizeSelection = value => Array.isArray(value) ? unique(value.map(item => String(item).trim())) : String(value || '').split(/[；;、,]/).map(item => item.trim()).filter(Boolean);
+  const isCorruptedPlaceholder = value => {
+    const text = String(value ?? '').trim();
+    return Boolean(text) && (text.includes('\uFFFD') || /^[?？\s]+$/.test(text));
+  };
+  const cleanText = (value, fallback = '') => isCorruptedPlaceholder(value) ? String(fallback ?? '') : String(value ?? '');
+  const PLAN_FRAMEWORK_V1 = true;
+  const planExtraFields = (row, fallback) => ({theme:cleanText(row?.theme ?? (fallback.stock && fallback.stock === row?.stock ? fallback.theme : '')), themeRhythm:cleanText(row?.themeRhythm ?? (fallback.stock && fallback.stock === row?.stock ? fallback.themeRhythm : '')), stage:cleanText(row?.stage ?? (fallback.stock && fallback.stock === row?.stock ? fallback.stage : '')), volumeRhythm:cleanText(row?.volumeRhythm ?? (fallback.stock && fallback.stock === row?.stock ? fallback.volumeRhythm : '')), mode:cleanText(row?.mode ?? (fallback.stock && fallback.stock === row?.stock ? fallback.mode : '')), boardPosition:cleanText(row?.boardPosition ?? (fallback.stock && fallback.stock === row?.stock ? fallback.boardPosition : '')), uniqueness:cleanText(row?.uniqueness ?? (fallback.stock && fallback.stock === row?.stock ? fallback.uniqueness : '')), weather:cleanText(row?.weather ?? (fallback.stock && fallback.stock === row?.stock ? fallback.weather : '')), budget:cleanText(row?.budget ?? (fallback.stock && fallback.stock === row?.stock ? fallback.budget : '')), entryDay:cleanText(row?.entryDay ?? (fallback.stock && fallback.stock === row?.stock ? fallback.entryDay : '')), exitDay:cleanText(row?.exitDay ?? (fallback.stock && fallback.stock === row?.stock ? fallback.exitDay : '')), failureAction:cleanText(row?.failureAction ?? (fallback.stock && fallback.stock === row?.stock ? fallback.failureAction : ''))});
+  const cleanSelection = (value, fallback = []) => {
+    const raw = normalizeSelection(value);
+    const hadCorruption = raw.some(item => isCorruptedPlaceholder(item));
+    const cleaned = raw.filter(item => !isCorruptedPlaceholder(item));
+    return hadCorruption && !cleaned.length ? normalizeSelection(fallback).filter(item => !isCorruptedPlaceholder(item)) : cleaned;
+  };
+  const normalizeRow = (row, index = 0) => {
+    const fallback = defaults.find(item => item.stock && item.stock === cleanText(row?.stock)) || defaults[index] || {};
+    return {...planExtraFields(row, fallback),type:cleanText(row?.type,fallback.type),stock:cleanText(row?.stock,fallback.stock),position:cleanSelection(row?.position,fallback.position),nextStrategy:cleanSelection(row?.nextStrategy,fallback.nextStrategy),entry:cleanText(row?.entry,fallback.entry),exit:cleanText(row?.exit,fallback.exit),maxLoss:cleanText(row?.maxLoss,fallback.maxLoss),note:noteShortcuts[cleanText(row?.note,fallback.note)]||cleanText(row?.note,fallback.note)};
+  };
+  const cloneDefaults = () => defaults.map(normalizeRow);
+  const holdingFields = ['theme','stock','positionSize','position','dayGain','limitStatus','nextOpen','nextIntraday','nextStrategy','themeToday','themeNext','stopLoss'];
+  const normalizeHoldingRow = row => ({
+    theme: row?.theme || '待填',
+    stock: row?.stock || '',
+    positionSize: row?.positionSize || '待填',
+    position: Array.isArray(row?.position) ? row.position.join('；') : (row?.position || '待填'),
+    dayGain: row?.dayGain || '待填',
+    limitStatus: row?.limitStatus || '待核',
+    nextOpen: row?.nextOpen || '待填',
+    nextIntraday: row?.nextIntraday || '待填',
+    nextStrategy: Array.isArray(row?.nextStrategy) ? row.nextStrategy.join('；') : (row?.nextStrategy || '待填'),
+    themeToday: row?.themeToday || '待填',
+    themeNext: row?.themeNext || '待填',
+    stopLoss: row?.stopLoss || row?.exit || row?.maxLoss || '待填'
+  });
+  const deriveHoldingDefaults = () => {
+    if(suppliedHoldingDefaults.length) return suppliedHoldingDefaults.map(normalizeHoldingRow);
+    return defaults
+      .map(normalizeRow)
+      .filter(row => row.type === '目前持仓票')
+      .map(row => normalizeHoldingRow({
+        stock: row.stock,
+        position: row.position.join('；') || '待填',
+        nextStrategy: row.nextStrategy.join('；') || '待填',
+        stopLoss: row.exit || row.maxLoss || '待填'
+      }));
+  };
+  let rows;
+  try { rows = JSON.parse(localStorage.getItem(storageKey) || localStorage.getItem(legacyKey) || 'null') || cloneDefaults(); } catch(error) { rows = cloneDefaults(); }
+  rows = rows.map(normalizeRow);
+  let options;
+  try { options = JSON.parse(localStorage.getItem(optionsKey) || 'null') || optionDefaults; } catch(error) { options = optionDefaults; }
+  options = {position:unique([...(optionDefaults.position||[]),...(options.position||[]),...rows.flatMap(row=>row.position||[])]).filter(item=>!isCorruptedPlaceholder(item)),nextStrategy:unique([...(optionDefaults.nextStrategy||[]),...(options.nextStrategy||[]),...rows.flatMap(row=>row.nextStrategy||[])]).filter(item=>!isCorruptedPlaceholder(item))};
+  const saveOptions = () => safeLocalSet(optionsKey, JSON.stringify(options));
+  const save = () => {
+    const ok = safeLocalSet(storageKey, JSON.stringify(rows));
+    if (!ok) window.dailyPreflight?.storageFailure();
+    saveOptions();
+    status.textContent = (ok ? '本地已保存 ' : '本地暂存失败 ') + new Date().toLocaleTimeString('zh-CN', {hour:'2-digit', minute:'2-digit'});
+  };
+  const planField = (row, index, label, field) => { if (field === 'budget') return window.dailyPreflight?.field(row,index,label,field) ?? "<span class=\"plan-field-label\">新增开仓预算</span><div class=\"plan-field-value\" data-field=\"budget\" aria-readonly=\"true\">待核</div>"; return `<span class="plan-field-label">${esc(label)}</span><div class="plan-field-value" contenteditable="true" role="textbox" aria-label="${esc(label)}" data-index="${index}" data-field="${field}">${esc(row[field])}</div>`; };
+  const groupCell = (row, index, aLabel, aField, bLabel, bField) => `<td>${planField(row,index,aLabel,aField)}${planField(row,index,bLabel,bField)}</td>`;
+  // PLAN_MODES_START
+  const PLAN_MODE_OPTIONS = ["唯一性中高位连板龙-龙头主升2", "进监管后反核龙头继续连板-龙头主升3", "低位接力-切换", "轮动题材市场情绪高标锚定-抱团情绪龙", "总龙趋势下补涨连板龙-补涨龙中位3板", "连板龙转趋势龙-龙头二波", "龙头反抽以及监管套利", "机构趋势", "补涨"];
+  const planModeSelector = (row, index) => {
+    const current = cleanText(row.mode);
+    const choices = [...PLAN_MODE_OPTIONS, ...(current && !PLAN_MODE_OPTIONS.includes(current) ? [current] : [])];
+    const items = choices.map(value => `<option value="${esc(value)}"${value === current ? ' selected' : ''}>${esc(value)}</option>`).join('');
+    return `<label class="plan-field-label" for="plan-mode-${index}">模式</label><select class="plan-mode-select" id="plan-mode-${index}" data-plan-mode data-index="${index}" aria-label="${esc(row.stock || '第' + (index + 1) + '行')}的交易模式" title="${esc(current || '选择交易模式')}"><option value=""${!current ? ' selected' : ''}>待选</option>${items}</select>`;
+  };
+  const modeCell = (markup, row, index) => markup.slice(0,-5) + planModeSelector(row,index) + '</td>';
+  root.addEventListener('change', event => {
+    const selector = event.target.closest('[data-plan-mode], [data-plan-stage], [data-plan-weather], [data-plan-role]');
+    if(!selector) return;
+    const index = Number(selector.dataset.index);
+    if(!Number.isInteger(index) || index < 0 || index >= rows.length) return;
+    if(selector.dataset.planRole !== undefined) {
+      const selected = new Set(normalizeSelection(rows[index].position));
+      const leaderTypes = PLAN_ROLE_GROUPS.find(group => group.options.includes('不是龙头'))?.options || [];
+      if(selector.checked && selector.value === '不是龙头') {
+        leaderTypes.filter(value => value !== '不是龙头').forEach(value => selected.delete(value));
+      } else if(selector.checked && leaderTypes.includes(selector.value)) {
+        selected.delete('不是龙头');
+      }
+      selector.checked ? selected.add(selector.value) : selected.delete(selector.value);
+      rows[index].position = Array.from(selected);
+      root.querySelectorAll('[data-plan-role]').forEach(choice => {
+        if(choice.dataset.index === selector.dataset.index) choice.checked = selected.has(choice.value);
+      });
+      save();
+      return;
+    }
+    rows[index][selector.dataset.planField || 'mode'] = selector.value;
+    window.dailyPreflight?.register(rows);
+    selector.title = selector.value || (selector.dataset.planField === 'stage' ? '选择阶段' : selector.dataset.planField === 'weather' ? '选择天时' : '选择交易模式');
+    save();
+  });
+  // PLAN_MODES_END
+  const renderTextCell = (row,index,field) => `<td class="editable-cell" contenteditable="true" data-index="${index}" data-field="${field}" title="点击直接修改">${esc(row[field])}</td>`;
+  const renderMultiCell = (row,index,field) => {
+    const selected = normalizeSelection(row[field]);
+    row[field] = selected;
+    const optionList = unique([...(options[field] || []), ...selected]);
+    const chips = optionList.map(option => {
+      const active = selected.includes(option);
+      return `<button class="multi-chip${active ? ' is-selected' : ''}" type="button" aria-pressed="${active}" title="点击改为该项；按 Ctrl/Command 点击追加或取消" data-index="${index}" data-multi-field="${field}" data-toggle-option="${esc(option)}">${esc(option)}</button>`;
+    }).join('');
+    return `<td class="multi-select-cell" data-multi-cell data-index="${index}" data-field="${field}"><div class="multi-select-control">${chips}</div><div class="multi-add"><input type="text" aria-label="${labels[field]}自定义选项" data-option-input placeholder="自定义选项"><button type="button" data-add-option>添加</button></div></td>`;
+  };
+  // PLAN_ORDER_START
+  const planCell = (row,index,label,field) => `<td>${planField(row,index,label,field)}</td>`;
+  const PLAN_STAGE_OPTIONS = ["主升1", "主升2", "主升3", "补涨", "总龙二波", "切换"];
+  const planStageSelector = (row,index) => {
+    const current = cleanText(row.stage);
+    const choices = [...PLAN_STAGE_OPTIONS, ...(current && !PLAN_STAGE_OPTIONS.includes(current) ? [current] : [])];
+    const items = choices.map(value => `<option value="${esc(value)}"${value === current ? ' selected' : ''}>${esc(value)}</option>`).join('');
+    return `<label class="plan-field-label" for="plan-stage-${index}">阶段</label><select class="plan-mode-select" id="plan-stage-${index}" data-plan-stage data-plan-field="stage" data-index="${index}" aria-label="${esc(row.stock || '第' + (index + 1) + '行')}的阶段" title="${esc(current || '选择阶段')}"><option value=""${!current ? ' selected' : ''}>待选</option>${items}</select>`;
+  };
+  const PLAN_WEATHER_OPTIONS = ["强天时", "中天时", "弱天时"];
+  const planWeatherSelector = (row,index) => {
+    const current = cleanText(row.weather);
+    const choices = [...PLAN_WEATHER_OPTIONS, ...(current && !PLAN_WEATHER_OPTIONS.includes(current) ? [current] : [])];
+    return `<label class="plan-field-label" for="plan-weather-${index}">天时</label><select class="plan-mode-select" id="plan-weather-${index}" data-plan-weather data-plan-field="weather" data-index="${index}" aria-label="天时"><option value=""${!current ? ' selected' : ''}>待选</option>${choices.map(value => `<option value="${esc(value)}"${value === current ? ' selected' : ''}>${esc(value)}</option>`).join('')}</select>`;
+  };
+  const PLAN_ROLE_GROUPS = [{"title": "龙头类型", "options": ["龙头", "连板龙", "伴生龙", "趋势龙", "补涨龙", "跟风龙", "不是龙头"]}, {"title": "梯队角色", "options": ["前排", "中军", "弹性", "情绪", "后排", "跟风", "补涨"]}];
+  const PLAN_ROLE_HINTS = {"不是龙头": "不认定为龙头；可继续标记前排、中军等梯队角色。", "中军": "大容量中军是否依然震荡向上？", "情绪": "高位是否有一字板顶住身位龙头以及板块情绪？", "后排": "是否有不断的后排来助攻前排？"};
+  const planStatusCell = (row,index) => {
+    const selected = normalizeSelection(row.position);
+    const known = PLAN_ROLE_GROUPS.flatMap(group => group.options);
+    const oldPositioning = ['接力套利','龙头预备','观察试错'];
+    const extra = unique([...(options.position || []), ...selected]).filter(value => !known.includes(value) && (!oldPositioning.includes(value) || selected.includes(value)));
+    const choice = (value, group) => `<label class="plan-role-choice" title="${esc(PLAN_ROLE_HINTS[value] || value)}"><input type="checkbox" data-plan-role data-index="${index}" value="${esc(value)}"${selected.includes(value) ? ' checked' : ''} aria-label="${esc((row.stock || '第' + (index + 1) + '行') + '的' + group + '：' + value)}"><span>${esc(value)}</span></label>`;
+    const groups = PLAN_ROLE_GROUPS.map(group => `<fieldset class="plan-role-group"><legend>${esc(group.title)}</legend><div class="plan-role-options">${group.options.map(value => choice(value,group.title)).join('')}</div></fieldset>`).join('');
+    const custom = extra.length ? `<details class="plan-role-extra"><summary>自定义 / 历史</summary><div class="plan-role-options">${extra.map(value => choice(value,'历史或自定义地位')).join('')}</div></details>` : '';
+    return `<td class="multi-select-cell plan-status-cell" data-multi-cell data-index="${index}" data-field="position">${groups}${custom}<div class="multi-add"><input type="text" aria-label="自定义地位" data-option-input placeholder="自定义地位"><button type="button" data-add-option>添加</button></div>${planField(row,index,'身位','boardPosition')}${planField(row,index,'唯一性','uniqueness')}</td>`;
+  };
+  const planStrategyCell = (row,index) => renderMultiCell(row,index,'nextStrategy').slice(0,-5) + planField(row,index,'备注','note') + '</td>';
+  // PLAN_ORDER_END
+  // PLAN_RHYTHM_START
+  const rhythmDefaults = defaults;
+  const rhythmDate = storageKey.match(/\d{4}-\d{2}-\d{2}/)?.[0];
+  const rhythmNumber = value => typeof value === 'number' && Number.isFinite(value) && value >= 0;
+  const rhythmAmount = value => value >= 10000 ? (value / 10000).toFixed(2) + '万手' : value.toLocaleString('zh-CN') + '手';
+  const rhythmLink = (url,label) => typeof url === 'string' && url.startsWith('https://') ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a>` : esc(label + '待核');
+  const planRhythmEvidence = row => {
+    const fact = rhythmDefaults.find(item => cleanText(item.stock) === cleanText(row.stock) && (!cleanText(row.theme) || cleanText(item.theme) === cleanText(row.theme)))?.rhythmEvidence;
+    return fact && rhythmDate && fact.date === rhythmDate && fact.stock === row.stock && (!cleanText(row.theme) || fact.theme === row.theme) && fact.unit === '手' ? fact : null;
+  };
+  const planRhythmCsv = row => {
+    const days = planRhythmEvidence(row)?.days || [];
+    return ['limitUpCount','volume'].map(field => days.map(day => `${day.date}: ${rhythmNumber(day[field]) ? day[field] : '待核'}`).join(' / '));
+  };
+  const planRhythmFacts = row => {
+    const fact = planRhythmEvidence(row);
+    const identity = `<strong>${esc(row.theme || (fact ? '数据题材：' + fact.theme : '题材待填'))}</strong><span aria-hidden="true"> ↔ </span><strong>${esc(row.stock || '个股待填')}</strong>`;
+    if(!fact) return `<div class="plan-rhythm-heading">${identity}</div><p class="plan-rhythm-gap">涨停数 / 成交量待核</p>`;
+    const days = (fact.days || []).filter(day => /^\d{4}-\d{2}-\d{2}$/.test(day.date) && day.date <= fact.date).slice(-4);
+    if(!days.length) return `<div class="plan-rhythm-heading">${identity}</div><p class="plan-rhythm-gap">涨停数 / 成交量待核</p>`;
+    const maximum = Math.max(0,...days.map(day => rhythmNumber(day.volume) ? day.volume : 0));
+    const grid = `style="--rhythm-days:${days.length}"`;
+    const dates = `<div class="plan-rhythm-grid plan-rhythm-dates" ${grid}><span>日期</span>${days.map(day => `<time datetime="${esc(day.date)}">${esc(day.date.slice(5).replace('-','/'))}</time>`).join('')}</div>`;
+    const counts = `<div class="plan-rhythm-grid plan-rhythm-counts" ${grid}><strong>题材涨停数</strong>${days.map(day => `<span title="${esc((fact.themeGroups || []).join(' / '))}">${rhythmNumber(day.limitUpCount) && Number.isInteger(day.limitUpCount) ? `<b>${day.limitUpCount}</b><small>家</small>` : '<span class="plan-rhythm-missing">未单列 / 待核</span>'}</span>`).join('')}</div>`;
+    const bars = `<div class="plan-rhythm-grid plan-rhythm-volumes" ${grid}><strong>个股成交量<small>单位：手</small></strong>${days.map(day => {
+      if(!rhythmNumber(day.volume)) return '<div class="plan-volume-column"><span class="plan-rhythm-missing">待核</span><div class="plan-volume-track"></div></div>';
+      const height = maximum ? day.volume / maximum * 100 : 0;
+      const description = `${day.date} 成交量 ${day.volume.toLocaleString('zh-CN')}手`;
+      return `<div class="plan-volume-column${day.date === fact.date ? ' is-current' : ''}" tabindex="0" aria-label="${esc(description)}" title="${esc(description)}"><span class="plan-volume-value">${rhythmAmount(day.volume)}</span><div class="plan-volume-track"><div class="plan-volume-bar" style="height:${height}%"></div></div></div>`;
+    }).join('')}</div>`;
+    return `<div class="plan-rhythm-heading">${identity}<span class="plan-rhythm-sources">${rhythmLink(fact.themeSource,'题材来源')} · ${rhythmLink(fact.volumeSource,'量能来源')}</span></div>${dates}${counts}${bars}`;
+  };
+  const planRhythmRow = (row,index) => `<tr class="plan-rhythm-row"><td colspan="10"><div class="plan-rhythm-pair"><div data-plan-rhythm-facts="${index}">${planRhythmFacts(row)}</div><div class="plan-rhythm-notes"><div>${planField(row,index,'题材节奏 / 次日验证','themeRhythm')}</div><div>${planField(row,index,'个股量能 / 次日验证','volumeRhythm')}</div></div></div></td></tr>`;
+  const refreshPlanRhythm = cell => {
+    if(!['stock','theme'].includes(cell.dataset.field)) return;
+    const index = Number(cell.dataset.index);
+    const panel = body.querySelector?.(`[data-plan-rhythm-facts="${index}"]`);
+    if(panel && rows[index]) panel.innerHTML = planRhythmFacts(rows[index]);
+  };
+  // PLAN_RHYTHM_END
+  const render = () => {
+    window.dailyPreflight?.register(rows);
+    body.innerHTML = rows.map((row,index) => `<tr>${planCell(row,index,'题材','theme')}<td>${planStageSelector(row,index)}</td><td>${planField(row,index,'个股','stock')}${planField(row,index,'类型','type')}</td>${planStatusCell(row,index)}<td>${planModeSelector(row,index)}</td><td>${planWeatherSelector(row,index)}${planField(row,index,'仓位预算','budget')}${planField(row,index,'最大亏损','maxLoss')}</td>${groupCell(row,index,'择日','entryDay','分时 / 触发','entry')}<td>${planField(row,index,'择日','exitDay')}${planField(row,index,'分时 / 离场条件','exit')}${planField(row,index,'失效动作','failureAction')}</td>${planStrategyCell(row,index)}<td><div class="plan-row-actions"><button class="plan-row-save" type="button" data-save-row="${index}">保存</button><button class="plan-row-delete" type="button" data-delete-row="${index}">删除</button></div></td></tr>${planRhythmRow(row,index)}`).join('');
+  };
+// DAILY_PREFLIGHT_BUDGET_V2
+  root.addEventListener('change', event => {
+    if (event.target.matches('[data-plan-mode], [data-plan-stage], [data-plan-weather], [data-plan-role]')) window.dailyPreflight?.planChanged();
+    const input = event.target.closest('[data-preflight-budget-draft]');
+    if (!input || input.disabled) return;
+    const i = Number(input.dataset.index);
+    if (!Number.isInteger(i) || !rows[i]) return;
+    rows[i].budget = input.value; save(); render();
+  });
+  window.addEventListener('daily-preflight-change', () => render());
+  root.addEventListener('input', event => {
+    const cell = event.target.closest('[contenteditable="true"][data-field]');
+    if(!cell) return;
+    rows[Number(cell.dataset.index)][cell.dataset.field] = cell.textContent.trim();
+    save();
+    refreshPlanRhythm(cell);
+    window.dailyPreflight?.register(rows);
+    if (['stock','theme','entry','failureAction'].includes(cell.dataset.field)) window.dailyPreflight?.planChanged();
+  });
+  root.addEventListener('keydown', event => {
+    if(event.key !== 'Enter' || !event.target.matches('[data-option-input]')) return;
+    event.preventDefault();
+    event.target.closest('[data-multi-cell]').querySelector('[data-add-option]').click();
+  });
+  root.addEventListener('click', event => {
+    const add = event.target.closest('[data-add-row]');
+    if(add){ rows.push(normalizeRow({type:add.dataset.addRow})); save(); render(); return; }
+    const saveRow = event.target.closest('[data-save-row], .plan-table .plan-row-save');
+    if(saveRow && root.contains(saveRow)){
+      event.preventDefault(); event.stopPropagation();
+      const rowIndex = rowIndexFromButton(saveRow, 'saveRow');
+      save();
+      status.textContent = (rowIndex >= 0 ? '第 ' + (rowIndex + 1) + ' 行已保存 ' : '已保存 ') + new Date().toLocaleTimeString('zh-CN', {hour:'2-digit', minute:'2-digit'});
+      return;
+    }
+    const del = event.target.closest('[data-delete-row], .plan-table .plan-row-delete');
+    if(del && root.contains(del)){
+      event.preventDefault(); event.stopPropagation();
+      const rowIndex = rowIndexFromButton(del, 'deleteRow');
+      if(rowIndex >= 0){ rows.splice(rowIndex, 1); save(); render(); }
+      return;
+    }
+    if(event.target.closest('[data-reset-plan]')){ rows = cloneDefaults(); options = JSON.parse(JSON.stringify(optionDefaults)); save(); render(); return; }
+    const toggle = event.target.closest('[data-toggle-option]');
+    if(toggle){
+      const row = rows[Number(toggle.dataset.index)];
+      const field = toggle.dataset.multiField;
+      const value = toggle.dataset.toggleOption;
+      const selected = normalizeSelection(row[field]);
+      const additive = event.ctrlKey || event.metaKey;
+      row[field] = additive ? (selected.includes(value) ? selected.filter(item => item !== value) : [...selected, value]) : [value];
+      save(); render(); return;
+    }
+    const addOption = event.target.closest('[data-add-option]');
+    if(addOption){
+      const cell = addOption.closest('[data-multi-cell]');
+      const input = cell.querySelector('[data-option-input]');
+      const value = input.value.trim();
+      if(!value) return;
+      const index = Number(cell.dataset.index);
+      const field = cell.dataset.field;
+      options[field] = unique([...(options[field] || []), value]);
+      const selected = normalizeSelection(rows[index][field]);
+      rows[index][field] = selected.includes(value) ? selected : [...selected, value];
+      save(); render(); return;
+    }
+    if(event.target.closest('[data-export-plan]')){
+      const header = ['题材','题材节奏','阶段','个股','龙头量能节奏','地位','身位','唯一性','模式','天时（强/中/弱）','仓位预算','最大亏损','买点（择日）','买点（分时/触发）','卖点（择日）','卖点（分时/离场）','失效动作','类型','隔日操作策略','备注','题材涨停数（逐日）','成交量（逐日/手）'];
+      const csvRows = rows.map(row => [row.theme,row.themeRhythm,row.stage,row.stock,row.volumeRhythm,normalizeSelection(row.position).join('；'),row.boardPosition,row.uniqueness,row.mode,row.weather,window.dailyPreflight?.budget(row.budget,row) ?? '待核',row.maxLoss,row.entryDay,row.entry,row.exitDay,row.exit,row.failureAction,row.type,normalizeSelection(row.nextStrategy).join('；'),row.note,...planRhythmCsv(row)]);
+      const csv = [header, ...csvRows].map(line => line.map(value => `"${String(value || '').replaceAll('"','""')}"`).join(',')).join('\n');
+      const blob = new Blob(['\ufeff' + csv], {type:'text/csv;charset=utf-8'});
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url; link.download = '{{DATE_ISO}}-今日操作计划.csv'; link.click();
+      URL.revokeObjectURL(url);
+    }
+  });
+  if(holdingRoot){
+    const holdingBody = holdingRoot.querySelector('[data-holding-plan-body]');
+    const holdingStatus = holdingRoot.querySelector('[data-holding-save-status]');
+    let holdingRows;
+    try { holdingRows = JSON.parse(localStorage.getItem(holdingStorageKey) || 'null') || deriveHoldingDefaults(); } catch(error) { holdingRows = deriveHoldingDefaults(); }
+    holdingRows = holdingRows.map((row,index) => {
+      const fallback = suppliedHoldingDefaults.find(item => item.stock && item.stock === cleanText(row?.stock)) || suppliedHoldingDefaults[index] || {};
+      const cleaned = Object.fromEntries(holdingFields.map(field => [field, cleanText(row?.[field], fallback[field])]));
+      return normalizeHoldingRow(cleaned);
+    });
+    const saveHolding = () => {
+      const ok = safeLocalSet(holdingStorageKey, JSON.stringify(holdingRows));
+      holdingStatus.textContent = (ok ? '本地已保存 ' : '本地暂存失败 ') + new Date().toLocaleTimeString('zh-CN', {hour:'2-digit', minute:'2-digit'});
+    };
+    const renderHoldingCell = (row,index,field) => `<td contenteditable="true" data-holding-index="${index}" data-holding-field="${field}" title="点击直接修改">${esc(row[field])}</td>`;
+    const renderHoldingAction = index => `<td><div class="plan-row-actions"><button class="plan-row-save" type="button" data-holding-save="${index}">保存</button><button class="plan-row-delete" type="button" data-holding-delete="${index}">删除</button></div></td>`;
+    const renderHolding = () => {
+      holdingBody.innerHTML = holdingRows.map((row,index) => `<tr>${holdingFields.map(field => renderHoldingCell(row,index,field)).join('')}${renderHoldingAction(index)}</tr>`).join('');
+    };
+    holdingRoot.addEventListener('input', event => {
+      const cell = event.target.closest('[contenteditable="true"][data-holding-field]');
+      if(!cell) return;
+      holdingRows[Number(cell.dataset.holdingIndex)][cell.dataset.holdingField] = cell.textContent.trim();
+      saveHolding();
+    });
+    holdingRoot.addEventListener('click', event => {
+      const saveButton = event.target.closest('[data-holding-save], .holding-table .plan-row-save');
+      if(saveButton && holdingRoot.contains(saveButton)){
+        event.preventDefault(); event.stopPropagation();
+        saveHolding(); renderHolding(); return;
+      }
+      const deleteButton = event.target.closest('[data-holding-delete], .holding-table .plan-row-delete');
+      if(deleteButton && holdingRoot.contains(deleteButton)){
+        event.preventDefault(); event.stopPropagation();
+        const rowIndex = rowIndexFromButton(deleteButton, 'holdingDelete');
+        if(rowIndex >= 0){ holdingRows.splice(rowIndex, 1); saveHolding(); renderHolding(); }
+        return;
+      }
+      if(event.target.closest('[data-add-holding-row]')){ holdingRows.push(normalizeHoldingRow({})); saveHolding(); renderHolding(); return; }
+      if(event.target.closest('[data-reset-holding]')){ holdingRows = deriveHoldingDefaults(); saveHolding(); renderHolding(); return; }
+      if(event.target.closest('[data-export-holding]')){
+        const header = ['题材','标的','仓位比例','预期定位','当日涨幅','封板状态','隔日开盘预期','隔日分时预期','隔日操作策略','当日题材情况','隔日题材预期','止损条件'];
+        const csvRows = holdingRows.map(row => holdingFields.map(field => row[field] || ''));
+        const csv = [header, ...csvRows].map(line => line.map(value => `"${String(value || '').replaceAll('"','""')}"`).join(',')).join('\n');
+        const blob = new Blob(['\ufeff' + csv], {type:'text/csv;charset=utf-8'});
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = url; link.download = '{{DATE_ISO}}-持仓处理计划.csv'; link.click();
+        URL.revokeObjectURL(url);
+      }
+    });
+    renderHolding();
+    saveHolding();
+  }
+  render();
+  save();
+})();
+</script>
+<style id="trading-decision-framework-style">.trading-framework{margin:18px 0 22px;padding:14px 0;border-top:2px solid #087467;border-bottom:1px solid #d8dfdc;min-width:0}
+.trading-framework h3{margin:0 0 8px;font-size:16px;color:#174f47;letter-spacing:0}
+.framework-source{margin:0 0 12px;font-size:11px;color:#667571;line-height:1.6}
+.framework-chain{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 14px;padding:10px 0;font-size:14px;font-weight:700}
+.framework-chain span{color:#667571;font-weight:400}
+.framework-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 20px}
+.framework-point{padding:11px 0;border-top:1px solid #e4e9e7;min-width:0}
+.framework-point h4{margin:0 0 5px;font-size:13px;color:#1c4038}
+.framework-point p,.framework-point li,.framework-notice{margin:0;font-size:12px;line-height:1.75;overflow-wrap:anywhere}
+.framework-budgets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:14px}
+.framework-budgets article{border-top:2px solid #b98632;padding:12px 0;min-width:0}
+.framework-budgets h4{margin:0 0 8px;font-size:14px}
+.framework-budgets p{font-size:12px;line-height:1.75;margin:6px 0}
+.framework-notice{padding:10px 0;color:#7b5522}
+.plan-field-label{display:block;margin-top:7px;color:#667571;font-size:10px;font-weight:600;line-height:1.4}
+.plan-field-label:first-child{margin-top:0}
+.plan-field-value[contenteditable]{min-height:24px;padding:4px 0;outline:0;overflow-wrap:anywhere;cursor:text}
+.plan-field-value[contenteditable]:empty::before{content:"待填";color:#889790}
+.plan-field-value[contenteditable]:focus{background:#fff7e8;box-shadow:inset 0 -2px #b98632}
+.plan-mode-select{display:block;width:100%;max-width:100%;min-width:0;margin-top:4px;padding:5px 3px;border:1px solid #c8d8d2;border-radius:4px;background:#fff;color:#174f47;font:inherit;font-size:12px;line-height:1.5;text-overflow:ellipsis}
+.plan-mode-select:focus-visible{outline:2px solid #087467;outline-offset:2px}
+.plan-role-group{min-width:0;margin:0 0 12px;padding:0;border:0}
+.plan-role-group legend{margin:0 0 5px;padding:0;color:#496962;font-size:11px;font-weight:700}
+.plan-role-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.plan-role-choice{display:flex;align-items:center;gap:5px;min-width:0;min-height:28px;padding:3px 4px;border-radius:3px;background:#f4f7f6;color:#234b45;cursor:pointer}
+.plan-role-choice input{flex:0 0 13px;width:13px;height:13px;margin:0;accent-color:#087467}
+.plan-role-choice span{font-size:11px;line-height:1.4;overflow-wrap:anywhere}
+.plan-role-choice:has(input[value="不是龙头"]){grid-column:1/-1}
+.plan-role-choice:has(input:checked){background:#e3f2ec;color:#075f50;font-weight:700}
+.plan-role-choice:has(input:focus-visible){outline:2px solid #087467;outline-offset:1px}
+.plan-role-extra{margin:0 0 8px;border-top:1px solid #dde5e1;padding-top:6px}
+.plan-role-extra summary{color:#78877f;font-size:10px;cursor:pointer}
+.plan-role-extra .plan-role-options{margin-top:6px}
+@media(pointer:coarse){.plan-role-choice{min-height:44px}}
+[data-operation-plan] .plan-table-wrap{max-width:100%;overflow-x:auto;border-radius:6px}
+[data-operation-plan] .plan-table{min-width:1500px;table-layout:fixed}
+[data-operation-plan] .plan-table th,[data-operation-plan] .plan-table td{width:auto;text-align:left}
+[data-operation-plan] .plan-table th:nth-child(1),[data-operation-plan] .plan-table td:nth-child(1){width:11%}
+[data-operation-plan] .plan-table th:nth-child(2),[data-operation-plan] .plan-table td:nth-child(2){width:100px;min-width:100px}
+[data-operation-plan] .plan-table th:nth-child(3),[data-operation-plan] .plan-table td:nth-child(3){width:12%}
+[data-operation-plan] .plan-table th:nth-child(4),[data-operation-plan] .plan-table td:nth-child(4){width:150px;min-width:150px}
+[data-operation-plan] .plan-table th:nth-child(5),[data-operation-plan] .plan-table td:nth-child(5){width:12%}
+[data-operation-plan] .plan-table th:nth-child(6),[data-operation-plan] .plan-table td:nth-child(6){width:11%}
+[data-operation-plan] .plan-table th:nth-child(7),[data-operation-plan] .plan-table td:nth-child(7){width:12%}
+[data-operation-plan] .plan-table th:nth-child(8),[data-operation-plan] .plan-table td:nth-child(8){width:12%}
+[data-operation-plan] .plan-table th:nth-child(9),[data-operation-plan] .plan-table td:nth-child(9){width:9%}
+[data-operation-plan] .plan-table th:nth-child(10),[data-operation-plan] .plan-table td:nth-child(10){width:5%}
+[data-operation-plan] .plan-rhythm-row>td{padding:0 12px 16px;background:#f9fbfc;border-bottom:2px solid #cfdddf;width:auto}
+.plan-rhythm-pair{width:min(820px,calc(100vw - 72px));max-width:100%;padding:14px 0 0;position:sticky;left:12px}
+.plan-rhythm-heading{display:flex;align-items:baseline;flex-wrap:wrap;gap:5px;margin-bottom:10px;font-size:13px;color:#234b52}
+.plan-rhythm-sources{margin-left:auto;font-size:11px;color:#647579}
+.plan-rhythm-sources a{color:#466779;text-decoration:underline;text-underline-offset:3px}
+.plan-rhythm-grid{display:grid;grid-template-columns:100px repeat(var(--rhythm-days),minmax(0,1fr));gap:8px;align-items:center;text-align:center;font-variant-numeric:tabular-nums}
+.plan-rhythm-grid>strong,.plan-rhythm-grid>span:first-child{text-align:left;font-size:12px}
+.plan-rhythm-dates{color:#677a80;font-size:12px;padding-bottom:8px;border-bottom:1px solid #d8e2e5}
+.plan-rhythm-counts{padding:10px 0;border-bottom:1px solid #d8e2e5}
+.plan-rhythm-counts b{font-size:18px;color:#0c6d63}
+.plan-rhythm-counts small{font-size:11px;margin-left:4px;color:#677a80}
+.plan-rhythm-volumes{align-items:end;padding-top:10px}
+.plan-rhythm-volumes>strong{align-self:center}
+.plan-rhythm-volumes>strong small{display:block;color:#677a80;font-size:11px;font-weight:400;margin-top:4px}
+.plan-volume-column{min-width:0;outline-offset:3px}
+.plan-volume-column:focus-visible{outline:2px solid #1b7cb3}
+.plan-volume-value{display:block;font-size:12px;margin-bottom:5px;white-space:nowrap;color:#425b65}
+.plan-volume-track{height:68px;border-bottom:1px solid #c2d2d9;display:flex;align-items:end;justify-content:center;background:repeating-linear-gradient(to top,transparent 0,transparent 32px,#edf1f3 33px,#edf1f3 34px)}
+.plan-volume-bar{width:28px;max-width:65%;background:#5684aa;border-radius:2px 2px 0 0}
+.is-current .plan-volume-bar{background:#0d9275}
+.plan-rhythm-missing,.plan-rhythm-gap{color:#8a7067;font-size:11px}
+.plan-rhythm-gap{margin:4px 0 10px}
+.plan-rhythm-notes{display:grid;gap:4px;margin-top:12px;border-top:1px solid #d8e2e5;padding-top:9px}
+.plan-rhythm-notes>div{display:grid;grid-template-columns:160px minmax(0,1fr);gap:12px;align-items:baseline}
+.plan-rhythm-notes .plan-field-label{font-size:11px;margin:0;color:#56717a}
+.plan-rhythm-notes .plan-field-value{font-size:12px;line-height:1.6}
+.plan-preconditions{margin:24px 0;padding:20px 0;border-top:2px solid #278777;border-bottom:1px solid #cfdddf;min-width:0}
+.precondition-heading{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.precondition-heading h3{margin:0;font-size:18px}
+[data-precondition-save-status]{color:#667571;font-size:12px}
+.precondition-source{font-size:12px;color:#667571;margin:8px 0 0}
+.plan-preconditions-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:24px}
+.plan-preconditions-grid article{min-width:0}
+.plan-preconditions-grid article>header{display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-bottom:14px;border-bottom:1px solid #cfdddf}
+.plan-preconditions-grid h4{margin:0;font-size:16px;color:#174f47;letter-spacing:0}
+.plan-preconditions-grid article:nth-child(2) h4{color:#365f87}
+.precondition-strength{display:flex;gap:0;margin:0;padding:0;border:1px solid #cedcd7;border-radius:4px;min-width:0;overflow:hidden}
+.precondition-strength legend{float:left;width:0;height:0;overflow:hidden}
+.precondition-strength label{position:relative;cursor:pointer}
+.precondition-strength input{position:absolute;opacity:0;width:1px;height:1px}
+.precondition-strength span{display:flex;align-items:center;justify-content:center;min-height:36px;padding:6px 12px;font-size:12px;color:#546d69;background:#fff;border-right:1px solid #cedcd7;white-space:nowrap}
+.precondition-strength label:last-child span{border-right:0}
+.precondition-strength input:checked+span{background:#dff1e9;color:#075f50;font-weight:700}
+.precondition-strength input[value="弱天时"]:checked+span,.precondition-strength input[value="弱地利"]:checked+span{background:#fbe8e6;color:#9a3838}
+.precondition-strength input[value=""]:checked+span{background:#eef2f3;color:#52646b}
+.precondition-strength input:focus-visible+span{outline:2px solid #087467;outline-offset:-3px}
+.precondition-summary{margin:16px 0 20px;padding:0 0 0 14px;border-left:3px solid #278777}
+.plan-preconditions-grid article:nth-child(2) .precondition-summary{border-color:#5684aa}
+.precondition-summary h5{margin:0 0 12px;font-size:14px;font-weight:700;line-height:1.6;color:#234b52}
+.precondition-answer-fields label,.precondition-scope label{display:block;margin:12px 0 6px;font-size:12px;font-weight:700;color:#58716b}
+.precondition-answer-fields textarea,.precondition-scope input{display:block;box-sizing:border-box;width:100%;min-width:0;border:1px solid #d0ded8;border-radius:4px;background:#fff;color:#234b52;font:inherit;font-size:14px;line-height:1.65;padding:9px 11px}
+.precondition-answer-fields textarea{resize:vertical;min-height:65px}
+.precondition-summary textarea[data-precondition-field$="-answer"]{background:#f0f8f4;border-color:#b8d5c7;font-weight:600}
+.plan-preconditions-grid article:nth-child(2) .precondition-summary textarea[data-precondition-field$="-answer"]{background:#f2f6fb;border-color:#c8d8e8}
+.precondition-answer-fields textarea:focus-visible,.precondition-scope input:focus-visible{outline:2px solid #087467;outline-offset:2px}
+.precondition-scope{margin:12px 0 16px}
+.precondition-scope input{min-height:40px}
+.precondition-question{border-top:1px solid #dfe6e3;padding:0}
+.precondition-question:last-child{border-bottom:1px solid #dfe6e3}
+.precondition-question>summary{display:grid;grid-template-columns:22px minmax(0,1fr) auto;align-items:start;gap:8px;list-style:none;cursor:pointer;padding:13px 0}
+.precondition-question>summary::-webkit-details-marker{display:none}
+.precondition-question strong{display:block;font-size:13px;color:#234b52;line-height:1.6}
+.precondition-number{color:#80918c;font-size:11px;line-height:1.9;font-variant-numeric:tabular-nums}
+.precondition-question-text{display:block;margin-top:3px;font-size:12px;color:#60746d;line-height:1.6;overflow-wrap:anywhere}
+.precondition-answer-status{font-size:11px;color:#71867d;white-space:nowrap;line-height:1.9}
+.precondition-answer-status::after{content:" +"}
+.precondition-question[open] .precondition-answer-status::after{content:" -"}
+.precondition-question>.precondition-answer-fields{padding:0 0 8px 30px}
+.precondition-guide{margin:4px 0 16px 30px;color:#6b7d74;font-size:12px}
+.precondition-guide summary{cursor:pointer;padding:7px 0}
+.precondition-guide p{font-size:12px;line-height:1.7;margin:6px 0}
+.plan-preconditions-rule{margin:12px 0 0;padding:10px 12px;border-left:3px solid #278777;background:#f1f8f6;font-size:13px;line-height:1.75}
+@media(max-width:820px){.plan-preconditions-grid{grid-template-columns:1fr;gap:20px}}
+@media(pointer:coarse){.precondition-strength span{min-height:44px}.precondition-guide summary{min-height:44px}}
+.old-leader-watch .old-leader-lead{margin:8px 0 18px;color:#516b70;font-size:14px;line-height:1.7}
+.old-leader-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.old-leader-modes article{min-width:0;border-top:2px solid #278777;padding-top:13px}
+.old-leader-modes article:nth-child(2){border-color:#5684aa}
+.old-leader-modes article:nth-child(3){border-color:#b98632}
+.old-leader-modes h3{margin:0 0 7px;font-size:17px;color:#234b52;letter-spacing:0}
+.old-leader-mode-name{margin:0 0 13px;font-size:12px;color:#677a80;overflow-wrap:anywhere}
+.old-leader-modes dl{margin:0}
+.old-leader-modes dl>div{margin:0 0 14px}
+.old-leader-modes dt{font-size:12px;font-weight:700;color:#234b52;margin-bottom:4px}
+.old-leader-modes dd{margin:0;font-size:13px;line-height:1.75;overflow-wrap:anywhere}
+.old-leader-checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 24px;margin-top:12px;border-top:1px solid #d8e2e5}
+.old-leader-checks>div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid #e4e9e7;font-size:13px;line-height:1.7;min-width:0}
+.old-leader-checks strong{color:#234b52}
+.old-leader-checks span{overflow-wrap:anywhere}
+.old-leader-rule{margin:16px 0 0;border-left:3px solid #278777;padding:8px 12px;font-size:13px;line-height:1.75;background:#f1f8f6}
+@media(max-width:1000px){.old-leader-modes{grid-template-columns:1fr;gap:14px}.old-leader-checks{grid-template-columns:1fr}}
+@media(max-width:680px){.plan-rhythm-pair{width:calc(100vw - 68px)}.plan-rhythm-grid{grid-template-columns:72px repeat(var(--rhythm-days),minmax(0,1fr));gap:4px}.plan-volume-value{font-size:10px}.plan-rhythm-counts b{font-size:16px}.plan-rhythm-notes>div{grid-template-columns:1fr;gap:0}.plan-rhythm-sources{font-size:10px;margin-left:0}}
+@media(max-width:680px){.framework-points,.framework-budgets{grid-template-columns:1fr;gap:0}.framework-chain{font-size:12px}.trading-framework{margin:14px 0}}
+</style>
+
+<script data-precondition-script="">(() => {
+  const root = document.querySelector('[data-plan-preconditions]');
+  if (!root) return;
+  const fields = Array.from(root.querySelectorAll('[data-precondition-field]'));
+  const status = root.querySelector('[data-precondition-save-status]');
+  const defaults = JSON.parse(root.querySelector('[data-precondition-defaults]').textContent);
+  const storageKey = root.dataset.storageKey;
+  const state = {...defaults};
+  let readFailed = false;
+  try {
+    const saved = JSON.parse(localStorage.getItem(storageKey) || 'null');
+    if (saved && typeof saved === 'object' && !Array.isArray(saved)) {
+      for (const field of fields) {
+        const key = field.dataset.preconditionField;
+        if (typeof saved[key] === 'string') state[key] = saved[key];
+      }
+    }
+  } catch (error) {
+    readFailed = true;
+  }
+  for (const field of fields) {
+    const value = state[field.dataset.preconditionField] ?? '';
+    if (field.type === 'radio') field.checked = field.value === value;
+    else field.value = value;
+  }
+  const refresh = () => {
+    for (const item of root.querySelectorAll('[data-plan-precondition]')) {
+      const answered = Array.from(item.querySelectorAll('textarea')).some(field => field.value.trim());
+      item.querySelector('[data-answer-status]').textContent = answered ? '已记录' : '待回答';
+    }
+  };
+  for (const item of root.querySelectorAll('[data-plan-precondition]')) {
+    if (Array.from(item.querySelectorAll('textarea')).some(field => field.value.trim())) item.open = true;
+  }
+  refresh();
+  status.textContent = readFailed ? '未能读取本地记录' : Object.keys(state).length ? '已载入判断' : '待记录';
+  const save = () => {
+    try {
+      localStorage.setItem(storageKey, JSON.stringify(state));
+      status.textContent = '本地已保存';
+    } catch (error) {
+      status.textContent = '保存失败，请检查浏览器存储';
+    }
+  };
+  const update = event => {
+    const field = event.target.closest('[data-precondition-field]');
+    if (!field || !root.contains(field) || (field.type === 'radio' && !field.checked)) return;
+    state[field.dataset.preconditionField] = field.value;
+    refresh();
+    save();
+  };
+  root.addEventListener('input', update);
+  root.addEventListener('change', update);
+})();
+</script>

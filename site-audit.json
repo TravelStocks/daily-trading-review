@@ -679,5 +679,347 @@
       "operation_plan": true,
       "holding_plan": true
     }
+  },
+  "nav_policy_migration": {
+    "policy": "nav-hwm-v2",
+    "date": "2026-11-29",
+    "pages": [
+      {
+        "page": "pages/2026-09-29-A股超短全景复盘-AI文档-全量无遗漏版.html",
+        "status": "upgraded",
+        "historical_text_sha256": "3c4d6dcd803e2135f0466f72e32d9f1bc226acc0f77dd610da4302929e497174"
+      },
+      {
+        "page": "pages/A股每日复盘（2026.11.24 周二）.html",
+        "status": "upgraded",
+        "historical_text_sha256": "3a746fc23257e50349344623c020ee374ec585f85757cb0fff458eefc3065dbe"
+      },
+      {
+        "page": "pages/A股超短全景复盘（2026.11.10 周二）+ 11.11个股板块预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "5b180d5c56ee580ed795ae91514fee41dba86b3b58862d3fef5e96b44380080c"
+      },
+      {
+        "page": "pages/A股超短全景复盘（2026.11.11 周三）+ 11.12个股板块预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "3240e13731728cdc68c176e3dec6f570625f6f34f0c5c3c4d4ce28287062177a"
+      },
+      {
+        "page": "pages/A股超短全景复盘（2026.11.12 周四）+ 11.13个股板块预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "bf2bbfd5dedff005a1c607787ef674d8d80bce4dd2a3c28450775ee41a676767"
+      },
+      {
+        "page": "pages/A股超短全景复盘（2026.11.13 周五）+ 11.16个股板块预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "6489f24fcc24523ce40a3647c3151f956b6efc63f77b3f35efb30d3ef358fb7c"
+      },
+      {
+        "page": "pages/A股超短全景复盘（2026.11.19 周四）+ 11.20个股板块预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "71592dfe794cc9c6165a575e92c789241789796935abcef782049f921975a9bc"
+      },
+      {
+        "page": "pages/A股超短全景复盘（2026.11.20 周五）+ 11.23个股板块预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "5f4aa1248c745c863d606b96d05a2d9c92b8e8c3471c1c6696bd7adb3ed7fdf7"
+      },
+      {
+        "page": "pages/A股超短全景复盘（2026.11.23 周一）+ 11.24个股板块预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "fc9de3f318102c2f0d1ce088b0fab095ef229ca624b1537e431f2dfd8b1c3b99"
+      },
+      {
+        "page": "pages/A股超短全景复盘（2026.11.6 周五）+ 11.9个股板块预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "35ada18e97bcea85b605e57026819ec98ef41414ab7fc156fa9a5f45c734de83"
+      },
+      {
+        "page": "pages/A股超短全景复盘（2026.11.9 周一）+ 11.10个股板块预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "9c505a09ced014668c0b938553876ea3198756afcfa83aaac01ca7296ca5be64"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.10.16 周五）+ 10.19个股板块预案 - AI文档.html",
+        "status": "upgraded",
+        "historical_text_sha256": "9d487f6b110df065a0b1f5c4d185b487f6884a0ccbff47d1fd948f1b961f2ac2"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.10.21 周三）+ 10.22个股板块预案 - AI文档.html",
+        "status": "upgraded",
+        "historical_text_sha256": "cf85de5e32001e9033302682ac17088bdf8a400a7ec4a05e53958ff4e65b41e9"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.10.23 周五）+ 10.26个股板块预案 - AI文档.html",
+        "status": "upgraded",
+        "historical_text_sha256": "e17c10116bfba04dc63a53def1911054bf1197196900bb5a8e72de0abf8fbbcc"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.10.26 周一）+ 10.27个股板块预案 - AI文档.html",
+        "status": "upgraded",
+        "historical_text_sha256": "43227a0301c6e1fb80e498e480044789b26abfca82778ce81a5b48a1f9f73266"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.10.27 周二）+ 10.28个股板块预案 - AI文档.html",
+        "status": "upgraded",
+        "historical_text_sha256": "47245684aefa5c0a136152f179907d8502667f96fb64b2fc6a7b867aaba4f88e"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.10.28 周三）+ 10.29个股板块预案 - AI文档.html",
+        "status": "upgraded",
+        "historical_text_sha256": "cc64a558eb030eee16d21571b8de808cd570741d75151c7a7d89c99166a19b21"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.10.29 周四）+ 10.30个股板块预案 - AI文档.html",
+        "status": "upgraded",
+        "historical_text_sha256": "3c58eda2112f2ff0ccd045a350c117f95fdd1a92e3102a4af70e2fc964d1f666"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.10.30 周五）+ 11.2个股板块预案 - AI文档.html",
+        "status": "upgraded",
+        "historical_text_sha256": "c0f80bdd5ba27e3c3303a7e3ba056e04f7a53f82b52f22d067f83ccb4115cb7c"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.10.9 周五）+ 10.12个股板块预案 - AI文档.html",
+        "status": "upgraded",
+        "historical_text_sha256": "6b912a5ee29d8bf207116ccb098cdb77c775c7e8d84decd39c76fc6f92f358da"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.11.2 周一）+ 11.3个股板块预案 - AI文档.html",
+        "status": "upgraded",
+        "historical_text_sha256": "3718d9342cc7cb6a28d87ee245e373b69ed68718ff6e043795757f0271c881d8"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.11.25 周三）+11.26龙头预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "8942647a26664c0f6511f505f4a2ce79dbefe75a19d1874ccc4afc829f6b0ee4"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.11.26 周四）+11.27龙头预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "7f3a6d723040bdda62f602314b5f5530446a2a7b790bc202b7a6f01637f9008b"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.11.27 周五）+11.30龙头预案.html",
+        "status": "upgraded",
+        "historical_text_sha256": "95d84d1d46f2b9bc456487f1adadbfba4df7ee935e0928912b39618d25875100"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.10 周三）+ 6.11个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "5d6dce162c5dbad63c7c3c5f1d1a587d7d930d7c63ab7bbc3d857e26a796fc0c"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.11 周四）+ 6.12 个股板块预案 - AI全量版.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "e5c341587245d12f63a9f7e926a0757324ed6d8f3338706c8adda72581f39ab1"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.12 周五）+ 6.15 个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "dc8da764b736caae91e2e093e308ca0f2cc3e1eda59a966b36849e4a7251e25b"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.15 周一）+ 6.16个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "e473765d91df65cce4d417aac41cd0cf7e32dcb7050480650300b2123f83d1e7"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.16 周二）+ 6.17个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "859f4d287e9e3023f27a13ec9f25f6842ac0f20ac31afd43c1e94eeeff8549d8"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.17 周三）+ 6.18个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "3ede35b26940ec8b21fd21fd093c6fb9d705f9b82d8adb085b5bdbe5c6b501ec"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.18 周四）+ 6.22个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "9c03b2ab3186ee574111d3fa43f13dce18d25768604953ffc1b5a95e377dcd37"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.2 周二）+ 6.3个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "53de98dde93ee1afe7248ad9c566ac1b269693ba4cacecbc4e91723ee98be89d"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.29 周一）+ 6.30个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "bd3a031f5787e5f206e20a30d997a0c9fa4ff90911a8a2d6cc0813b4fc8558ea"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.3 周三）+ 6.4个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "77eaa0100fe08ecdf3c34c51c2067903ef7b5395a746a0edc57081d0f1ded51b"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.30 周二）+ 7.1个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "cda90e77c3d6030bc399778da4e29ac5432519a2596ded551fa80da161dcffa4"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.4 周四）+ 6.5个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "11710b3a0653991fc83fff505446f7145fd8d52054b3ad85f11e2b635cf9bbf7"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.5 周五）+ 6.8个股板块预案 - AI文档全量版.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "24d66a5b69500032e9e0289e7311ec38c1fc1f9850d45b8e0d6929a10213dd73"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.8 周一）+ 6.9个股板块预案 - AI全量版.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "945c432ff8768428d0f75563f08804abc13288bfd9c7e94933ce0b98accbd879"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.6.9 周二）+ 6.10个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "a03dcc4a12773f3119c8c8765b0fb304fe480d16792a7f4e8a160d60cc61f08c"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.1 周三）+ 7.2个股板块预案 - AI全量文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "930a79c78c50511b5e7ac3ff6a7467f887a4927d9915f221f9af5acc42abf007"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.10 周五）+ 7.13个股板块预案-AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "2053da018959993699cd2a3e446816d9854142d4ac583149ca0cf454fb1996d2"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.15 周三）+ 7.16个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "bf08316e9635eee2c3cf6b5e4c343bc9d4daefbe8898428ca8973fa5198745a3"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.16 周四）+ 7.17 个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "26ecae260b6a85a38f63c06a07ec5a0bd294f134c6b2d445a79575e9b906ae7f"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.17 周五 + 2026.7.20 周一）+ 7.21个股板块预案 - AI文档（正式版）.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "7137c5aed44037003c2c9d766d86fcc615d317d923429c887cda77d1995dab34"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.2 周四）+ 7.3个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "1946cb0a5eedf6f5fd4880473948842cdf6be13d48714e4f0fcb02b2c98f3e0b"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.22 周三）+ 7.23个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "f0ef82072b455f0fcc92962e32e5b7cecb6dd65f5f9a011895eb8f12f7e2a08f"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.3 周五）+ 7.6个股板块预案 - AI文档（全量版）.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "950c657cd8678978feee199edf2ade513ad12a4d58bb7e1b752d33852e5b3f5f"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.6 周一）+ 7.7个股板块预案-AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "0a91f8b35669a3265158100801afa1cdc1f7f8390a2507044696f31a3d0ffa91"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.7 周二）+ 7.8个股板块预案-AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "f4c231691996eb319786423ad289662deff1f8e21db783423ba289dfc838182b"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.8 周三）+ 7.9个股板块预案-AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "0ad79870c93761bd9e7ee9c452c0e7e988403aa59be08ff508c7453236f1b8a7"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.7.9 周四）+ 7.10 个股板块预案-AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "6bdd6cf51dd4ee859d87e2524e4db1b3ca1b94001ad4ef25a6d09824ea805cbd"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.8.10 周一）+ 8.11个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "fcd1ed9b2a92f8b8e5bb6a55ce49c771aa9e23d8808c1d6e51364598f3b5ddf3"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.8.11 周二）+ 8.12个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "a3874a7495646ef4a7bb0420617e18cdbb8729a21eb46763a8ee80b6057b98ad"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.8.12 周三）+ 8.13个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "2ab2ae263c641a30188f05135d637592a5bd6efabb58d9479dcb632d52ace543"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.8.13 周四）+ 8.14个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "2a1f5ae2e2d51e3d33c8458d8acb0c1ea581615e8d2d252363cd669b06c37d92"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.8.14 周五）+ 8.17个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "713b470ce7b340cc306a5cd87a51bd4d49312018dd9b39bbd2e66fb13ae07752"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.9.14 周一）+ 9.15个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "d692090b7877db0991d80fecf81724358bb4da590f81ae20f75807e73ec01619"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.9.15 周二）+ 9.16个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "9d0e4e5a2ff16f6ddedd75b54aa26bb8aabe6bd292fac143ae4d54f5d94d00f6"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.9.16 周三）+ 9.17个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "d8034d923f5411d562bb9755d19ef761a1cda3ea15e8236cd21f7627e911a63b"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.9.22 周二）+ 9.23个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "80dc6ba41439b97f262b0567cb9f0bdb86b84489f6516b81517af7d71f440821"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.9.23 周三）+ 9.24个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "dad79d74ef149d6df70e03fab943423a1d12bbe4fbd24376198ab9107d02fbc3"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.9.24 周四）+ 9.28个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "b204da9e5ed6bd1d67111f78b6bbecc4d39ef93a986e00fbed8f7c490db4209a"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.9.30 周三）+ 10.8个股板块预案 - AI文档.html",
+        "status": "upgraded",
+        "historical_text_sha256": "a82dd53858249cfd28055bab0a8deb98d3ad27a2c6b05d9ae207d6eb135384dc"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.9.4 周五）+ 9.7个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "85e266e777c2cd51f3f671bf89f9e2f0701802f9d83a91269f588323b1fb6c8f"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.9.7 周一）+ 9.8个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "617468fc98a655c874acf69fe44357e7152968b32e8e823d41a98d456bde0c2c"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.9.8 周二）+ 9.9个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "59cb417a0c2cb66eb7fadbbd9df19b6faf80a0754f582dd841acc0f532525ab8"
+      },
+      {
+        "page": "pages/章盟主式超短全景复盘（2026.9.9 周三）+ 9.10个股板块预案 - AI文档.html",
+        "status": "disabled-legacy-editor",
+        "historical_text_sha256": "8b91cbc78b1c4cac6c4ca79f6d5bd63db42675237212328fcc3c180d8ce41bab"
+      }
+    ],
+    "invented_nav_records": 0
   }
 }

@@ -52,7 +52,8 @@
     "tomorrow_focus_note": "先核分化承接，B/C不能占A机会",
     "risk_focus_note": "纯切换、未定龙及未补齐风控不新增",
     "word_count_hint": 13323,
-    "updated_at": "2026-11-28 00:30:01"
+    "updated_at": "2026-11-28 00:30:01",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-11-26",
@@ -108,7 +109,8 @@
     "tomorrow_focus_note": "指数 → 机器人 → 个股条件；未覆盖区间不扩展",
     "risk_focus_note": "大盘继续向下且情绪不回流，空仓等待",
     "word_count_hint": 19774,
-    "updated_at": "2026-11-26 15:22:45"
+    "updated_at": "2026-11-26 15:22:45",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-11-25",
@@ -163,7 +165,8 @@
     "tomorrow_focus_note": "先核天时，再核题材与个股承接",
     "risk_focus_note": "不竞价买、不追高、不把量能单项当买点",
     "word_count_hint": 11600,
-    "updated_at": "2026-11-26 10:36:49"
+    "updated_at": "2026-11-26 10:36:49",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-11-24",
@@ -225,7 +228,8 @@
     "tomorrow_focus_note": "先核开盘承接和个股条件，再看换手、回封及板块响应。",
     "risk_focus_note": "不接一字或缩量加速；量能达标仍需主动回封和题材共振。",
     "word_count_hint": 9104,
-    "updated_at": "2026-11-24 20:46:49"
+    "updated_at": "2026-11-24 20:46:49",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-11-23",
@@ -264,7 +268,7 @@
       "东方海洋低吸条件备选优先，九阳次选；若只是抢反弹或抄底，现行纪律禁止。",
       "冰雪只观察前排；端侧AI与医药无原稿参与标的。"
     ],
-    "risk_summary": "原稿条件预算不是开仓许可。周亏5%触线当周新增预算为0；账户与心态仅本人核对。现行纪律禁做未分胜负的同身位PK、低卡高和抢反弹；唯一性、模式买点及最大亏损未齐前不执行。",
+    "risk_summary": "原稿条件预算不是开仓许可。当周单位净值高点回撤达到5%，暂停常规试错与计划外新开仓；仅盘前定义且当日核准的冰点转暖强信号可合计1至2成验证，更严风控优先。账户与心态仅本人核对。现行纪律禁做未分胜负的同身位PK、低卡高和抢反弹；唯一性、模式买点及最大亏损未齐前不执行。",
     "personal_reflection": [],
     "operation_emotion_analysis": "实际账户及私人复盘不公开。",
     "manual_rhythm_note": "",
@@ -289,9 +293,12 @@
     "main_line_focus": "题材强度机器人领先，板块连板龙仍待确认。",
     "core_focus_note": "真视通、盛剑并列五板；中京唯一三板；原稿不接五板做龙。",
     "tomorrow_focus_note": "11/24按分支计划核验，不押注同身位PK。",
-    "risk_focus_note": "原稿条件预算不是开仓许可。周亏5%触线当周新增预算为0；账户与心态仅本人核对。现行纪律禁做未分胜负的同身位PK、低卡高和抢反弹；唯一性、模式买点及最大亏损未齐前不执行。",
+    "risk_focus_note": "原稿条件预算不是开仓许可。当周单位净值高点回撤达到5%，暂停常规试错与计划外新开仓；仅盘前定义且当日核准的冰点转暖强信号可合计1至2成验证，更严风控优先。账户与心态仅本人核对。现行纪律禁做未分胜负的同身位PK、低卡高和抢反弹；唯一性、模式买点及最大亏损未齐前不执行。",
     "word_count_hint": 7434,
-    "updated_at": "2026-11-23 13:46:34"
+    "updated_at": "2026-11-23 13:46:34",
+    "risk_policy_version": "nav-hwm-v2",
+    "risk_summary_legacy_v1": "原稿条件预算不是开仓许可。周亏5%触线当周新增预算为0；账户与心态仅本人核对。现行纪律禁做未分胜负的同身位PK、低卡高和抢反弹；唯一性、模式买点及最大亏损未齐前不执行。",
+    "risk_focus_note_legacy_v1": "原稿条件预算不是开仓许可。周亏5%触线当周新增预算为0；账户与心态仅本人核对。现行纪律禁做未分胜负的同身位PK、低卡高和抢反弹；唯一性、模式买点及最大亏损未齐前不执行。"
   },
   {
     "date_iso": "2026-11-20",
@@ -349,9 +356,11 @@
     "main_line_focus": "芯片相对强，算力大分歧，个股抱团与题材主升分开。",
     "core_focus_note": "三进四2/3不抹去全筑失败；北纬未收盘封板。",
     "tomorrow_focus_note": "11/23：北纬给分歧有承接才评估，直接拉高放过。",
-    "risk_focus_note": "原稿条件预案不是已获开仓许可。11/23属于新交易周，周亏与心态须本人重新核对；现行弱天时要求右侧确认，更严的一成上限优先。无完整风险参数不执行。",
+    "risk_focus_note": "原稿条件预案不是已获开仓许可。11/23属于新交易周，当周单位净值高点回撤与心态须本人重新核对；现行弱天时要求右侧确认，更严的一成上限优先。无完整风险参数不执行。",
     "word_count_hint": 5583,
-    "updated_at": "2026-11-20 19:49:15"
+    "updated_at": "2026-11-20 19:49:15",
+    "risk_policy_version": "nav-hwm-v2",
+    "risk_focus_note_legacy_v1": "原稿条件预案不是已获开仓许可。11/23属于新交易周，周亏与心态须本人重新核对；现行弱天时要求右侧确认，更严的一成上限优先。无完整风险参数不执行。"
   },
   {
     "date_iso": "2026-11-19",
@@ -407,7 +416,8 @@
     "tomorrow_focus_note": "11/20华东高溢价兑现后停手；共振成立才再评估。",
     "risk_focus_note": "观察池不等于开仓名单，未授权新增计划。",
     "word_count_hint": 5153,
-    "updated_at": "2026-11-19 20:24:59"
+    "updated_at": "2026-11-19 20:24:59",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-11-13",
@@ -467,7 +477,8 @@
     "tomorrow_focus_note": "11/16观察回封、助攻和尾盘留存。",
     "risk_focus_note": "半仓是讨论，不是确定预算；无跟随无新增。",
     "word_count_hint": 17358,
-    "updated_at": "2026-11-15 20:21:11"
+    "updated_at": "2026-11-15 20:21:11",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-11-12",
@@ -531,7 +542,8 @@
     "tomorrow_focus_note": "11/13先看跌停核心，再看二板竞争。",
     "risk_focus_note": "不把先封当胜出，不把监管测算当固定阈值。",
     "word_count_hint": 14678,
-    "updated_at": "2026-11-12 10:20:11"
+    "updated_at": "2026-11-12 10:20:11",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-11-11",
@@ -592,7 +604,8 @@
     "tomorrow_focus_note": "11/12 看CPO第二天、机器人分歧后的承接。",
     "risk_focus_note": "窗口估算不是交易所公告。",
     "word_count_hint": 11562,
-    "updated_at": "2026-11-11 20:07:05"
+    "updated_at": "2026-11-11 20:07:05",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-11-10",
@@ -658,7 +671,8 @@
     "tomorrow_focus_note": "11/11验证板块与分时的组合信号。",
     "risk_focus_note": "单日高潮不代表次日无分歧。",
     "word_count_hint": 14222,
-    "updated_at": "2026-11-10 10:42:52"
+    "updated_at": "2026-11-10 10:42:52",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-11-09",
@@ -719,7 +733,8 @@
     "tomorrow_focus_note": "11月10日先验证题材跟随，再评估个股承接。",
     "risk_focus_note": "高位孤立与炸板增加均是反证。",
     "word_count_hint": 7739,
-    "updated_at": "2026-11-10 09:09:53"
+    "updated_at": "2026-11-10 09:09:53",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-11-06",
@@ -771,7 +786,8 @@
     "tomorrow_focus_note": "11月9日先核板块，再核核心。",
     "risk_focus_note": "公告风险和分歧扩大均可改变预期。",
     "word_count_hint": 7030,
-    "updated_at": "2026-11-08 13:06:38"
+    "updated_at": "2026-11-08 13:06:38",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-11-02",
@@ -830,7 +846,8 @@
     "tomorrow_focus_note": "11月3日先看量能广度，再核梯队和题材跟随。",
     "risk_focus_note": "缺模式、唯一性、风险预算或触发就等待。",
     "word_count_hint": 32583,
-    "updated_at": "2026-11-03 10:16:55"
+    "updated_at": "2026-11-03 10:16:55",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-10-30",
@@ -887,7 +904,8 @@
     "tomorrow_focus_note": "11月2日先看反核持续与广度，再核个股量能。",
     "risk_focus_note": "强弱、阶段、地位、模式、预算和触发逐层确认。",
     "word_count_hint": 20684,
-    "updated_at": "2026-11-01 21:52:46"
+    "updated_at": "2026-11-01 21:52:46",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-10-29",
@@ -942,7 +960,8 @@
     "tomorrow_focus_note": "用户期待放量回流；弱修复和继续走弱必须保留。",
     "risk_focus_note": "不以核心标签豁免触发、预算或退出。",
     "word_count_hint": 23168,
-    "updated_at": "2026-10-29 22:20:48"
+    "updated_at": "2026-10-29 22:20:48",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-10-28",
@@ -1004,7 +1023,8 @@
     "tomorrow_focus_note": "机器人继续分化为原文基准，抢跑使分歧提前是备选情景。",
     "risk_focus_note": "没有新触发与失效条件不生成交易；分化日不乱接后排。",
     "word_count_hint": 41008,
-    "updated_at": "2026-10-28 22:22:06"
+    "updated_at": "2026-10-28 22:22:06",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-10-27",
@@ -1066,7 +1086,8 @@
     "tomorrow_focus_note": "天时→地利→题材→阶段→个股→地位→模式→仓位→买点→卖点",
     "risk_focus_note": "回流失败不自动切低位；赢家也会受失败者极端负反馈拖累。",
     "word_count_hint": 27341,
-    "updated_at": "2026-10-27 22:11:55"
+    "updated_at": "2026-10-27 22:11:55",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-10-26",
@@ -1128,7 +1149,8 @@
     "tomorrow_focus_note": "大盘→机器人→六只三板→量能与双唯一性→条件触发",
     "risk_focus_note": "首封不替代回封，赢者不孤立，败者极端负反馈也须观察。",
     "word_count_hint": 23989,
-    "updated_at": "2026-10-26 23:33:02"
+    "updated_at": "2026-10-26 23:33:02",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-10-23",
@@ -1190,7 +1212,8 @@
     "tomorrow_focus_note": "10/26以正常分化为原文基准，实际反馈决定动作",
     "risk_focus_note": "模式、预算、最大亏损及退出未齐，不执行新增",
     "word_count_hint": 29193,
-    "updated_at": "2026-10-26 09:37:37"
+    "updated_at": "2026-10-26 09:37:37",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-10-21",
@@ -1248,7 +1271,8 @@
     "tomorrow_focus_note": "10/22只核完整触发，缺一继续等待",
     "risk_focus_note": "模式、预算、最大亏损与失效动作未齐，不新增",
     "word_count_hint": 25209,
-    "updated_at": "2026-10-21 23:54:18"
+    "updated_at": "2026-10-21 23:54:18",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-10-16",
@@ -1306,7 +1330,8 @@
     "tomorrow_focus_note": "10/19先判断，再看模式内触发",
     "risk_focus_note": "预算、最大亏损与失效动作未填，不执行新增",
     "word_count_hint": 18923,
-    "updated_at": "2026-10-17 23:55:26"
+    "updated_at": "2026-10-17 23:55:26",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-10-09",
@@ -1363,7 +1388,8 @@
     "tomorrow_focus_note": "10/12先判断，再核真实承接与封板",
     "risk_focus_note": "预算、最大亏损与退出动作未填写，不执行新开仓",
     "word_count_hint": 12568,
-    "updated_at": "2026-10-11 10:47:32"
+    "updated_at": "2026-10-11 10:47:32",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-30",
@@ -1418,7 +1444,8 @@
     "tomorrow_focus_note": "10/8复市，先天时地利，再核核心量能",
     "risk_focus_note": "预算、最大亏损未填，不执行",
     "word_count_hint": 17471,
-    "updated_at": "2026-10-08 07:44:32"
+    "updated_at": "2026-10-08 07:44:32",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-29",
@@ -1495,7 +1522,8 @@
     "tomorrow_focus_note": "先看指数和负反馈，再看锂电池分化，最后确认核心主动性；顺序不能倒。",
     "risk_focus_note": "退潮反复、首日一致、高位一字、中位接力与未量化最大亏损。",
     "word_count_hint": 15000,
-    "updated_at": "2026-09-29 22:50:00"
+    "updated_at": "2026-09-29 22:50:00",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-24",
@@ -1571,7 +1599,8 @@
     "tomorrow_focus_note": "依次确认大盘承接、板块扩散、核心主动性与领涨性；顺序不能倒。",
     "risk_focus_note": "监管、高位核按钮、断板补跌、板块与个股背离、止损条件未量化。",
     "word_count_hint": 15000,
-    "updated_at": "2026-09-27 20:30:00"
+    "updated_at": "2026-09-27 20:30:00",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-23",
@@ -1655,7 +1684,8 @@
     "tomorrow_focus_note": "依次确认大盘承接、闽东电力与断板票止跌、4进5板上确认。",
     "risk_focus_note": "监管、高位断板补跌、封板率下降、科技冲高回落和未量化止损是主要风险。",
     "word_count_hint": 13914,
-    "updated_at": "2026-09-23 22:39:21"
+    "updated_at": "2026-09-23 22:39:21",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-22",
@@ -1745,7 +1775,8 @@
     "tomorrow_focus_note": "依次确认大盘放量承接、主线分歧质量、高位三锚量价，不追一致。",
     "risk_focus_note": "监管反馈、传媒前排批量开板、科技冲高回落和未量化止损是主要风险。",
     "word_count_hint": 14516,
-    "updated_at": "2026-09-22 23:15:13"
+    "updated_at": "2026-09-22 23:15:13",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-16",
@@ -1831,7 +1862,8 @@
     "tomorrow_focus_note": "先处理闽东，再看科技分化选强；双高潮不追。",
     "risk_focus_note": "AI安全证伪、旧周期负反馈、科技一致高开砸盘和闽东无助攻是主要风险。",
     "word_count_hint": 24729,
-    "updated_at": "2026-09-16 21:14:32"
+    "updated_at": "2026-09-16 21:14:32",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-15",
@@ -1940,7 +1972,8 @@
     "tomorrow_focus_note": "先看跌停是否收敛，再看闽东是否主动带风电续强，最后再看科技修复。",
     "risk_focus_note": "未设条件单、旧周期恋战、闽东烂板次日弱走、AI安全伪逻辑和PCB中位硬接是主要风险。",
     "word_count_hint": 9035,
-    "updated_at": "2026-09-16 00:56:01"
+    "updated_at": "2026-09-16 00:56:01",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-14",
@@ -2026,7 +2059,8 @@
     "tomorrow_focus_note": "先看龙版传媒负反馈与跌停数，再看消费、电力，最后验证AI安全、PCB及两条2进3支线。",
     "risk_focus_note": "退潮期追中位、连续一字开板无承接、科技单日骗炮和监管距离误判是主要风险。",
     "word_count_hint": 11871,
-    "updated_at": "2026-09-15 01:02:44"
+    "updated_at": "2026-09-15 01:02:44",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-09",
@@ -2118,7 +2152,8 @@
     "tomorrow_focus_note": "先看亚盛地板检验与百大回封，再看消费、农业低位补涨及通信容量。",
     "risk_focus_note": "亚盛封死跌停拖累百大、农业高低位一起杀和通信假回流是主要风险。",
     "word_count_hint": 11549,
-    "updated_at": "2026-09-09 23:51:19"
+    "updated_at": "2026-09-09 23:51:19",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-08",
@@ -2203,7 +2238,8 @@
     "tomorrow_focus_note": "先看指数与跌停结构，再看4进5卡位和化工2进3；确认前不追一致。",
     "risk_focus_note": "4进5全败、机器人不回流、农业化工后排兑现和科技继续缩量是主要风险。",
     "word_count_hint": 13534,
-    "updated_at": "2026-09-08 21:45:41"
+    "updated_at": "2026-09-08 21:45:41",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-07",
@@ -2288,7 +2324,8 @@
     "tomorrow_focus_note": "先看指数不回吐，再看3进4唯一最强与通信容量承接；确认前不追高潮后排。",
     "risk_focus_note": "高潮次日后排兑现、3进4全败、龙版高位负反馈和持仓罗牛山分支证伪是主要风险。",
     "word_count_hint": 13005,
-    "updated_at": "2026-09-08 08:06:43"
+    "updated_at": "2026-09-08 08:06:43",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-09-04",
@@ -2408,7 +2445,8 @@
     "tomorrow_focus_note": "先看指数止跌，再看养殖一字/超预期、容量承接和后排补板；确认前轻仓。",
     "risk_focus_note": "养殖爆发次日不及预期、高位AI应用负反馈、科技继续补跌与周末事件一致预期是主要风险。",
     "word_count_hint": 14960,
-    "updated_at": "2026-09-05 23:10:27"
+    "updated_at": "2026-09-05 23:10:27",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-08-14",
@@ -2492,7 +2530,8 @@
     "tomorrow_focus_note": "先看指数承接，再看CPO梯队与容量，最后看华西能否主动转强回封；确认前不加仓。",
     "risk_focus_note": "短线退潮、周末一致预期、CPO高开兑现、医药监管和非核心小仓拖延是主要风险。",
     "word_count_hint": 10597,
-    "updated_at": "2026-08-15 10:13:04"
+    "updated_at": "2026-08-15 10:13:04",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-08-13",
@@ -2587,7 +2626,8 @@
     "tomorrow_focus_note": "指数不反包先防守；百花/哈药不退潮才看医药补涨，科技弱才看电力。",
     "risk_focus_note": "放量破位、高位缩量、医药监管、科技假回流和独立抱团外推后排风险。",
     "word_count_hint": 13254,
-    "updated_at": "2026-08-14 02:00:34"
+    "updated_at": "2026-08-14 02:00:34",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-08-12",
@@ -2672,7 +2712,8 @@
     "tomorrow_focus_note": "先看秦安股份5板换手；机器人不成就看科技与指数共振，百花只观察监管后反核。",
     "risk_focus_note": "高潮后分化、价升量缩、高标监管、连续缩量和多题材后排轮动风险。",
     "word_count_hint": 17354,
-    "updated_at": "2026-08-13 18:56:13"
+    "updated_at": "2026-08-13 18:56:13",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-08-11",
@@ -2755,7 +2796,8 @@
     "tomorrow_focus_note": "明日先处理百花医药和秦安股份，再看医药补涨、机器人分化承接、科技共振回流。",
     "risk_focus_note": "高标监管压力、机器人持续性未确认、非主线后排杂毛负反馈。",
     "word_count_hint": 14977,
-    "updated_at": "2026-08-12 19:21:38"
+    "updated_at": "2026-08-12 19:21:38",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-08-10",
@@ -2837,7 +2879,8 @@
     "tomorrow_focus_note": "明日受爱丽家居停牌和百花医药异常波动影响，高位大分歧中选强。",
     "risk_focus_note": "无量加速不买，回封失败不买，竞争题材不双押。",
     "word_count_hint": 14363,
-    "updated_at": "2026-08-11 07:34:15"
+    "updated_at": "2026-08-11 07:34:15",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-22",
@@ -2924,7 +2967,8 @@
     "tomorrow_focus_note": "立新能源：6板能顶住且开得不错可加大仓；看7板兑现；美利云：可小仓加，核心看能否摆脱科技负反馈；华银电力：辅助确认电力梯队强度",
     "risk_focus_note": "立新能源：7板接近100%异动空间；高位放量烂板/炸板；美利云：算力与科技仍有挂钩，易被半导体拖累；华银电力：跟风龙掉队会削弱电力一致性",
     "word_count_hint": 14272,
-    "updated_at": "2026-07-23 03:08:20"
+    "updated_at": "2026-07-23 03:08:20",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-20",
@@ -3011,7 +3055,8 @@
     "tomorrow_focus_note": "立新能源：若电力梯队继续完整，可小仓试水；大唐发电/华电辽能/华银电力/湖南发展：用来验证板块强度，不作为弹性主攻；哈药股份：只看趋势承接与板块修复，不再无条件格局",
     "risk_focus_note": "立新能源：卡位题材，持续性不确定；大唐发电/华电辽能/华银电力/湖南发展：容量票若冲高回落会拖累立新能源；哈药股份：医药板块仍弱，后排负反馈未完全解除",
     "word_count_hint": 11031,
-    "updated_at": "2026-07-20 23:41:21"
+    "updated_at": "2026-07-20 23:41:21",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-16",
@@ -3115,7 +3160,8 @@
     "tomorrow_focus_note": "哈药股份：一字板或大高开快速封板，带动医药回流；万邦医药：趋势继续向上，强承接；片仔癀：继续承接医药容量资金",
     "risk_focus_note": "哈药股份：平开/低开、炸板不回封、高位情绪被恒尚节能拖累；万邦医药：若大阴或冲高回落，趋势端转弱；片仔癀：容量票走弱会削弱医药厚度",
     "word_count_hint": 12186,
-    "updated_at": "2026-07-19 01:31:46"
+    "updated_at": "2026-07-19 01:31:46",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-15",
@@ -3206,7 +3252,8 @@
     "tomorrow_focus_note": "哈药股份：5板加速或分歧换手；总龙第一候选；凯莱英：哈药买不到时备选；药明康德：医药容量确认",
     "risk_focus_note": "哈药股份：一字买不到；分歧过大则弱；凯莱英：中军弹性不如龙头；药明康德：后排跟风化",
     "word_count_hint": 11648,
-    "updated_at": "2026-07-16 06:38:26"
+    "updated_at": "2026-07-16 06:38:26",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-10",
@@ -3294,7 +3341,8 @@
     "tomorrow_focus_note": "159516：必须强修复；588170：看科创与半导体修复；新网宇达：前排一字/强封确认",
     "risk_focus_note": "159516：无修复则趋势转弱，不再摊平；588170：继续弱则减仓或离场；新网宇达：若高开低走则一日游风险",
     "word_count_hint": 12746,
-    "updated_at": "2026-07-10 22:22:11"
+    "updated_at": "2026-07-10 22:22:11",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-09",
@@ -3378,7 +3426,8 @@
     "tomorrow_focus_note": "半导体设备ETF 159516：横盘承接或温和分化；芯片ETF：主升三确认工具；科创半导体ETF：继续承接",
     "risk_focus_note": "半导体设备ETF 159516：二高潮追尖；芯片ETF：科技集体回落；科创半导体ETF：高位分歧",
     "word_count_hint": 12604,
-    "updated_at": "2026-07-10 00:19:44"
+    "updated_at": "2026-07-10 00:19:44",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-08",
@@ -3469,7 +3518,8 @@
     "tomorrow_focus_note": "大恒科技：主动领涨并带机器人全面回流；大名城：算力分化中抗住，最好晋级三板；星网锐捷：继续趋势走强，不能高开低走",
     "risk_focus_note": "大恒科技：机器人不回流则孤立，成龙失败；大名城：地产/超跌反弹属性、算力正宗性被考验；星网锐捷：异动、高位分化、兑现",
     "word_count_hint": 11664,
-    "updated_at": "2026-07-08 19:59:29"
+    "updated_at": "2026-07-08 19:59:29",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-07",
@@ -3553,7 +3603,8 @@
     "tomorrow_focus_note": "埃斯顿：强回流核心锚，可0.5-1成试错；大恒科技：转强确认可0.5-1成试错；恒尚节能：只作高标情绪观察",
     "risk_focus_note": "埃斯顿：高人气兑现；大恒科技：烂板次日走弱；恒尚节能：补跌结束",
     "word_count_hint": 8539,
-    "updated_at": "2026-07-07 23:10:25"
+    "updated_at": "2026-07-07 23:10:25",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-06",
@@ -3636,7 +3687,8 @@
     "tomorrow_focus_note": "机器人ETF：强回流则继续拿2-3天；埃斯顿：弱转强/强承接；雷赛智能：快速修复炸板阴影",
     "risk_focus_note": "机器人ETF：无回流则必须走；埃斯顿：人气高但资金撤退；雷赛智能：再弱则确认前排失败",
     "word_count_hint": 10603,
-    "updated_at": "2026-07-06 21:11:34"
+    "updated_at": "2026-07-06 21:11:34",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-03",
@@ -3723,7 +3775,8 @@
     "tomorrow_focus_note": "科创新材料/新材料ETF：对了冲高兑现；错了条件单止损；不恋战；机器人ETF（广发/易方达等待确认）：等大阳线突破后延续1-2天，再等缩量回调阴线上车；航空航天ETF/商业航天ETF：等回调承接；中超控股能带板块再看",
     "risk_focus_note": "科创新材料/新材料ETF：弱修复不是反转，反弹出清阶段不能变信仰仓；机器人ETF（广发/易方达等待确认）：高潮日硬追容易吃回落，个股难选；航空航天ETF/商业航天ETF：商业航天不是最想做方向，持续性未确认",
     "word_count_hint": 15653,
-    "updated_at": "2026-07-03 23:24:56"
+    "updated_at": "2026-07-03 23:24:56",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-02",
@@ -3810,7 +3863,8 @@
     "tomorrow_focus_note": "海南海药：五板/身位继续超预期，最好缩量一字或高开快速封死；正确则考虑68%加到80%；美诺华：若创新药回流可观察扩散；京东方A：科技修复只看它这种能扛住的人气核心",
     "risk_focus_note": "海南海药：主力出货、炸板、板块不回流；美诺华：不能替代海南海药总龙地位；京东方A：主力大额流出后修复难度高",
     "word_count_hint": 14355,
-    "updated_at": "2026-07-02 23:54:00"
+    "updated_at": "2026-07-02 23:54:00",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-07-01",
@@ -3903,7 +3957,8 @@
     "tomorrow_focus_note": "太极实业：带动存储/芯片修复；海南海药：顶 4 板并带动创新药；华安证券：看金融持续性",
     "risk_focus_note": "太极实业：若冲高不持续，修复兑现；海南海药：市场性、领涨性未完全打满；华安证券：金融可能一日轮动",
     "word_count_hint": 17485,
-    "updated_at": "2026-07-01 19:55:30"
+    "updated_at": "2026-07-01 19:55:30",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-30",
@@ -3996,7 +4051,8 @@
     "tomorrow_focus_note": "7.1 看芯片回落幅度、ETF做T节奏、机器人前排一字和后排新增首板。",
     "risk_focus_note": "防高潮次日过度一致反杀，防机器人前排不及预期，防后排开超市。",
     "word_count_hint": 16584,
-    "updated_at": "2026-06-30 23:10:50"
+    "updated_at": "2026-06-30 23:10:50",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-29",
@@ -4100,7 +4156,8 @@
     "tomorrow_focus_note": "6.30 先看负反馈是否继续，再看 588170 和创新药中军承接，不符合条件就继续空仓。",
     "risk_focus_note": "防高位科技假修复，防医药一日游，防把轮动题材当主线，防口述股票名误识别。",
     "word_count_hint": 11470,
-    "updated_at": "2026-06-29 19:07:44"
+    "updated_at": "2026-06-29 19:07:44",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-18",
@@ -4204,7 +4261,8 @@
     "tomorrow_focus_note": "6.22重点看诺德是否反包带队、旭光是否打开5板高度、科技核心大票是否普遍回流，以及监管红线高位票能否成功绕异动。",
     "risk_focus_note": "防PCB板块整体开差、防高位监管票爆量转弱、防把断板强趋势误判成已经成熟的确定模式。",
     "word_count_hint": 14774,
-    "updated_at": "2026-06-18 21:23:32"
+    "updated_at": "2026-06-18 21:23:32",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-17",
@@ -4323,7 +4381,8 @@
     "tomorrow_focus_note": "6/18 重点看诺德股份开板回封、持仓是否给5%-8%强度、芯片高潮后通信/MLCC/PCB是否继续良性轮动。",
     "risk_focus_note": "防高开兑现、防把趋势主升误判成连板主升、防监管压力票硬追。",
     "word_count_hint": 12775,
-    "updated_at": "2026-06-17 19:54:05"
+    "updated_at": "2026-06-17 19:54:05",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-16",
@@ -4435,7 +4494,8 @@
     "tomorrow_focus_note": "6/17 重点看低开不杀、回踩不破、回拉最快、回封最强的主线核心。",
     "risk_focus_note": "不追高潮一致，不把普涨误判成连板龙头周期，不碰地产航天消费等非主线扩散。",
     "word_count_hint": 16213,
-    "updated_at": "2026-06-16 20:06:20"
+    "updated_at": "2026-06-16 20:06:20",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-15",
@@ -4529,7 +4589,8 @@
     "tomorrow_focus_note": "6/16重点看指数回踩不破、科技核心票分化后承接和首板高潮后的淘汰率。",
     "risk_focus_note": "不追高潮，不做随机一进二，不把非科技主线票重新定义为核心。",
     "word_count_hint": 10275,
-    "updated_at": "2026-06-15 22:46:08"
+    "updated_at": "2026-06-15 22:46:08",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-12",
@@ -4660,7 +4721,8 @@
     "tomorrow_focus_note": "6/15重点看指数回落后的承接、三条主线分歧后的核心抗跌和资金是否继续选择断板趋势。",
     "risk_focus_note": "中化国际仓位偏重、宿迁联盛/和远气体监管压制、科技线退潮、纯连板修复不及预期。",
     "word_count_hint": 10955,
-    "updated_at": "2026-06-12 22:36:03"
+    "updated_at": "2026-06-12 22:36:03",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-11",
@@ -4750,7 +4812,8 @@
     "tomorrow_focus_note": "6/12 重点验证 3 板是否突破、材料端是否扩散、旧主线是否只是弱修复。",
     "risk_focus_note": "高位抱团补跌、断板负反馈、题材一日游、旧主线反包幻想、无龙头周期重仓接力。",
     "word_count_hint": 16214,
-    "updated_at": "2026-06-11 22:06:50"
+    "updated_at": "2026-06-11 22:06:50",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-10",
@@ -4854,7 +4917,8 @@
     "tomorrow_focus_note": "6/11重点看天娱数科4进5领涨确认、AI应用/机器人/物理AI一起回流、半导体延续、工业气体承接、双星新材是否做MLCC核心。",
     "risk_focus_note": "高标一致兑现、炸板不能快速回封、断板池负反馈、大科技后排继续杀跌、电力抱团退潮延续。",
     "word_count_hint": 14758,
-    "updated_at": "2026-06-10 19:49:24"
+    "updated_at": "2026-06-10 19:49:24",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-09",
@@ -4981,7 +5045,8 @@
     "tomorrow_focus_note": "6/10重点看天娱数科3进4转强、金安国纪/埃斯顿2进3主动性、科技趋势分歧承接。",
     "risk_focus_note": "高潮次日分歧兑现、天娱数科继续走烂、二板卡位失败、煤炭旧高位继续负反馈。",
     "word_count_hint": 16002,
-    "updated_at": "2026-06-09 23:02:40"
+    "updated_at": "2026-06-09 23:02:40",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-08",
@@ -5142,7 +5207,8 @@
     "tomorrow_focus_note": "6/9重点看9点煤炭期货、煤炭板块回流、大有能源能否平低开直线封死，以及天娱数科是否抗跌卡位中重科技。",
     "risk_focus_note": "煤炭期货不修复、大有能源上板封不死/炸板、盘中跌至-5%、天娱数科卡位失败。",
     "word_count_hint": 20115,
-    "updated_at": "2026-06-08 23:21:16"
+    "updated_at": "2026-06-08 23:21:16",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-05",
@@ -5352,7 +5418,8 @@
     "tomorrow_focus_note": "下周一先处理持仓，再观察大有能源总龙确认、机器人三锚留存、MLCC/玻璃基板抗跌穿越。",
     "risk_focus_note": "先规避老主流强分歧继续确认、机器人高潮后后排回落、重仓总龙主观格局。",
     "word_count_hint": 11664,
-    "updated_at": "2026-06-05 23:41"
+    "updated_at": "2026-06-05 23:41",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-04",
@@ -5532,7 +5599,8 @@
     "tomorrow_focus_note": "先处理持仓，再看计划内核心；强修复不是乱买理由。",
     "risk_focus_note": "5板兑现、情绪票不及预期、监管压力、计划外扩散。",
     "word_count_hint": 8588,
-    "updated_at": "2026-06-04"
+    "updated_at": "2026-06-04",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-03",
@@ -5681,7 +5749,8 @@
     "tomorrow_focus_note": "先处理弱势二线，再做煤炭第一名；CPO只看核心承接。",
     "risk_focus_note": "监管异动、二线票幻想穿越、无止损计划的盘中拖延。",
     "word_count_hint": 12121,
-    "updated_at": "2026-06-03"
+    "updated_at": "2026-06-03",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-02",
@@ -5801,7 +5870,8 @@
       "煤炭低估"
     ],
     "summary_headline": "缩量小修复不是强修复：资金高低切，MLCC/CPO/AI PC看核心承接，电力等分歧回流。",
-    "research_bucket": "反思复盘"
+    "research_bucket": "反思复盘",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-06-01",
@@ -5956,7 +6026,8 @@
     "risk_focus_note": "首板繁荣不能等同连板生态修复；五板以上高度压制、科技趋势破位和AI映射兑现都是明日主要风险。",
     "research_bucket": "反思复盘",
     "word_count_hint": 10026,
-    "updated_at": "2026-06-01 19:59"
+    "updated_at": "2026-06-01 19:59",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-05-29",
@@ -6044,7 +6115,8 @@
     "risk_focus_note": "超级冰点不是无脑反弹点，科技退潮未止前不做后排幻想；弱票卖点必须按纪律触发。",
     "research_bucket": "反思复盘",
     "word_count_hint": 7449,
-    "updated_at": "2026-05-29 18:21"
+    "updated_at": "2026-05-29 18:21",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-05-28",
@@ -6154,7 +6226,8 @@
     "risk_focus_note": "量能未明显放大，修复后若无承接需防轮动回落；条件单和亏损后加单是操作风险重点。",
     "research_bucket": "反思复盘",
     "word_count_hint": 7964,
-    "updated_at": "2026-05-28 21:49"
+    "updated_at": "2026-05-28 21:49",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-05-27",
@@ -6277,7 +6350,8 @@
     "risk_focus_note": "若仍无有效修复，风险级别上调；电力监管约束和后排负反馈都要重点规避。",
     "research_bucket": "反思复盘",
     "word_count_hint": 10355,
-    "updated_at": "2026-05-27 21:15"
+    "updated_at": "2026-05-27 21:15",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-05-26",
@@ -6365,7 +6439,8 @@
     "risk_focus_note": "若完全没有修复，直接上调风险级别；后排负反馈仍大时，减少出手并回避杂毛。",
     "research_bucket": "反思复盘",
     "word_count_hint": 10698,
-    "updated_at": "2026-05-26 20:02"
+    "updated_at": "2026-05-26 20:02",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-05-25",
@@ -6442,7 +6517,8 @@
     "risk_focus_note": "芯片高潮次日不早盘追高，后排杂毛和非科技题材零仓规避。",
     "research_bucket": "反思复盘",
     "word_count_hint": 9705,
-    "updated_at": "2026-05-26 00:59"
+    "updated_at": "2026-05-26 00:59",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-05-22",
@@ -6506,7 +6582,8 @@
     "risk_focus_note": "先规避提前识别高位独立龙崩盘风险，全面回避利仁科技、威龙股份，成功规避大面回撤",
     "research_bucket": "反思复盘",
     "word_count_hint": 4889,
-    "updated_at": "2026-05-24 15:35"
+    "updated_at": "2026-05-24 15:35",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-05-20",
@@ -6582,7 +6659,8 @@
     "risk_focus_note": "先规避风控层面：芯片高潮后强分化的断板风险需要更早前置，缩量前排不爆量就必须直接放弃",
     "research_bucket": "反思复盘",
     "word_count_hint": 4177,
-    "updated_at": "2026-05-23 21:14"
+    "updated_at": "2026-05-23 21:14",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-05-19",
@@ -6650,7 +6728,8 @@
     "risk_focus_note": "先规避小题材离场滞后：滨化股份（三天小题材）未严格执行第三天竞价离场，卖出偏晚",
     "research_bucket": "反思复盘",
     "word_count_hint": 3552,
-    "updated_at": "2026-05-19 23:37"
+    "updated_at": "2026-05-19 23:37",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-05-13",
@@ -6724,7 +6803,8 @@
     "risk_focus_note": "先规避操作适配：只做主线核心分歧低吸、板上确认接力、辨识度龙头持股；不追高后排、不博弈退潮板块回流",
     "research_bucket": "反思复盘",
     "word_count_hint": 5168,
-    "updated_at": "2026-05-12 21:51"
+    "updated_at": "2026-05-12 21:51",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-05-08",
@@ -6799,7 +6879,8 @@
     "risk_focus_note": "先规避操作适配：只做主线核心分歧低吸、板上确认接力、辨识度龙头持股；不追高后排、不博弈退潮板块回流",
     "research_bucket": "反思复盘",
     "word_count_hint": 2384,
-    "updated_at": "2026-05-08 22:16"
+    "updated_at": "2026-05-08 22:16",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-04-23",
@@ -6873,7 +6954,8 @@
     "risk_focus_note": "规避触碰异动的标的，风险意识在线",
     "research_bucket": "反思复盘",
     "word_count_hint": 7347,
-    "updated_at": "2026-04-23 22:27"
+    "updated_at": "2026-04-23 22:27",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-04-21",
@@ -7056,7 +7138,8 @@
     "risk_focus_note": "先规避商业航天连续高潮后接力谨慎，只看前排辨识度，后排和无辨识度首板不接",
     "research_bucket": "反思复盘",
     "word_count_hint": 7177,
-    "updated_at": "2026-04-21 23:24"
+    "updated_at": "2026-04-21 23:24",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-04-20",
@@ -7227,7 +7310,8 @@
     "risk_focus_note": "先规避高潮次日不追商业航天后排，只看前排核心反馈，不做情绪跟风",
     "research_bucket": "反思复盘",
     "word_count_hint": 6080,
-    "updated_at": "2026-04-20 22:33"
+    "updated_at": "2026-04-20 22:33",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-04-16",
@@ -7302,7 +7386,8 @@
     "risk_focus_note": "先规避布局存储芯片趋势标的（德明利、银方威托），依托板块强势趋势，获得稳定收益，规避了跟风标的的风险",
     "research_bucket": "反思复盘",
     "word_count_hint": 7267,
-    "updated_at": "2026-04-16 19:30"
+    "updated_at": "2026-04-16 19:30",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-04-15",
@@ -7375,7 +7460,8 @@
     "risk_focus_note": "先规避只做前排核心，跟风不接力；明日看延续性，弱则兑现",
     "research_bucket": "反思复盘",
     "word_count_hint": 3235,
-    "updated_at": "2026-04-16 19:05"
+    "updated_at": "2026-04-16 19:05",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-04-14",
@@ -7451,7 +7537,8 @@
     "risk_focus_note": "先规避核心标的原则：只做主线、只做辨识度、只做突破/反包/龙回头，不做中位接力、不做非主线，规避未解禁监管标的",
     "research_bucket": "反思复盘",
     "word_count_hint": 6638,
-    "updated_at": "2026-04-15 18:07"
+    "updated_at": "2026-04-15 18:07",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-04-10",
@@ -7522,7 +7609,8 @@
     "risk_focus_note": "先规避液冷大会前不盲目追高，聚焦前排核心",
     "research_bucket": "反思复盘",
     "word_count_hint": 4147,
-    "updated_at": "2026-04-13 06:59"
+    "updated_at": "2026-04-13 06:59",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-04-08",
@@ -7583,7 +7671,8 @@
     "risk_focus_note": "先规避放量普涨+主线虹吸+旧抱团崩盘；资金只做科技主线辨识度，放弃避险、轮动、中位跟风",
     "research_bucket": "反思复盘",
     "word_count_hint": 4971,
-    "updated_at": "2026-04-12 23:02"
+    "updated_at": "2026-04-12 23:02",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-04-03",
@@ -7654,7 +7743,8 @@
     "risk_focus_note": "先规避医药风险：重药控股无法顶一字、津药药业深水开，板块分歧延续，放弃追高；核心标扛不住监管压力，进入震荡",
     "research_bucket": "反思复盘",
     "word_count_hint": 7682,
-    "updated_at": "2026-04-08 23:14"
+    "updated_at": "2026-04-08 23:14",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-04-02",
@@ -7721,7 +7811,8 @@
     "risk_focus_note": "先规避医药主升后或迎分歧，以分歧低吸为主，不追高位加速；石油石化受外围波动影响，且A股认可度不足，轻仓参与、严格止损；短线冰点延…",
     "research_bucket": "反思复盘",
     "word_count_hint": 6757,
-    "updated_at": "2026-04-03 23:43"
+    "updated_at": "2026-04-03 23:43",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-04-01",
@@ -7791,7 +7882,8 @@
     "risk_focus_note": "先规避明日延续割裂行情，接力环境仍差，谨防次强炸板、退潮板块补跌",
     "research_bucket": "反思复盘",
     "word_count_hint": 7346,
-    "updated_at": "2026-04-02 22:26"
+    "updated_at": "2026-04-02 22:26",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-03-24",
@@ -7865,7 +7957,8 @@
     "risk_focus_note": "先规避明日强分歧下，非主线轮动标的将率先分化，避免伸手杂毛标的，防止吃面",
     "research_bucket": "反思复盘",
     "word_count_hint": 9847,
-    "updated_at": "2026-03-30 20:44"
+    "updated_at": "2026-03-30 20:44",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-03-23",
@@ -7937,7 +8030,8 @@
     "risk_focus_note": "先规避情绪风险：今日情绪极端冰点，明日虽有弱修复预期，但熊市情绪反复，若修复不及预期，可能出现二次杀跌，需严控仓位，不盲目乐观，…",
     "research_bucket": "反思复盘",
     "word_count_hint": 10421,
-    "updated_at": "2026-03-24 23:14"
+    "updated_at": "2026-03-24 23:14",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-03-20",
@@ -8006,7 +8100,8 @@
     "risk_focus_note": "先规避说明：基于当日实盘观察，明确各板块分歧级别、核心活口标的、掉队破位标的及实操结论，聚焦超短可交易性，无价值标的直接放弃",
     "research_bucket": "反思复盘",
     "word_count_hint": 8841,
-    "updated_at": "2026-03-23 23:29"
+    "updated_at": "2026-03-23 23:29",
+    "risk_policy_version": "nav-hwm-v2"
   },
   {
     "date_iso": "2026-03-19",
@@ -8075,6 +8170,7 @@
     "risk_focus_note": "先规避仅跟踪华电能源这一只标的，其余电网标的全部放弃，不做任何跟风尝试",
     "research_bucket": "反思复盘",
     "word_count_hint": 8584,
-    "updated_at": "2026-03-21 15:40"
+    "updated_at": "2026-03-21 15:40",
+    "risk_policy_version": "nav-hwm-v2"
   }
 ]

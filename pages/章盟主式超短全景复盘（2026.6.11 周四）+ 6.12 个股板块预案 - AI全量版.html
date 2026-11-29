@@ -245,7 +245,7 @@
 </details>
 </nav>
 </aside>
-    <main class="content">
+    <main class="content"><aside data-nav-policy-notice style="padding:12px 20px;border-bottom:1px solid #d4dfd9;background:#f1f7f4;color:#244d3e">现行风控按当周单位净值高点回撤核验。下文历史反思、原预案及旧口径记录原样保留，不代表当前许可，也不推定历史净值。</aside>
       <section class="hero">
         <div class="hero-kicker">Personal A-Share Recap · 2026.06.11</div>
         <h1>章盟主式超短全景复盘（2026.6.11 周四）+ 6.12 个股板块预案 - AI全量版</h1>
@@ -852,7 +852,7 @@
   <div class="item-card"><span class="item-index">3</span><p>我这笔最多亏多少？进场前先确定最大亏损，不允许进场后临时扩大亏损。</p></div>
 
   <h3 id="editable-operation-table" class="subchapter-title">可编辑交易计划表</h3>
-  <section class="plan-editor" data-operation-plan>
+  <aside data-legacy-tools-notice style="padding:16px;border:1px solid #bd9b60;background:#fff8e9"><strong>旧版执行工具已停用</strong><p>本表仅保留历史草稿。编辑、重置及导出均不作为现行执行工具；原本地记录未删除。</p><p>当周单位净值高点回撤达到5%，暂停常规试错与计划外新开仓；仅盘前明确定义的冰点转暖强信号允许1至2成极小仓验证，全部例外合计不超过20%，不是每票20%；其他更严风控优先。单位净值须来自已剔除出入金影响、扣除费用的台账，周初净值计入高点，不能用账户余额或周初权益收益代替。周内回升不自动恢复常规预算。月亏15%保持谨慎，账户/退潮15%独立红线不能被例外豁免。旧v1保留但须按新口径复核，不推定历史净值或触发日期；新周重新核验，已有持仓按原退出计划管理。</p></aside><section class="plan-editor" data-operation-plan inert aria-disabled="true" data-nav-legacy-disabled="true">
     <div class="plan-toolbar">
       <button type="button" data-add-row="目前持仓票">新增持仓票</button>
       <button type="button" data-add-row="计划内票">新增计划内票</button>
@@ -867,7 +867,7 @@
   </section>
 
   <h3 id="holding-handling-table" class="subchapter-title">持仓处理计划表</h3>
-  <section class="holding-plan-editor" data-holding-plan>
+  <aside data-legacy-tools-notice style="padding:16px;border:1px solid #bd9b60;background:#fff8e9"><strong>旧版执行工具已停用</strong><p>本表仅保留历史草稿。编辑、重置及导出均不作为现行执行工具；原本地记录未删除。</p><p>当周单位净值高点回撤达到5%，暂停常规试错与计划外新开仓；仅盘前明确定义的冰点转暖强信号允许1至2成极小仓验证，全部例外合计不超过20%，不是每票20%；其他更严风控优先。单位净值须来自已剔除出入金影响、扣除费用的台账，周初净值计入高点，不能用账户余额或周初权益收益代替。周内回升不自动恢复常规预算。月亏15%保持谨慎，账户/退潮15%独立红线不能被例外豁免。旧v1保留但须按新口径复核，不推定历史净值或触发日期；新周重新核验，已有持仓按原退出计划管理。</p></aside><section class="holding-plan-editor" data-holding-plan inert aria-disabled="true" data-nav-legacy-disabled="true">
     <div class="plan-toolbar">
       <button type="button" data-add-holding-row>新增持仓处理</button>
       <button type="button" data-export-holding>导出CSV</button>
@@ -889,7 +889,8 @@
   <script type="application/json" data-holding-defaults>[{&quot;theme&quot;: &quot;半导体材料 / 芯片上游&quot;, &quot;stock&quot;: &quot;康强电子&quot;, &quot;positionSize&quot;: &quot;13.8%&quot;, &quot;position&quot;: &quot;接力套利 / 观察试错&quot;, &quot;dayGain&quot;: &quot;待核验&quot;, &quot;limitStatus&quot;: &quot;2板口述/纯半导体强度锚，非主仓&quot;, &quot;nextOpen&quot;: &quot;有 3%-4% 以上溢价优先处理；若低于预期，先看承接再决定是否直接走&quot;, &quot;nextIntraday&quot;: &quot;冲高不封、放量回落或半导体材料不回流时兑现；强于预期才继续观察&quot;, &quot;nextStrategy&quot;: &quot;冲高兑现套利 / 走弱止损&quot;, &quot;themeToday&quot;: &quot;半导体本体一般，上游材料更强；康强电子是纯半导体强度锚&quot;, &quot;themeNext&quot;: &quot;看美股科技与 A 股半导体材料是否回流，不能预设主升&quot;, &quot;stopLoss&quot;: &quot;弱于预期、冲高回落、板块不回流或亏损接近 2% 时离场&quot;}]</script>
 </section>
 
-<script data-operation-plan-template-script>
+<script data-operation-plan-template-script>const navReadOnlyStorage={getItem:key=>window.localStorage.getItem(key),setItem:(key,value)=>{if(!/^a-share-(?:operation-plan|holding-plan)-/.test(key))window.localStorage.setItem(key,value);},removeItem:key=>{if(!/^a-share-(?:operation-plan|holding-plan)-/.test(key))window.localStorage.removeItem(key);}};
+
 (function(){
   const root = document.querySelector('[data-operation-plan]');
   if(!root) return;
@@ -936,7 +937,7 @@
   const esc = value => String(value ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
   const unique = values => Array.from(new Set(values.filter(Boolean)));
   const safeLocalSet = (key, value) => {
-    try { localStorage.setItem(key, value); return true; } catch(error) { return false; }
+    try { navReadOnlyStorage.setItem(key, value); return true; } catch(error) { return false; }
   };
   const rowIndexFromButton = (button, dataName) => {
     const raw = button?.dataset?.[dataName];
@@ -978,10 +979,10 @@
       }));
   };
   let rows;
-  try { rows = JSON.parse(localStorage.getItem(storageKey) || localStorage.getItem(legacyKey) || 'null') || cloneDefaults(); } catch(error) { rows = cloneDefaults(); }
+  try { rows = JSON.parse(navReadOnlyStorage.getItem(storageKey) || navReadOnlyStorage.getItem(legacyKey) || 'null') || cloneDefaults(); } catch(error) { rows = cloneDefaults(); }
   rows = rows.map(normalizeRow);
   let options;
-  try { options = JSON.parse(localStorage.getItem(optionsKey) || 'null') || optionDefaults; } catch(error) { options = optionDefaults; }
+  try { options = JSON.parse(navReadOnlyStorage.getItem(optionsKey) || 'null') || optionDefaults; } catch(error) { options = optionDefaults; }
   options = {position:unique([...(optionDefaults.position||[]),...(options.position||[]),...rows.flatMap(row=>row.position||[])]),nextStrategy:unique([...(optionDefaults.nextStrategy||[]),...(options.nextStrategy||[]),...rows.flatMap(row=>row.nextStrategy||[])])};
   const saveOptions = () => safeLocalSet(optionsKey, JSON.stringify(options));
   const save = () => {
@@ -1071,7 +1072,7 @@
     const holdingBody = holdingRoot.querySelector('[data-holding-plan-body]');
     const holdingStatus = holdingRoot.querySelector('[data-holding-save-status]');
     let holdingRows;
-    try { holdingRows = JSON.parse(localStorage.getItem(holdingStorageKey) || 'null') || deriveHoldingDefaults(); } catch(error) { holdingRows = deriveHoldingDefaults(); }
+    try { holdingRows = JSON.parse(navReadOnlyStorage.getItem(holdingStorageKey) || 'null') || deriveHoldingDefaults(); } catch(error) { holdingRows = deriveHoldingDefaults(); }
     holdingRows = holdingRows.map(normalizeHoldingRow);
     const saveHolding = () => {
       const ok = safeLocalSet(holdingStorageKey, JSON.stringify(holdingRows));

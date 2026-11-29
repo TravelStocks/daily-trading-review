@@ -39,7 +39,7 @@
 <details class="toc-node" open><summary><a href="#chapter-14-十四-口述信息全量归档与待确认信息-d62038">十四、口述信息全量归档与待确认信息</a><span>展开</span></summary><div class="toc-children"><a href="#sub-14-1-一-口述中已纳入的关键票池-446b2a">（一）口述中已纳入的关键票池</a><a href="#sub-14-2-二-口述关键规则归档-357ef1">（二）口述关键规则归档</a><a href="#sub-14-3-三-待确认信息-f07930">（三）待确认信息</a></div></details>
 <details class="toc-node" open><summary><a href="#operation-plan">十五、今日操作计划</a><span>展开</span></summary><div class="toc-children"><a href="#operation-kiss">操作与情绪复盘（KISS模型）</a><a href="#theme-rhythm-run">题材节奏运行</a><a href="#operation-process-review">正确复盘重点</a><a href="#operation-plan-three-questions">书面计划三问</a><a href="#editable-operation-table">可编辑交易计划表</a><a href="#holding-handling-table">持仓处理计划表</a></div></details>
     </aside>
-    <main class="content">
+    <main class="content"><aside data-nav-policy-notice style="padding:12px 20px;border-bottom:1px solid #d4dfd9;background:#f1f7f4;color:#244d3e">现行风控按当周单位净值高点回撤核验。下文历史反思、原预案及旧口径记录原样保留，不代表当前许可，也不推定历史净值。</aside>
       <section class="hero">
         <div class="hero-kicker">Daily A-Share Review · 2026.07.20</div>
         <h1>章盟主式超短全景复盘（2026.7.17 周五 + 2026.7.20 周一）+ 7.21个股板块预案 - AI文档（正式版）</h1>
@@ -276,7 +276,7 @@
   <h3 id="operation-plan-three-questions" class="subchapter-title">书面计划三问</h3>
   <div class="question-grid"><article>我在什么条件下进场？</article><article>对了怎么办，错了怎么办？</article><article>这笔最多亏多少？</article></div>
   <h3 id="editable-operation-table" class="subchapter-title">可编辑交易计划表</h3>
-  <section class="plan-editor" data-operation-plan>
+  <aside data-legacy-tools-notice style="padding:16px;border:1px solid #bd9b60;background:#fff8e9"><strong>旧版执行工具已停用</strong><p>本表仅保留历史草稿。编辑、重置及导出均不作为现行执行工具；原本地记录未删除。</p><p>当周单位净值高点回撤达到5%，暂停常规试错与计划外新开仓；仅盘前明确定义的冰点转暖强信号允许1至2成极小仓验证，全部例外合计不超过20%，不是每票20%；其他更严风控优先。单位净值须来自已剔除出入金影响、扣除费用的台账，周初净值计入高点，不能用账户余额或周初权益收益代替。周内回升不自动恢复常规预算。月亏15%保持谨慎，账户/退潮15%独立红线不能被例外豁免。旧v1保留但须按新口径复核，不推定历史净值或触发日期；新周重新核验，已有持仓按原退出计划管理。</p></aside><section class="plan-editor" data-operation-plan inert aria-disabled="true" data-nav-legacy-disabled="true">
     <div class="plan-toolbar">
       <button type="button" data-add-row="目前持仓票">新增持仓票</button>
       <button type="button" data-add-row="计划内票">新增计划内票</button>
@@ -290,7 +290,7 @@
     </table></div>
   </section>
   <h3 id="holding-handling-table" class="subchapter-title">持仓处理计划表</h3>
-  <section class="holding-plan-editor" data-holding-plan>
+  <aside data-legacy-tools-notice style="padding:16px;border:1px solid #bd9b60;background:#fff8e9"><strong>旧版执行工具已停用</strong><p>本表仅保留历史草稿。编辑、重置及导出均不作为现行执行工具；原本地记录未删除。</p><p>当周单位净值高点回撤达到5%，暂停常规试错与计划外新开仓；仅盘前明确定义的冰点转暖强信号允许1至2成极小仓验证，全部例外合计不超过20%，不是每票20%；其他更严风控优先。单位净值须来自已剔除出入金影响、扣除费用的台账，周初净值计入高点，不能用账户余额或周初权益收益代替。周内回升不自动恢复常规预算。月亏15%保持谨慎，账户/退潮15%独立红线不能被例外豁免。旧v1保留但须按新口径复核，不推定历史净值或触发日期；新周重新核验，已有持仓按原退出计划管理。</p></aside><section class="holding-plan-editor" data-holding-plan inert aria-disabled="true" data-nav-legacy-disabled="true">
     <div class="plan-toolbar">
       <button type="button" data-add-holding-row>新增持仓处理</button>
       <button type="button" data-export-holding>导出CSV</button>
@@ -310,7 +310,8 @@
     </main>
   </div>
   
-<script>
+<script>const navReadOnlyStorage={getItem:key=>window.localStorage.getItem(key),setItem:(key,value)=>{if(!/^a-share-(?:operation-plan|holding-plan)-/.test(key))window.localStorage.setItem(key,value);},removeItem:key=>{if(!/^a-share-(?:operation-plan|holding-plan)-/.test(key))window.localStorage.removeItem(key);}};
+
 (function(){
   const decodeJson = text => String(text || '').replace(/&quot;/g,'"').replace(/&#34;/g,'"').replace(/&#39;/g,"'").replace(/&apos;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&amp;/g,'&');
   const parseJsonNode = (node, fallback) => {
@@ -322,10 +323,10 @@
   };
   document.querySelectorAll('.toc-node').forEach((node, index) => {
     const key = 'a-share-detail-toc-2026-07-20-' + index;
-    const saved = localStorage.getItem(key);
+    const saved = navReadOnlyStorage.getItem(key);
     if (saved === 'closed') node.open = false;
     if (saved === 'open') node.open = true;
-    node.addEventListener('toggle', () => localStorage.setItem(key, node.open ? 'open' : 'closed'));
+    node.addEventListener('toggle', () => navReadOnlyStorage.setItem(key, node.open ? 'open' : 'closed'));
   });
   const effectRoot = document.querySelector('[data-effect-positioning]');
   if (effectRoot) {
@@ -334,9 +335,9 @@
     const status = effectRoot.querySelector('[data-effect-status]');
     const key = 'a-share-effect-positioning-2026-07-20-v1';
     let state = defaults;
-    try { state = JSON.parse(localStorage.getItem(key) || 'null') || defaults; } catch (error) { state = defaults; }
+    try { state = JSON.parse(navReadOnlyStorage.getItem(key) || 'null') || defaults; } catch (error) { state = defaults; }
     const save = () => {
-      try { localStorage.setItem(key, JSON.stringify(state)); if (status) status.textContent = '本地已保存'; }
+      try { navReadOnlyStorage.setItem(key, JSON.stringify(state)); if (status) status.textContent = '本地已保存'; }
       catch (error) { if (status) status.textContent = '本地保存失败'; }
     };
     const render = group => {
@@ -381,9 +382,9 @@
     return tr && tr.parentElement ? Array.from(tr.parentElement.children).indexOf(tr) : -1;
   };
   let rows;
-  try { rows = JSON.parse(localStorage.getItem(storageKey) || 'null') || planDefaults; } catch (error) { rows = planDefaults; }
+  try { rows = JSON.parse(navReadOnlyStorage.getItem(storageKey) || 'null') || planDefaults; } catch (error) { rows = planDefaults; }
   let options;
-  try { options = JSON.parse(localStorage.getItem(optionKey) || 'null') || defaultOptions; } catch (error) { options = defaultOptions; }
+  try { options = JSON.parse(navReadOnlyStorage.getItem(optionKey) || 'null') || defaultOptions; } catch (error) { options = defaultOptions; }
   rows = rows.map(row => ({type:row.type||'', stock:row.stock||'', position:normalizeSelection(row.position), nextStrategy:normalizeSelection(row.nextStrategy), entry:row.entry||'', exit:row.exit||'', maxLoss:row.maxLoss||'', note:row.note||''}));
   const unique = list => Array.from(new Set(list.filter(Boolean)));
   options = {position: unique([...(defaultOptions.position||[]), ...(options.position||[]), ...rows.flatMap(r => r.position)]), nextStrategy: unique([...(defaultOptions.nextStrategy||[]), ...(options.nextStrategy||[]), ...rows.flatMap(r => r.nextStrategy)])};
@@ -391,8 +392,8 @@
   const status = root.querySelector('[data-save-status]');
   const save = () => {
     try {
-      localStorage.setItem(storageKey, JSON.stringify(rows));
-      localStorage.setItem(optionKey, JSON.stringify(options));
+      navReadOnlyStorage.setItem(storageKey, JSON.stringify(rows));
+      navReadOnlyStorage.setItem(optionKey, JSON.stringify(options));
       if (status) status.textContent = '本地已保存 ' + new Date().toLocaleTimeString('zh-CN', {hour:'2-digit', minute:'2-digit'});
     } catch (error) {
       if (status) status.textContent = '本地保存失败';
@@ -457,12 +458,12 @@
   if (holdingRoot) {
     const fields = ['theme','stock','positionSize','position','dayGain','limitStatus','nextOpen','nextIntraday','nextStrategy','themeToday','themeNext','stopLoss'];
     let holdingRows;
-    try { holdingRows = JSON.parse(localStorage.getItem(holdingKey) || 'null') || holdingDefaults; } catch (error) { holdingRows = holdingDefaults; }
+    try { holdingRows = JSON.parse(navReadOnlyStorage.getItem(holdingKey) || 'null') || holdingDefaults; } catch (error) { holdingRows = holdingDefaults; }
     holdingRows = holdingRows.map(row => Object.fromEntries(fields.map(field => [field, row[field] || '待填'])));
     const hBody = holdingRoot.querySelector('[data-holding-plan-body]');
     const hStatus = holdingRoot.querySelector('[data-holding-save-status]');
     const saveHolding = () => {
-      try { localStorage.setItem(holdingKey, JSON.stringify(holdingRows)); if (hStatus) hStatus.textContent = '本地已保存 ' + new Date().toLocaleTimeString('zh-CN', {hour:'2-digit', minute:'2-digit'}); }
+      try { navReadOnlyStorage.setItem(holdingKey, JSON.stringify(holdingRows)); if (hStatus) hStatus.textContent = '本地已保存 ' + new Date().toLocaleTimeString('zh-CN', {hour:'2-digit', minute:'2-digit'}); }
       catch (error) { if (hStatus) hStatus.textContent = '本地保存失败'; }
     };
     const renderHolding = () => {

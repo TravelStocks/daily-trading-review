@@ -32,7 +32,7 @@
         <h2>目录</h2>
         <a href="#一-复盘总纲">一、复盘总纲</a><a href="#二-市场风格与赚钱效应解析">二、市场风格与赚钱效应解析</a><a href="#三-近4日板块强度-次日节奏预测表">三、近4日板块强度+次日节奏预测表</a><a href="#四-今日操作结果-核心失误-核心反思">四、今日操作结果+核心失误+核心反思</a><a href="#五-操作与情绪复盘-kiss模型-keep-improve-start-stop">五、操作与情绪复盘（KISS模型：Keep…</a><a href="#六-各主线板块详细解析">六、各主线板块详细解析</a><a href="#七-事件催化时间线">七、事件催化时间线</a><a href="#八-异动监管-龙虎榜与人气榜情况">八、异动监管、龙虎榜与人气榜情况</a><a href="#九-跌停与炸板情况">九、跌停与炸板情况</a><a href="#十-核心关键票汇总-明日个股预案">十、核心关键票汇总+明日个股预案</a><a href="#十一-大盘明日预期节奏">十一、大盘明日预期节奏</a><a href="#十二-明日核心票弱转强-转强判定-板块预期细化表">十二、明日核心票弱转强/转强判定+板块预期…</a><a href="#十三-龙头预备票-最终定稿">十三、龙头预备票（最终定稿）</a><a href="#十四-口述信息全量归档与待确认信息">十四、口述信息全量归档与待确认信息</a><a href="#operation-plan">十五、今日操作计划</a>
       </aside>
-      <main class="main">
+      <main class="main"><aside data-nav-policy-notice style="padding:12px 20px;border-bottom:1px solid #d4dfd9;background:#f1f7f4;color:#244d3e">现行风控按当周单位净值高点回撤核验。下文历史反思、原预案及旧口径记录原样保留，不代表当前许可，也不推定历史净值。</aside>
         <section class="section-card">
           <div class="section-kicker">Source Note</div>
           <p class="body-line">数据来源：用户当日完整口述复盘 + 2026-06-03复盘三表数据文档。本文按用户指定的新版“章盟主式超短全景复盘”结构整理，保留核心判断、交易复盘、个股锚定、板块节奏、异动监管、龙虎榜、人气榜、明日操作计划与待确认信息。</p>
@@ -65,7 +65,7 @@
   <div class="item-card"><span class="item-index">3</span><p>我这笔最多亏多少？进场前先确定最大亏损，不允许进场后因为害怕、侥幸或不甘心临时扩大亏损。</p></div>
 
   <h3 class="subchapter-title">可编辑交易计划表</h3>
-  <section class="plan-editor" data-operation-plan>
+  <aside data-legacy-tools-notice style="padding:16px;border:1px solid #bd9b60;background:#fff8e9"><strong>旧版执行工具已停用</strong><p>本表仅保留历史草稿。编辑、重置及导出均不作为现行执行工具；原本地记录未删除。</p><p>当周单位净值高点回撤达到5%，暂停常规试错与计划外新开仓；仅盘前明确定义的冰点转暖强信号允许1至2成极小仓验证，全部例外合计不超过20%，不是每票20%；其他更严风控优先。单位净值须来自已剔除出入金影响、扣除费用的台账，周初净值计入高点，不能用账户余额或周初权益收益代替。周内回升不自动恢复常规预算。月亏15%保持谨慎，账户/退潮15%独立红线不能被例外豁免。旧v1保留但须按新口径复核，不推定历史净值或触发日期；新周重新核验，已有持仓按原退出计划管理。</p></aside><section class="plan-editor" data-operation-plan inert aria-disabled="true" data-nav-legacy-disabled="true">
     <div class="plan-toolbar">
       <button type="button" data-add-row="目前持仓票">新增持仓票</button>
       <button type="button" data-add-row="计划内票">新增计划内票</button>
@@ -95,7 +95,8 @@
   </div>
   <a class="to-top" href="#top">回到顶部</a>
   
-<script>
+<script>const navReadOnlyStorage={getItem:key=>window.localStorage.getItem(key),setItem:(key,value)=>{if(!/^a-share-(?:operation-plan|holding-plan)-/.test(key))window.localStorage.setItem(key,value);},removeItem:key=>{if(!/^a-share-(?:operation-plan|holding-plan)-/.test(key))window.localStorage.removeItem(key);}};
+
 (function(){
   const root = document.querySelector('[data-operation-plan]');
   if(!root) return;
@@ -103,14 +104,14 @@
   const storageKey = 'a-share-operation-plan-2026-06-03-v1';
   const defaults = defaultsNode ? JSON.parse(defaultsNode.textContent || '[]') : [];
   let rows;
-  try { rows = JSON.parse(localStorage.getItem(storageKey) || 'null') || defaults; }
+  try { rows = JSON.parse(navReadOnlyStorage.getItem(storageKey) || 'null') || defaults; }
   catch(error) { rows = defaults; }
   const body = root.querySelector('[data-plan-body]');
   const status = root.querySelector('[data-save-status]');
   const fields = ['type','stock','entry','exit','maxLoss','note'];
   const esc = value => String(value ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
   const save = () => {
-    localStorage.setItem(storageKey, JSON.stringify(rows));
+    navReadOnlyStorage.setItem(storageKey, JSON.stringify(rows));
     status.textContent = '本地已保存 ' + new Date().toLocaleTimeString('zh-CN', {hour:'2-digit', minute:'2-digit'});
   };
   const render = () => {
