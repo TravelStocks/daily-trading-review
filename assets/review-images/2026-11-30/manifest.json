@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-30",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "2026年11月30日天时完整复盘",
+          "width": 724,
+          "height": 2172,
+          "sha256": "2d843534fb724fa40610afce8f160db725200e8ed7c9e4ba45467cc5ebe71d19",
+          "path": "assets/review-images/2026-11-30/tianshi-01-2d843534fb72.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "2026年11月30日地利与题材完整复盘",
+          "width": 724,
+          "height": 2172,
+          "sha256": "63bd6289e446d950f3234571adbac74498c85556d31d93136c91038cab75b8e3",
+          "path": "assets/review-images/2026-11-30/dili-01-63bd6289e446.png",
+          "themes": []
+        },
+        {
+          "alt": "11月30日机器人十只代表梯队与首末封板时间",
+          "width": 887,
+          "height": 1774,
+          "sha256": "02c9199403b946527aa6936ead6e926ee33e8f66fef0a89f45cf9b8bae852d27",
+          "path": "assets/review-images/2026-11-30/dili-02-02c9199403b9.png",
+          "themes": [
+            "机器人"
+          ]
+        },
+        {
+          "alt": "11月30日芯片十只代表梯队与首末封板时间",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "6c09345bfb8de9a61336bea4e67a2ce0c6a4fa28e76e1c5f9e9d92d89983cffd",
+          "path": "assets/review-images/2026-11-30/dili-03-6c09345bfb8d.png",
+          "themes": [
+            "芯片"
+          ]
+        },
+        {
+          "alt": "11月30日算力十只代表梯队与首末封板时间",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "3c59f3cf66beb538f68cf13a174803efdf3b6dbe3fe5a98c355786293b1007d7",
+          "path": "assets/review-images/2026-11-30/dili-04-3c59f3cf66be.png",
+          "themes": [
+            "算力"
+          ]
+        },
+        {
+          "alt": "11月30日华为十只代表梯队与首末封板时间",
+          "width": 887,
+          "height": 1774,
+          "sha256": "243b9a2f307ed74e24a6e95df7614c1ab7538aa5c57b7f02e3451c728aee930d",
+          "path": "assets/review-images/2026-11-30/dili-05-243b9a2f307e.png",
+          "themes": [
+            "华为"
+          ]
+        },
+        {
+          "alt": "11月30日光通信十只代表梯队与首末封板时间",
+          "width": 887,
+          "height": 1774,
+          "sha256": "756b6e6b9b256bdadd7c8843c77f529fda5549b5cd6bd523a535f549e8c6bdec",
+          "path": "assets/review-images/2026-11-30/dili-06-756b6e6b9b25.png",
+          "themes": [
+            "光通信"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "2026年11月30日个股完整复盘",
+          "width": 724,
+          "height": 2172,
+          "sha256": "8daf3c3b94d330b946cc8af9d96135880a1b53cb9c128dee8e219bb54bc2a6d2",
+          "path": "assets/review-images/2026-11-30/gegu-01-8daf3c3b94d3.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "2026年11月30日龙头预案完整复盘",
+          "width": 724,
+          "height": 2172,
+          "sha256": "a7750758d70ed04c75b24c0f835ca24a2a902b2e469a3830bc4dc5b1c5ee7944",
+          "path": "assets/review-images/2026-11-30/longtou-01-a7750758d70e.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "2026年11月30日交易计划完整复盘",
+          "width": 724,
+          "height": 2172,
+          "sha256": "c34be0e85c81bdda60a99258ca14198df705899d5edddaa1c0d900c3e2877cec",
+          "path": "assets/review-images/2026-11-30/plan-01-c34be0e85c81.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

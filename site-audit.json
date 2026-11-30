@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28 00:30:01",
+  "generated_at": "2026-11-30 15:03:01",
   "site_dir": "C:\\Users\\Administrator\\Desktop\\Codex\\tmp\\daily-trading-review-20261126-publish",
   "index_path": "C:\\Users\\Administrator\\Desktop\\Codex\\tmp\\daily-trading-review-20261126-publish\\index.html",
   "desktop_entry": "C:\\Users\\Administrator\\Desktop\\Codex\\tmp\\daily-trading-review-20261126-publish\\A股复盘站-首页.html",
-  "record_count": 93,
+  "record_count": 94,
   "records": {
     "2026-03-19": {
       "title": "A股超短全复盘（2026年3月19日）——板块+标的+情绪+操作全梳理",
@@ -655,9 +655,16 @@
       "page_path": "pages\\章盟主式超短全景复盘（2026.11.27 周五）+11.30龙头预案.html",
       "missing_count": 0,
       "missing_preview": []
+    },
+    "2026-11-30": {
+      "title": "章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案",
+      "source_docx": "2026-11-30-章盟主式超短全景复盘-AI文档.docx（公开投影）",
+      "page_path": "pages\\章盟主式超短全景复盘（2026.11.30 周一）+12.1个股板块预案.html",
+      "missing_count": 0,
+      "missing_preview": []
     }
   },
-  "latest_date": "2026-11-27",
+  "latest_date": "2026-11-30",
   "latest_validation": {
     "missing_count": 0,
     "detail_page_exists": true,
