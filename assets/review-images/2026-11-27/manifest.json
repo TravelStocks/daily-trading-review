@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-27",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时",
+          "width": 724,
+          "height": 2172,
+          "sha256": "28bbf1b75cce8a290de9c4cd2ee907c5ffce209f6e9e15129cce0da9cf5556e3",
+          "path": "assets/review-images/2026-11-27/tianshi-01-28bbf1b75cce.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利与题材",
+          "width": 724,
+          "height": 2172,
+          "sha256": "03fb5b30dee3f0e13794114f9fb37e8d97293559ecfc20b86a595f122de5aacd",
+          "path": "assets/review-images/2026-11-27/dili-01-03fb5b30dee3.png",
+          "themes": []
+        },
+        {
+          "alt": "芯片题材梯队",
+          "width": 887,
+          "height": 1774,
+          "sha256": "c4bd4511b4fb865b4e4594aa6e0942a4471899bfa8648350c3601f6c6933ff35",
+          "path": "assets/review-images/2026-11-27/dili-02-c4bd4511b4fb.png",
+          "themes": [
+            "芯片"
+          ]
+        },
+        {
+          "alt": "算力题材梯队",
+          "width": 887,
+          "height": 1774,
+          "sha256": "76ec84d03390958a0fb2b12709886a8ce472ad4d6ef95aa06f89815972221b97",
+          "path": "assets/review-images/2026-11-27/dili-03-76ec84d03390.png",
+          "themes": [
+            "算力"
+          ]
+        },
+        {
+          "alt": "机器人题材梯队",
+          "width": 887,
+          "height": 1774,
+          "sha256": "12863b64e65c0c445e38a5036d64c37b35a71ed85d4eff7d36042a7746bad5d5",
+          "path": "assets/review-images/2026-11-27/dili-04-12863b64e65c.png",
+          "themes": [
+            "机器人"
+          ]
+        },
+        {
+          "alt": "光通信题材梯队",
+          "width": 887,
+          "height": 1774,
+          "sha256": "52dd740348d4821884033ee8dd1f8bdba699ebfd794f2fc2d1e47c92b5f18c41",
+          "path": "assets/review-images/2026-11-27/dili-05-52dd740348d4.png",
+          "themes": [
+            "光通信"
+          ]
+        },
+        {
+          "alt": "PCB题材梯队",
+          "width": 887,
+          "height": 1774,
+          "sha256": "33054bf4119882d7e5f745e19fcdf2a1803d5403f6b414ca19d1d6fd1d1b85c8",
+          "path": "assets/review-images/2026-11-27/dili-06-33054bf41198.png",
+          "themes": [
+            "PCB"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股",
+          "width": 724,
+          "height": 2172,
+          "sha256": "a98375712cd8f5c7cdc9a2698031c7eba4c47f8fcc68ac2a9f3ff929d029d00f",
+          "path": "assets/review-images/2026-11-27/gegu-01-a98375712cd8.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案",
+          "width": 724,
+          "height": 2172,
+          "sha256": "faee81d61e994f64b485a9a129989879e8951350c1b78c00296a6c83ecfaaef6",
+          "path": "assets/review-images/2026-11-27/longtou-01-faee81d61e99.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划",
+          "width": 724,
+          "height": 2172,
+          "sha256": "facdf5c791d3f62c27e5b66e6764347df8d76c7512b8a947fd75e42585d0a50a",
+          "path": "assets/review-images/2026-11-27/plan-01-facdf5c791d3.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
