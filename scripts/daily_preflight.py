@@ -21,7 +21,7 @@ QUESTIONS = [
 ]
 DISCIPLINE_LISTS = """<section class="trading-discipline" id="trading-discipline" data-trading-discipline>
 <h2>三份交易清单</h2>
-<p class="discipline-date">个人执行纪律 · 2026-11-22更新 · 先过风控三问，再逐票归类</p>
+<p class="discipline-date">个人执行纪律 · 2026-11-28模式侧重更新 · 先过风控三问，再逐票归类</p>
 <div class="discipline-grid">
 <section class="discipline-column discipline-forbidden" data-trading-category="forbidden"><h3>禁忌清单</h3><p class="discipline-action">不新增开仓</p><ul>
 <li><strong>抢反弹、抄底、切换</strong></li><li><strong>同身位PK</strong></li><li><strong>低身位卡高身位PK</strong></li>
@@ -32,11 +32,11 @@ DISCIPLINE_LISTS = """<section class="trading-discipline" id="trading-discipline
 <li><strong>绕异动</strong></li>
 </ul></section>
 <section class="discipline-column discipline-primary" data-trading-category="primary"><h3>主做清单</h3><p class="discipline-action">模式内确认，不自动放行</p><ol class="primary-mode-priority">
-<li><span class="mode-priority-label">第一优先级 · 核心主攻 <b>80%</b></span><strong>题材第一波主升二阶段连板龙</strong><span>竞价超预期缺口；回封大单半路；板上连续大单进攻。</span></li>
-<li><span class="mode-priority-label">第二优先级 · 重点关注 <b>12%</b></span><strong>龙头二波</strong><span>突破平台或反包板。</span></li>
-<li><span class="mode-priority-label">第三优先级 · 次要关注 <b>6%</b></span><strong>抱团龙</strong><span>反包或突破平台，只做主动核心。</span></li>
-<li><span class="mode-priority-label">第四优先级 · 严格择机 <b>2%</b></span><strong>补涨三板龙</strong><span>确认地位的三板买点，不延伸为四板盲接。</span></li>
-</ol><p>主模式与次模式为8:2；次模式内部二波、抱团、补涨为6:3:1。80%、12%、6%、2%是模式侧重与重要程度，不是单笔仓位比例或开仓指令；风控与确认条件始终优先。</p></section>
+<li><span class="mode-priority-label">第一优先级 · 核心主攻 <b>50%</b></span><strong>题材第一波主升二阶段连板龙</strong><span>竞价超预期缺口；回封大单半路；板上连续大单进攻。</span></li>
+<li><span class="mode-priority-label">第二优先级 · 重点关注 <b>30%</b></span><strong>龙头二波</strong><span>突破平台或反包板。</span></li>
+<li><span class="mode-priority-label">第三优先级 · 次要关注 <b>15%</b></span><strong>抱团龙</strong><span>反包或突破平台，只做主动核心。</span></li>
+<li><span class="mode-priority-label">第四优先级 · 严格择机 <b>5%</b></span><strong>补涨三板龙</strong><span>确认地位的三板买点，不延伸为四板盲接。</span></li>
+</ol><p>50%、30%、15%、5%是模式侧重与重要程度，不是单笔仓位比例、账户配仓或开仓指令；风控与确认条件始终优先。</p></section>
 </div>
 <p class="discipline-threshold"><strong>1/4口径：</strong>连续进攻大单金额 ≥ 上方压单金额 × 1/4，仅作为准备排单信号；仍须同时核对题材、龙头地位、量能与失效条件，不是自动买入。</p>
 <p class="discipline-check"><strong>逐票核对：</strong>标的 → 清单归类 → 依据与时点 → 买点及失效条件 → 新增预算。禁忌票新增预算0；少做须写清参与条件；未确认标待核。主做不等于无条件做。</p>

@@ -53,7 +53,11 @@ def main():
                 new_page.parent.mkdir(exist_ok=True)
                 new_page.write_text(raw, encoding='utf-8')
                 apply(new_page)
-                assert new_page.read_text(encoding='utf-8') == raw, 'Generator not idempotent: ' + page.name
+                updated = new_page.read_text(encoding='utf-8')
+                assert projection(updated) == projection(raw), 'Historical content changed: ' + page.name
+                # Archived pages can retain older checklist wording; current generation must be stable.
+                apply(new_page)
+                assert new_page.read_text(encoding='utf-8') == updated, 'Generator not idempotent: ' + page.name
             else:
                 roots = soup.select('[data-operation-plan], [data-plan-preconditions], [data-holding-plan]')
                 assert roots and all(r.has_attr('inert') and r.get('aria-disabled') == 'true' for r in roots)
