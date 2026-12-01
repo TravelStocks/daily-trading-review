@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-01",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时 · 四指数、情绪周期与赚钱效应",
+          "width": 724,
+          "height": 2172,
+          "sha256": "38afb0134b68cbcb57ce8062cf6ef63f24bdef6e43080b3701c193c91728d36d",
+          "path": "assets/review-images/2026-12-01/tianshi-01-38afb0134b68.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利与题材 · 强度节奏、竞争与负反馈",
+          "width": 724,
+          "height": 2172,
+          "sha256": "41a2681a11b68984efd4fca59a992815dfae39ac7858318123e02da255fa27b7",
+          "path": "assets/review-images/2026-12-01/dili-01-41a2681a11b6.png",
+          "themes": [
+            "锂电池",
+            "股权转让"
+          ]
+        },
+        {
+          "alt": "稀土永磁梯队明细 · 首次上板与最后封板",
+          "width": 887,
+          "height": 1774,
+          "sha256": "9445686010197eb11cd9dfd49e1776c965a847ac137fd9657a0fbd4d2f40cd88",
+          "path": "assets/review-images/2026-12-01/dili-02-944568601019.png",
+          "themes": [
+            "稀土永磁"
+          ]
+        },
+        {
+          "alt": "机器人梯队明细 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "885c8e4184105e88b788cf3067fdc0975f9b44c74d75ab8ed6029c87204ee1b1",
+          "path": "assets/review-images/2026-12-01/dili-03-885c8e418410.png",
+          "themes": [
+            "机器人"
+          ]
+        },
+        {
+          "alt": "医药 / 合成生物梯队明细 · 首次上板与最后封板",
+          "width": 887,
+          "height": 1774,
+          "sha256": "8be11f4e8404286c838295ce042f042249a9c066d985c597a1e2bbe00b02598d",
+          "path": "assets/review-images/2026-12-01/dili-04-8be11f4e8404.png",
+          "themes": [
+            "医药 / 合成生物"
+          ]
+        },
+        {
+          "alt": "华为算力 / 半导体产业链梯队明细 · 首次上板与最后封板",
+          "width": 887,
+          "height": 1774,
+          "sha256": "3845d6a4e1a79665f3724177fda2a18d27a9ded647f6f3923ad14025ad893578",
+          "path": "assets/review-images/2026-12-01/dili-05-3845d6a4e1a7.png",
+          "themes": [
+            "华为算力 / 半导体产业链"
+          ]
+        },
+        {
+          "alt": "PCB / 光通信 / MLCC梯队明细 · 首次上板与最后封板",
+          "width": 887,
+          "height": 1774,
+          "sha256": "6b6e2740280e9fa7e90de54ab9d4f5bda5570af9d76ac20f5aa21d3cd79d559f",
+          "path": "assets/review-images/2026-12-01/dili-06-6b6e2740280e.png",
+          "themes": [
+            "PCB / 光通信 / MLCC"
+          ]
+        },
+        {
+          "alt": "大消费（防御与旧周期退潮锚）梯队明细 · 首次上板与最后封板",
+          "width": 887,
+          "height": 1774,
+          "sha256": "1b3e666a34ab8b3305364f0788bdbc93bc30ebddf1c8cfe6494999976954c9a9",
+          "path": "assets/review-images/2026-12-01/dili-07-1b3e666a34ab.png",
+          "themes": [
+            "大消费（防御与旧周期退潮锚）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股与地位 · 连板、量能、人气与负反馈",
+          "width": 724,
+          "height": 2172,
+          "sha256": "30ce9f1f70be251c16f15c01af85608ffd24dfc154cd4ed40e97b1ebd68af955",
+          "path": "assets/review-images/2026-12-01/gegu-01-30ce9f1f70be.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案 · 七维、唯一性、二波与监管",
+          "width": 724,
+          "height": 2172,
+          "sha256": "a05cba10a0eec34bed4d07fef5a62b7865a55a19945c6653743449d3881e80c5",
+          "path": "assets/review-images/2026-12-01/longtou-01-a05cba10a0ee.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划 · A至E、预算、退出与风控门禁",
+          "width": 724,
+          "height": 2172,
+          "sha256": "c33be4628597dafca3205f5e2d251285013f2c6fef7005c0102212d9048920b2",
+          "path": "assets/review-images/2026-12-01/plan-01-c33be4628597.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "华为算力 / 半导体产业链/荣联科技：时间缺口；日K确认触板未封，但未入炸板池，精确首次触板时间未核。",
+    "华为算力 / 半导体产业链/全筑股份：时间缺口；全天停牌，无上板和封板时间，不计断板。",
+    "锂电池：不足4只最低样本，实际0只；当日强度入前五，但同名独立梯队未核足；不将其他复合组或未核成员借入凑数。",
+    "股权转让：不足4只最低样本，实际0只；当日强度入前五，但同名独立梯队未核足；不将其他复合组或未核成员借入凑数。"
+  ]
+}
