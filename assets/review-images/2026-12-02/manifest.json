@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-02",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时 · 四指数、情绪周期与赚钱效应",
+          "width": 724,
+          "height": 2172,
+          "sha256": "27a070ee4af6fa3210eb4cf3455ac9615661c605a3aae0299715eba2715dc1b4",
+          "path": "assets/review-images/2026-12-02/tianshi-01-27a070ee4af6.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利与题材 · 强度节奏、竞争与负反馈",
+          "width": 724,
+          "height": 2172,
+          "sha256": "fda081c3fc417914380495b9e2c3fedc3b4cb9f6e17a043fac4661d97e9d06f1",
+          "path": "assets/review-images/2026-12-02/dili-01-fda081c3fc41.png",
+          "themes": [
+            "AI应用"
+          ]
+        },
+        {
+          "alt": "国产算力 / 算力租赁梯队明细 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "a10c84faa5257e0c99598c1d64b7f354793a84c22f569f6bd8917998c4b7d6e1",
+          "path": "assets/review-images/2026-12-02/dili-02-a10c84faa525.png",
+          "themes": [
+            "国产算力 / 算力租赁"
+          ]
+        },
+        {
+          "alt": "华为概念 / 昇腾生态梯队明细 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "eb23f6220b9a27aaa9a346f5564dfee8320ee6e208571f4f8ef469ee5eca51b5",
+          "path": "assets/review-images/2026-12-02/dili-03-eb23f6220b9a.png",
+          "themes": [
+            "华为概念 / 昇腾生态"
+          ]
+        },
+        {
+          "alt": "芯片 / 半导体产业链梯队明细 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "8268e1574a4c5d15c9dc1ad26d690e845eeba5f9d467bb5fea4006c55a9d0cd8",
+          "path": "assets/review-images/2026-12-02/dili-04-8268e1574a4c.png",
+          "themes": [
+            "芯片 / 半导体产业链"
+          ]
+        },
+        {
+          "alt": "商业航天 / 军工航天梯队明细 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "54552913a8fdda8bd2b1864c53285cfd1d5cab2032f5d4ca82d433bd531224e4",
+          "path": "assets/review-images/2026-12-02/dili-05-54552913a8fd.png",
+          "themes": [
+            "商业航天 / 军工航天"
+          ]
+        },
+        {
+          "alt": "机器人（核心支线）梯队明细 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "90b38a5575f1f141934ecbb23d3eb6183b88b082016c8d71c9a3570fb55cd151",
+          "path": "assets/review-images/2026-12-02/dili-06-90b38a5575f1.png",
+          "themes": [
+            "机器人（核心支线）"
+          ]
+        },
+        {
+          "alt": "光通信 / CPO & PCB 产业链梯队明细 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "07a272bc84e740435b9e17727a0169405bb551f5cedc0edfb8dd1471bc8d1b75",
+          "path": "assets/review-images/2026-12-02/dili-07-07a272bc84e7.png",
+          "themes": [
+            "光通信 / CPO & PCB 产业链"
+          ]
+        },
+        {
+          "alt": "大消费 / 旧周期与防御锚梯队明细 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "3d009ba61c22fefc01e93a7f1ada97a53379701cf30c81477d1d4dd24c7d4444",
+          "path": "assets/review-images/2026-12-02/dili-08-3d009ba61c22.png",
+          "themes": [
+            "大消费 / 旧周期与防御锚"
+          ]
+        },
+        {
+          "alt": "AI 安全 / 网络安全（关联分支）梯队明细 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "1e88b24ae1f576e653461471514f6f6d0be9dbc29e413be60c236fabcd8d2588",
+          "path": "assets/review-images/2026-12-02/dili-09-1e88b24ae1f5.png",
+          "themes": [
+            "AI 安全 / 网络安全（关联分支）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股与地位 · 连板、量能、人气与负反馈",
+          "width": 724,
+          "height": 2172,
+          "sha256": "c02e6941aa56b5cd6678f70288476a5f7a52a8a01255451ef0ec58c7ec4214b3",
+          "path": "assets/review-images/2026-12-02/gegu-01-c02e6941aa56.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案 · 七维、唯一性、二波与监管",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "1e47ff3a3db55012c348ff834f68b2f9dc35af0582693932df02b499ac3302bb",
+          "path": "assets/review-images/2026-12-02/longtou-01-1e47ff3a3db5.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划 · A/B/C、预算、退出与风控门禁",
+          "width": 724,
+          "height": 2172,
+          "sha256": "5b20404a8af710f36e6bcc8a397545a35b0f86e20899bd5f0afef0022a7e2b22",
+          "path": "assets/review-images/2026-12-02/plan-01-5b20404a8af7.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "国产算力 / 算力租赁/全筑股份：时间缺口；全天停牌，无上板和封板时间，不计断板。",
+    "机器人（核心支线）/安邦护卫：时间缺口；日K确认触板未封，但未入炸板池，精确首次触板时间未核。",
+    "AI应用：不足4只最低样本，实际1只；当日强度入前五，独立纯样本仅大晟文化；主图如实说明不足4只，附表不从其他复合组借票。"
+  ]
+}
