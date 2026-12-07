@@ -1,10 +1,17 @@
 {
-  "generated_at": "2026-12-07 09:06:41",
+  "generated_at": "2026-12-07 23:12:57",
   "site_dir": "daily-trading-review-20261126-publish",
   "index_path": "index.html",
   "desktop_entry": "A股复盘站-首页.html",
-  "record_count": 98,
+  "record_count": 99,
   "records": {
+    "2026-12-07": {
+      "title": "章盟主式超短全景复盘（2026.12.7 周一）+12.8个股板块预案",
+      "source_docx": "章盟主式超短全景复盘（2026.12.7 周一）+12.8个股板块预案 - AI文档.docx",
+      "page_path": "pages\\章盟主式超短全景复盘（2026.12.7 周一）+12.8个股板块预案.html",
+      "missing_count": 0,
+      "missing_preview": []
+    },
     "2026-03-19": {
       "title": "A股超短全复盘（2026年3月19日）——板块+标的+情绪+操作全梳理",
       "source_docx": "A股超短全复盘（2026年3月19日）——板块+标的+情绪+操作全梳理.docx",
