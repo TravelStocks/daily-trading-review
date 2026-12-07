@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-07",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时 · 指数、量能、情绪与3600生命线",
+          "width": 740,
+          "height": 1682,
+          "sha256": "ca03ad3d770bc99bd0f005cc088eef3d9a33daf1cd39d02740c888d2daf7e8b2",
+          "path": "assets/review-images/2026-12-07/tianshi-01-ca03ad3d770b.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利与题材 · 强度节奏与全板块排雷",
+          "width": 740,
+          "height": 1563,
+          "sha256": "2a410653f171249abc3a70a0aab95db3ad0e6de26a8a5fb17ffba710631c2dd7",
+          "path": "assets/review-images/2026-12-07/dili-01-2a410653f171.png",
+          "themes": [
+            "机器人概念",
+            "数字经济",
+            "酿酒",
+            "脑机接口",
+            "股权转让"
+          ]
+        },
+        {
+          "alt": "华为 / 算力主线 · 12只核心与梯队全景",
+          "width": 920,
+          "height": 1002,
+          "sha256": "868418ec49a0767272e995346279a9ba1f5a8a1523a5e644e2de2bea9f017098",
+          "path": "assets/review-images/2026-12-07/dili-02-868418ec49a0.png",
+          "themes": [
+            "华为",
+            "算力"
+          ]
+        },
+        {
+          "alt": "量子科技梯队 · 中小题材强分化与放弃理由",
+          "width": 920,
+          "height": 762,
+          "sha256": "c53b51077300a0a249fc7422aa9f37a9ef60f0aa4b1e9d15ec2c5f740127f696",
+          "path": "assets/review-images/2026-12-07/dili-03-c53b51077300.png",
+          "themes": [
+            "量子科技"
+          ]
+        },
+        {
+          "alt": "避险与超跌方向对照 · 大消费/机器人/烟草/脑机排雷",
+          "width": 920,
+          "height": 628,
+          "sha256": "56f50e529c91cac2ee8ec0c7fbfa2412934e40a022852e68b22ccdd44dd20716",
+          "path": "assets/review-images/2026-12-07/dili-04-56f50e529c91.png",
+          "themes": [
+            "大消费",
+            "机器人",
+            "烟草",
+            "脑机接口"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股与地位 · 身位量能、人气霸榜与负反馈",
+          "width": 740,
+          "height": 1681,
+          "sha256": "f3083953362d1f5f9aa47595de641c41666997346df6a60ebd8f3c094b06e9d2",
+          "path": "assets/review-images/2026-12-07/gegu-01-f3083953362d.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案 · 七维对比、9股异动台账与后半程剧本",
+          "width": 740,
+          "height": 1551,
+          "sha256": "d77a7a0c8fa5145b4747e8cd3f743436a9efb6950faed33f0c5e91a492c8c3af",
+          "path": "assets/review-images/2026-12-07/longtou-01-d77a7a0c8fa5.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划 · 极简预案、常山四情景与Plan A-E总览",
+          "width": 740,
+          "height": 1650,
+          "sha256": "b07ce60dd0363cba5c85716ef9590cd8f2a187f4b43a74da63da0f640d9c3606",
+          "path": "assets/review-images/2026-12-07/plan-01-b07ce60dd036.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "异动剩余空间（证通7%/常山9%/格尔两天11%/华胜15%/长虹华强拓维荣联16%/华映30%+）与主力资金流出（华胜20亿+/长城10亿）为用户盘后软件核对口径，实盘前须以交易所最新公告与官方公式复核。",
+    "09:25-09:30 最终集合竞价历史快照未取得（0/37），严守规则不以日线开盘价冒充竞价。",
+    "私人账户持仓比例与具体实盘盈亏金额已按公开投影边界脱敏，仅留存本地 Word 档案。"
+  ]
+}
