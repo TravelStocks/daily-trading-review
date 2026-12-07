@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-04",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时 · 指数、量能、情绪与风格",
+          "width": 724,
+          "height": 2172,
+          "sha256": "b4dc6cad431e303af533e0228482af922a1ecff3db02014a332adc4b6020b9ee",
+          "path": "assets/review-images/2026-12-04/tianshi-01-b4dc6cad431e.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利与题材 · 强度节奏与不足样本",
+          "width": 724,
+          "height": 2172,
+          "sha256": "49f9c609f78afcf6324099cb46fc178a7173922154a2b2269b74616dc8c9cd92",
+          "path": "assets/review-images/2026-12-04/dili-01-49f9c609f78a.png",
+          "themes": [
+            "数字经济",
+            "并购重组",
+            "医疗器械",
+            "银行"
+          ]
+        },
+        {
+          "alt": "量子科技 / AI安全梯队 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "600d4341ba438f236c31c6b5cdef630d9b2191a9cdee5448497a0762804473e8",
+          "path": "assets/review-images/2026-12-04/dili-02-600d4341ba43.png",
+          "themes": [
+            "量子科技 / AI安全"
+          ]
+        },
+        {
+          "alt": "华为概念 / 昇腾梯队 · 首次上板与最后封板",
+          "width": 887,
+          "height": 1774,
+          "sha256": "219d3e1094d3ae302f64ff9236ef091d4d6ad7321a5ed026f5faed16becb649e",
+          "path": "assets/review-images/2026-12-04/dili-03-219d3e1094d3.png",
+          "themes": [
+            "华为概念 / 昇腾"
+          ]
+        },
+        {
+          "alt": "算力 / 半导体产业链梯队 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "6baffabb115b7e244821f5ff09e3e3211608d5b7ae5a7605c0f71af362a0931c",
+          "path": "assets/review-images/2026-12-04/dili-04-6baffabb115b.png",
+          "themes": [
+            "算力 / 半导体产业链"
+          ]
+        },
+        {
+          "alt": "化工（退潮分化 · 仅4只二板活口）梯队 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "1ee07607cc5c6694f2386a330fa24de9dad6d603d982aea0aa9a2b43c279c60b",
+          "path": "assets/review-images/2026-12-04/dili-05-1ee07607cc5c.png",
+          "themes": [
+            "化工（退潮分化 · 仅4只二板活口）"
+          ]
+        },
+        {
+          "alt": "机器人旧周期（退潮核按钮观察 · 无连板梯队）梯队 · 首次上板与最后封板",
+          "width": 887,
+          "height": 1774,
+          "sha256": "03d9ea5c854361435ffac06b535d60048d5033ab631a89a2c349356a7cb509f5",
+          "path": "assets/review-images/2026-12-04/dili-06-03d9ea5c8543.png",
+          "themes": [
+            "机器人旧周期（退潮核按钮观察 · 无连板梯队）"
+          ]
+        },
+        {
+          "alt": "大消费（防御零星首板 · 仅3只涨停不足梯队）梯队 · 首次上板与最后封板",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "44ed9d067f391f9d0f28416fecf230a7bab1498521129f1705277e40e3a3adf3",
+          "path": "assets/review-images/2026-12-04/dili-07-44ed9d067f39.png",
+          "themes": [
+            "大消费（防御零星首板 · 仅3只涨停不足梯队）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股 · 身位量能、人气与负反馈",
+          "width": 724,
+          "height": 2172,
+          "sha256": "a083f0b5648234a89ebec44683784eaecfaacffbddcdc8ad71dbb23197c7941c",
+          "path": "assets/review-images/2026-12-04/gegu-01-a083f0b56482.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案 · 七维、二波与监管",
+          "width": 724,
+          "height": 2172,
+          "sha256": "417d6163bc3338eabdfb284519206cc2d2dbfa14d54d287e7c5d477bdda30888",
+          "path": "assets/review-images/2026-12-04/longtou-01-417d6163bc33.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划 · A/B/C/D与纪律",
+          "width": 724,
+          "height": 2172,
+          "sha256": "f2dcb7bf7c4f7d7a32459122417a08034ea0878c8a05eeb5514547f11d17605d",
+          "path": "assets/review-images/2026-12-04/plan-01-f2dcb7bf7c4f.png",
+          "themes": []
+        },
+        {
+          "alt": "计划股风险 · 格尔、华映、大唐",
+          "width": 1024,
+          "height": 1536,
+          "sha256": "0f63c1d6aacf6b6e6813a464a1322213bf56ff3e1a37f3203b36ddedeb0de9e1",
+          "path": "assets/review-images/2026-12-04/plan-02-0f63c1d6aacf.png",
+          "themes": []
+        },
+        {
+          "alt": "计划股风险 · 证通、拓维、华胜",
+          "width": 724,
+          "height": 2172,
+          "sha256": "f4f098fef33238b0d643a0c83c61f22b8c805473b596857fb34d55cc0741d959",
+          "path": "assets/review-images/2026-12-04/plan-03-f4f098fef332.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "数字经济：不足4只最低样本，实际0只；12/04位居短线侠强度#1(6,021)，但DXX复盘8组涨停分组中无同名独立“数字经济”分组；其成分股实际由量子科技(11只)、华为概念(6只)与算力/半导体产业链(7只)分别承载。严格遵循零跨组重复原则单列说明，不另凑梯队。",
+    "并购重组：不足4只最低样本，实际2只；12/04位居短线侠强度#3(556)，DXX虽有独立并购重组分组，但仅含2只首板涨停(002026山东威达、603838四通股份)，无2板及以上梯队且真实样本不足，按规则单列说明不凑数。",
+    "医疗器械：不足4只最低样本，实际2只；12/04位居短线侠强度#4(385)，但DXX无独立医疗器械涨停分组；东财涨停池仅其他概念组1只20cm首板浩欧博(688656)，炸板池1只九安医疗(002432)，无实质连板梯队，单列不足。",
+    "银行：不足4只最低样本，实际0只；12/04位居短线侠强度#5(340)，属大盘冰点期防御护盘权重板块；东财涨停池、炸板池均无银行股(0只涨停、0只炸板)，无涨停梯队样本，单列不足。"
+  ]
+}
