@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时 · 指数缩量强修复、双冰回流与混沌修复期定调",
+          "width": 740,
+          "height": 1248,
+          "sha256": "2f62720c84b6668d5a14f1ee9bdaaf8e18378c312e3a82a406c08fed7c0a366e",
+          "path": "assets/review-images/2026-12-08/tianshi-01-2f62720c84b6.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利与题材 · 近4日强度排行、次日节奏预测与全板块排雷",
+          "width": 740,
+          "height": 1021,
+          "sha256": "91b3b2237784e421c4e374248f38bc72d2a062bffcb588bc284baa538e9c2bfd",
+          "path": "assets/review-images/2026-12-08/dili-01-91b3b2237784.png",
+          "themes": [
+            "机器人概念",
+            "芯片",
+            "华为概念",
+            "商业航天",
+            "算力"
+          ]
+        },
+        {
+          "alt": "华为算力主线 · 总龙常山与前排核心轮动全景",
+          "width": 920,
+          "height": 515,
+          "sha256": "dd229971777515b2d78d8d079d5459a21154c3102ac416157a8b166222fdfac9",
+          "path": "assets/review-images/2026-12-08/dili-02-dd2299717775.png",
+          "themes": [
+            "华为概念",
+            "算力"
+          ]
+        },
+        {
+          "alt": "机器人 Plan B（克来机电）与芯片 Plan C（588170）对照",
+          "width": 920,
+          "height": 503,
+          "sha256": "5d363c68c0031c3155e64545689f2f293f2735f4f84d84762672b9af464efc1b",
+          "path": "assets/review-images/2026-12-08/dili-03-5d363c68c003.png",
+          "themes": [
+            "机器人概念",
+            "芯片"
+          ]
+        },
+        {
+          "alt": "非主线方向排雷 · 量子科技/军工航天/大消费与普涨轮动",
+          "width": 920,
+          "height": 413,
+          "sha256": "9f490ddf2b57031468d5ff5902e533cdaee3698ef630edfe608fcb5210b5e467",
+          "path": "assets/review-images/2026-12-08/dili-04-9f490ddf2b57.png",
+          "themes": [
+            "量子科技",
+            "商业航天",
+            "大消费"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股与地位 · 三板以上量能、人气前10与晋级失败反馈",
+          "width": 740,
+          "height": 1007,
+          "sha256": "89f69f9dd25a49ee91feeea60f945dc603d17becfeb9310c3cf92dd9c9d45b17",
+          "path": "assets/review-images/2026-12-08/gegu-01-89f69f9dd25a.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案 · 总龙排序、抱团龙跟踪与华立/捷荣PK剧本",
+          "width": 740,
+          "height": 833,
+          "sha256": "066339a55b2a03cf6bbbaa00d65a4e90f7f480dff64a7ea4fdcb2f3aa63a54a8",
+          "path": "assets/review-images/2026-12-08/longtou-01-066339a55b2a.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划 · 12/9极简预案、Plan A/B/C总览与执行铁律",
+          "width": 740,
+          "height": 860,
+          "sha256": "51b12577b3b2dfed1bcbb76efc273fd90c4440850d3e77b076f3afd49fcd5f44",
+          "path": "assets/review-images/2026-12-08/plan-01-51b12577b3b2.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "09:25-09:30 最终集合竞价历史快照未取得，严守规则不以日线开盘价冒充竞价。",
+    "华为前排核心精确100%异动偏离值距离及龙虎榜逐席位明细待盘前以交易所公告复核。",
+    "私人账户持仓比例、成本价与具体实盘盈亏金额已按公开边界脱敏，仅留存本地 Word 档案。"
+  ]
+}
