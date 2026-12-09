@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "2026-12-09 01 天时复盘（指数、量能、情绪43、监管与12/10美联储/华为催化）",
+          "width": 756,
+          "height": 1344,
+          "sha256": "b9f9d056b16744b8ba10ec3c4dc87c3348ef075fe970de55c2b85296d302eb0d",
+          "path": "assets/review-images/2026-12-09/tianshi-01-b9f9d056b167.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "2026-12-09 02 地利与题材总览（短线侠前五、三日节奏与四大方向定位）",
+          "width": 756,
+          "height": 1344,
+          "sha256": "833d699bc63cbb6598789175948e6c1b0adeed74643abf9faa0d297216229851",
+          "path": "assets/review-images/2026-12-09/dili-01-833d699bc63c.png",
+          "themes": []
+        },
+        {
+          "alt": "2026-12-09 地利梯队附图：华为 / 算力 / 半导体产业链（10股精确到秒）",
+          "width": 756,
+          "height": 1344,
+          "sha256": "dcb92ececbb46507f8f380e8419c0624225d6b2c7e9f600346edaff6aa0b111e",
+          "path": "assets/review-images/2026-12-09/dili-02-dcb92ececbb4.png",
+          "themes": [
+            "华为 / 算力 / 半导体产业链"
+          ]
+        },
+        {
+          "alt": "2026-12-09 地利梯队附图：量子科技 / 网络安全（10股精确到秒）",
+          "width": 756,
+          "height": 1344,
+          "sha256": "ae551e9f137a2eafa4629da6ffb1d351a7b0fb5e1d6393f386bf6379677be134",
+          "path": "assets/review-images/2026-12-09/dili-03-ae551e9f137a.png",
+          "themes": [
+            "量子科技 / 网络安全"
+          ]
+        },
+        {
+          "alt": "2026-12-09 地利梯队附图：机器人概念（9股精确到秒）",
+          "width": 756,
+          "height": 1344,
+          "sha256": "f1116787c106434efe9afc6fa445140fb4be743d743c587413db64a66fd02e17",
+          "path": "assets/review-images/2026-12-09/dili-04-f1116787c106.png",
+          "themes": [
+            "机器人概念"
+          ]
+        },
+        {
+          "alt": "2026-12-09 地利梯队附图：大消费弱市避险（8股精确到秒）",
+          "width": 756,
+          "height": 1344,
+          "sha256": "2f5b888e0149c2aacfd2893962b5c3209a1083765ece388e3d1e760f2007f9ae",
+          "path": "assets/review-images/2026-12-09/dili-05-2f5b888e0149.png",
+          "themes": [
+            "大消费（弱市避险）"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "2026-12-09 03 个股与地位（三板以上普查、抱团龙与二波前100核验、热榜与龙虎榜）",
+          "width": 756,
+          "height": 1344,
+          "sha256": "9e088b255d9be7f62bf6a46460c5194b0d764bd8ed573c18123a89a184fd9ec1",
+          "path": "assets/review-images/2026-12-09/gegu-01-9e088b255d9b.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "2026-12-09 04 龙头预案与异动边界（七维双唯一性、原稿A/B/C与10日异动核验）",
+          "width": 756,
+          "height": 1344,
+          "sha256": "0904b9c69cbf5e381ba1b689b33f5b5e66adc81167d17eed9eb75f8d26fe50b8",
+          "path": "assets/review-images/2026-12-09/longtou-01-0904b9c69cbf.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "2026-12-09 05 交易计划（盘前三问、三份清单、先条件处置后Plan A/B/C）",
+          "width": 756,
+          "height": 1344,
+          "sha256": "7552d4e02b609082f7580c4a97534346e686a7c9300342776470d73fa7ada12d",
+          "path": "assets/review-images/2026-12-09/plan-01-7552d4e02b60.png",
+          "themes": []
+        },
+        {
+          "alt": "2026-12-09 05 交易计划附图：计划内6股逐股风险核查（ST、业绩、财务治理与监管原文）",
+          "width": 756,
+          "height": 1344,
+          "sha256": "20e696284d2b3120238f17e7da3cb4316fce9d91c121766ce1999a8f12d25bf1",
+          "path": "assets/review-images/2026-12-09/plan-02-20e696284d2b.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
