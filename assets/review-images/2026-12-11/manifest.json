@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-11",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "2026-12-11 01　天时",
+          "width": 1080,
+          "height": 2279,
+          "sha256": "7b07d2e17099f967b30e9ca1370c46204215216a9c75c0d8e32f2dc5bfb84397",
+          "path": "assets/review-images/2026-12-11/tianshi-01-7b07d2e17099.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "2026-12-11 02　地利与题材",
+          "width": 1080,
+          "height": 2735,
+          "sha256": "9f0ce21e266d46aa45511b8147b97406c20b04a5b2d3d454c0b963658b01a2ab",
+          "path": "assets/review-images/2026-12-11/dili-01-9f0ce21e266d.png",
+          "themes": []
+        },
+        {
+          "alt": "2026-12-11 02.1　大消费",
+          "width": 1080,
+          "height": 2156,
+          "sha256": "504b60da6f86f8ac01aaebcd7a703c9f9edffce632195e091553acf86121601c",
+          "path": "assets/review-images/2026-12-11/dili-02-504b60da6f86.png",
+          "themes": [
+            "大消费"
+          ]
+        },
+        {
+          "alt": "2026-12-11 02.2　DeepSeek",
+          "width": 1080,
+          "height": 1698,
+          "sha256": "d7d9a7baf6b2946d1bd66278603c244fb74f23bf16d814ffa1a2bfd3b174d170",
+          "path": "assets/review-images/2026-12-11/dili-03-d7d9a7baf6b2.png",
+          "themes": [
+            "DeepSeek 概念"
+          ]
+        },
+        {
+          "alt": "2026-12-11 02.3　算力与华为旧线",
+          "width": 1080,
+          "height": 1620,
+          "sha256": "90ef263e38eba36486fa991dc1592c6846d2cc0ee8c5c52e7c2f306fa43b78be",
+          "path": "assets/review-images/2026-12-11/dili-04-90ef263e38eb.png",
+          "themes": [
+            "算力与华为旧线"
+          ]
+        },
+        {
+          "alt": "2026-12-11 02.4　量子科技",
+          "width": 1080,
+          "height": 1413,
+          "sha256": "e6aed82de92c65b1103f996eb29892fdf32be55a531f5c766ceb6d92b2383208",
+          "path": "assets/review-images/2026-12-11/dili-05-e6aed82de92c.png",
+          "themes": [
+            "量子科技"
+          ]
+        },
+        {
+          "alt": "2026-12-11 02.5　机器人",
+          "width": 1080,
+          "height": 1537,
+          "sha256": "8f87fce716c02131dc0d53ad46a0811ec9927c22faf874d720b88babde63d204",
+          "path": "assets/review-images/2026-12-11/dili-06-8f87fce716c0.png",
+          "themes": [
+            "机器人"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "2026-12-11 03　个股",
+          "width": 1080,
+          "height": 3138,
+          "sha256": "a82b4a8b98123916dfd422c162d688e00a8ce45cdbcc5f98b5d7e17d20a9e9e0",
+          "path": "assets/review-images/2026-12-11/gegu-01-a82b4a8b9812.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "2026-12-11 04　龙头预案",
+          "width": 1080,
+          "height": 4643,
+          "sha256": "7b734e81b0090c6df93745c1b960c5efaa0aece1ff81e47b5f041c9dbbe56763",
+          "path": "assets/review-images/2026-12-11/longtou-01-7b734e81b009.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "2026-12-11 05　交易计划",
+          "width": 1080,
+          "height": 3764,
+          "sha256": "020c2ce2e054da6d28cc8e2fe79466e70add979ea26cfc38a97eede3ac916f71",
+          "path": "assets/review-images/2026-12-11/plan-01-020c2ce2e054.png",
+          "themes": []
+        },
+        {
+          "alt": "2026-12-11 05　逐股风险证据",
+          "width": 1080,
+          "height": 2019,
+          "sha256": "a0d3f3c1432c6a9139fedeab712d529ce82663a9db6df35aad4a7a2396c69ae5",
+          "path": "assets/review-images/2026-12-11/plan-02-a0d3f3c1432c.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
