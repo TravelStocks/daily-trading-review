@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-14",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "指数弱企稳，短线仍在轮动",
+          "width": 1440,
+          "height": 2794,
+          "sha256": "4f22e9fe3944d8c7eecb4d5db65459c9aa409f30fe6effc0b9bac074b8c146ed",
+          "path": "assets/review-images/2026-12-14/tianshi-01-4f22e9fe3944.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "电力启动，消费进入强分歧",
+          "width": 1440,
+          "height": 2704,
+          "sha256": "3e30af2a1d8ac7cbe87633bb88c6d9e4ced688c146527ac1de2b032845341453",
+          "path": "assets/review-images/2026-12-14/dili-01-3e30af2a1d8a.png",
+          "themes": []
+        },
+        {
+          "alt": "25 个方向的四日强度",
+          "width": 1440,
+          "height": 2072,
+          "sha256": "875c2c9f4b3f472e56610028c7bea4218682b1322d6662aa3ce9aeccfd70a019",
+          "path": "assets/review-images/2026-12-14/dili-02-875c2c9f4b3f.png",
+          "themes": []
+        },
+        {
+          "alt": "电力　一字助攻与设备高度",
+          "width": 1440,
+          "height": 2142,
+          "sha256": "4fdff84882f98117b310f5d675e13cbd90e9bfb12e06089c980f3596662a5ce3",
+          "path": "assets/review-images/2026-12-14/dili-03-4fdff84882f9.png",
+          "themes": [
+            "电力"
+          ]
+        },
+        {
+          "alt": "机器人　四板与突破首板",
+          "width": 1440,
+          "height": 1885,
+          "sha256": "8171e74afdf785448884daa4896ca795c5b48658a35bd81da39e4d1c0d1d407d",
+          "path": "assets/review-images/2026-12-14/dili-04-8171e74afdf7.png",
+          "themes": [
+            "机器人"
+          ]
+        },
+        {
+          "alt": "消费　六板后的修复条件",
+          "width": 1440,
+          "height": 2180,
+          "sha256": "813b274529c227299c311fb198f854d262bce2c08a5cf0e6af60a3fd8f385d8a",
+          "path": "assets/review-images/2026-12-14/dili-05-813b274529c2.png",
+          "themes": [
+            "消费"
+          ]
+        },
+        {
+          "alt": "DeepSeek　首开与补涨持续性",
+          "width": 1440,
+          "height": 2008,
+          "sha256": "31da7462312000f7323e26789d5a1adeb9ea7929f44d77b82fb8965068e63995",
+          "path": "assets/review-images/2026-12-14/dili-06-31da74623120.png",
+          "themes": [
+            "DeepSeek"
+          ]
+        },
+        {
+          "alt": "华为　抱团与板块修复",
+          "width": 1440,
+          "height": 2068,
+          "sha256": "37b88c15180cd1cefeb0a41527e3c973cb751c0ec7ce61cf064b2b04e28756a1",
+          "path": "assets/review-images/2026-12-14/dili-07-37b88c15180c.png",
+          "themes": [
+            "华为"
+          ]
+        },
+        {
+          "alt": "量子科技　退潮中的独立强势",
+          "width": 1440,
+          "height": 1677,
+          "sha256": "5a536eddd3b6075a6ed81be7ebe3c1b754f24fa1d26fcfb7dc36c00157dbec80",
+          "path": "assets/review-images/2026-12-14/dili-08-5a536eddd3b6.png",
+          "themes": [
+            "量子科技"
+          ]
+        },
+        {
+          "alt": "国产链　华东重机案例",
+          "width": 1440,
+          "height": 1530,
+          "sha256": "459f3edc3f25d8ce8bd190328a1ed152a9ddcf2fd969f95a69341a1334228410",
+          "path": "assets/review-images/2026-12-14/dili-09-459f3edc3f25.png",
+          "themes": [
+            "国产链"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "五只高标的逐板量能",
+          "width": 1440,
+          "height": 2734,
+          "sha256": "e96a7519ae58458d76aaa228e42b503f26484e66e5409d86f6b757dec08af5dd",
+          "path": "assets/review-images/2026-12-14/gegu-01-e96a7519ae58.png",
+          "themes": []
+        },
+        {
+          "alt": "抱团、二波与负反馈",
+          "width": 1440,
+          "height": 2819,
+          "sha256": "cd1aca99f789b71adc4f9e66af070aa13e0be4d8258746749d17f5bb4a7b542c",
+          "path": "assets/review-images/2026-12-14/gegu-02-cd1aca99f789.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "谁能从高标走成龙头",
+          "width": 1440,
+          "height": 2589,
+          "sha256": "1ab7258b83cee5ee8a939a4b28b2f8d71a0798c07927d45202ccb8705d9ea616",
+          "path": "assets/review-images/2026-12-14/longtou-01-1ab7258b83ce.png",
+          "themes": []
+        },
+        {
+          "alt": "四套预案与开盘信号",
+          "width": 1400,
+          "height": 3669,
+          "sha256": "f0ebd51078c66ddf0f4c91a14055c8fe8f401cdec82998512b34255ebf24a254",
+          "path": "assets/review-images/2026-12-14/longtou-02-f0ebd51078c6.png",
+          "themes": []
+        },
+        {
+          "alt": "异动的滚动测算",
+          "width": 1440,
+          "height": 1459,
+          "sha256": "c5d62f58f72931811d9f260da121c4ec9a40a3bcb7ec0b7fccf4afc5ba644809",
+          "path": "assets/review-images/2026-12-14/longtou-03-c5d62f58f729.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "先核风险，再定执行顺序",
+          "width": 1400,
+          "height": 4252,
+          "sha256": "b14fb0f6aae0650e2b0b12888a96af02729c508e1e4c318f2c79715356751b53",
+          "path": "assets/review-images/2026-12-14/plan-01-b14fb0f6aae0.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "国产链：不足4只最低样本，实际1只；仅核实华东重机 1 只。口述未给其他可核标的，未达到 4 只样本下限。"
+  ]
+}
