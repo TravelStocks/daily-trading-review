@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-15",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时　指数企稳，连板溢价消失",
+          "width": 1536,
+          "height": 2833,
+          "sha256": "a9806310cc5e74a47e786d8c6499df602eeaec364a5bcd8758793f61a9e796fa",
+          "path": "assets/review-images/2026-12-15/tianshi-01-a9806310cc5e.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利　机器人领先，内部仍在轮动",
+          "width": 1536,
+          "height": 2496,
+          "sha256": "b2479822732b8b272bbdccf0080fec201ddb3b3f5fc89dc1754cab14a269f9ca",
+          "path": "assets/review-images/2026-12-15/dili-01-b2479822732b.png",
+          "themes": []
+        },
+        {
+          "alt": "机器人　前排早封，后排仍有深跌",
+          "width": 1536,
+          "height": 2028,
+          "sha256": "f6dc781289ce4e05d09ee8343c23e0512e48cb54f5a46544442e129373e21ea5",
+          "path": "assets/review-images/2026-12-15/dili-02-f6dc781289ce.png",
+          "themes": [
+            "机器人"
+          ]
+        },
+        {
+          "alt": "半导体与国产链　科技回流，旧高标补跌",
+          "width": 1536,
+          "height": 1547,
+          "sha256": "a1cae9752c7e46198128be4bf32b7ed036f8797ad65003e614a9f3ac806a2f4f",
+          "path": "assets/review-images/2026-12-15/dili-03-a1cae9752c7e.png",
+          "themes": [
+            "半导体与国产链"
+          ]
+        },
+        {
+          "alt": "电力与电网　唯一三板，后排没有跟上",
+          "width": 1536,
+          "height": 1633,
+          "sha256": "cd479ee59b383021153168f14188010255e24ba5b1d6205c4940af69e41f2238",
+          "path": "assets/review-images/2026-12-15/dili-04-cd479ee59b38.png",
+          "themes": [
+            "电力与电网"
+          ]
+        },
+        {
+          "alt": "电池　低位活跃，持续性待核",
+          "width": 1536,
+          "height": 1630,
+          "sha256": "78bfeb9163691047519d144c1188583d26c054e5b00e6762a1315ec14b785e75",
+          "path": "assets/review-images/2026-12-15/dili-05-78bfeb916369.png",
+          "themes": [
+            "电池"
+          ]
+        },
+        {
+          "alt": "汽车整车　有活跃个股，暂不设交易条件",
+          "width": 1536,
+          "height": 1630,
+          "sha256": "a2637ede46726ea0dfe0425019e986e0575454a814b6e3a3fe6248760508a84c",
+          "path": "assets/review-images/2026-12-15/dili-06-a2637ede4672.png",
+          "themes": [
+            "汽车整车"
+          ]
+        },
+        {
+          "alt": "大消费　高开兑现，六板断板",
+          "width": 1536,
+          "height": 1805,
+          "sha256": "5bfa4a865c96c2d48865f30843b436fc85ebd7d92affdf0339bf00ea64b01e90",
+          "path": "assets/review-images/2026-12-15/dili-07-5bfa4a865c96.png",
+          "themes": [
+            "大消费"
+          ]
+        },
+        {
+          "alt": "华为与 DeepSeek　龙头补跌，分支炸板",
+          "width": 1536,
+          "height": 1633,
+          "sha256": "42cd215ccd7f184c50b69394e1ea3f5b7a83d0efda2f0e655143df3e14ff844c",
+          "path": "assets/review-images/2026-12-15/dili-08-42cd215ccd7f.png",
+          "themes": [
+            "华为与 DeepSeek"
+          ]
+        },
+        {
+          "alt": "量子密码与网络安全　分歧延续，核心补跌",
+          "width": 1536,
+          "height": 1633,
+          "sha256": "7e2f84b2c91c22ed20a22df393b5976f197d60bbbed096a3eed966218f3a43eb",
+          "path": "assets/review-images/2026-12-15/dili-09-7e2f84b2c91c.png",
+          "themes": [
+            "量子密码与网络安全"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股　市场最高板与题材候选分开看",
+          "width": 1536,
+          "height": 2775,
+          "sha256": "2523065dfe43d1062b2fc8955669bebf98d3daa1de922737475682d974f2eae3",
+          "path": "assets/review-images/2026-12-15/gegu-01-2523065dfe43.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案　C 优先，A 验证，B 观察",
+          "width": 1536,
+          "height": 2103,
+          "sha256": "5b691d0b019a6bf446896b25e67d4503f2879267e85e80ea718ac552446181e4",
+          "path": "assets/review-images/2026-12-15/longtou-01-5b691d0b019a.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划　先核风险，再看触发",
+          "width": 1536,
+          "height": 3737,
+          "sha256": "74102989eaec0691a84cdcdb611913475c273973da7b0bec2c3321ecac178363",
+          "path": "assets/review-images/2026-12-15/plan-01-74102989eaec.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
