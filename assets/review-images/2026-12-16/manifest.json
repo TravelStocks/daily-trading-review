@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-16",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时｜指数修复与高标退潮",
+          "width": 1200,
+          "height": 2773,
+          "sha256": "a6c82c39a1dcbe5aa49c7e536aa0249b6a5804b282f10cbe467cc40e64965a2a",
+          "path": "assets/review-images/2026-12-16/tianshi-01-a6c82c39a1dc.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利与题材｜机器人三日居首",
+          "width": 1200,
+          "height": 2590,
+          "sha256": "8c96cd610aa4737767f20e2e6a9ae70705d177793ffb6556c29905b22fda86f6",
+          "path": "assets/review-images/2026-12-16/dili-01-8c96cd610aa4.png",
+          "themes": []
+        },
+        {
+          "alt": "机器人｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 2043,
+          "sha256": "8dbc1a0ca634f6a2c7dacadee57ec2d9ff029deb80928c5e5218ef62432065bb",
+          "path": "assets/review-images/2026-12-16/dili-02-8dbc1a0ca634.png",
+          "themes": [
+            "机器人"
+          ]
+        },
+        {
+          "alt": "机器人趋势与容量｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 1655,
+          "sha256": "67b3801d191f2ecc74b843c729714c1cb9041e980e5ec0c1a83a5d3fe3f5d159",
+          "path": "assets/review-images/2026-12-16/dili-03-67b3801d191f.png",
+          "themes": [
+            "机器人趋势与容量"
+          ]
+        },
+        {
+          "alt": "算力及半导体｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 1461,
+          "sha256": "17b6a30dd4e483d87d37e696593f1ff42dd3676a4093304a776be9324425d6a0",
+          "path": "assets/review-images/2026-12-16/dili-04-17b6a30dd4e4.png",
+          "themes": [
+            "算力及半导体"
+          ]
+        },
+        {
+          "alt": "锂电池｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 1558,
+          "sha256": "796933441375f71d1951b8ca7e79a1ca5e075967548d62d01025beeb1bbc4d83",
+          "path": "assets/review-images/2026-12-16/dili-05-796933441375.png",
+          "themes": [
+            "锂电池"
+          ]
+        },
+        {
+          "alt": "光伏｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 1220,
+          "sha256": "2f0f96a83016508ec9a6a990d02af687af89498fb5347aed18e1ed4a2375d9d1",
+          "path": "assets/review-images/2026-12-16/dili-06-2f0f96a83016.png",
+          "themes": [
+            "光伏"
+          ]
+        },
+        {
+          "alt": "AI应用｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 1220,
+          "sha256": "669cbe2fa3d218f3b37f3689c501542ff895048364f82858fcb0960a4cb99338",
+          "path": "assets/review-images/2026-12-16/dili-07-669cbe2fa3d2.png",
+          "themes": [
+            "AI应用"
+          ]
+        },
+        {
+          "alt": "AI安全｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 1220,
+          "sha256": "21ae2c5490dbeac0ce1f13e5401d066f0d483d3b9def9a9a1b613e62d1404029",
+          "path": "assets/review-images/2026-12-16/dili-08-21ae2c5490db.png",
+          "themes": [
+            "AI安全"
+          ]
+        },
+        {
+          "alt": "其他概念｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 1306,
+          "sha256": "bf5ac4aba4d397d7dc434c5356c6fa059fa6c81fa0db58ede15b629a3e040381",
+          "path": "assets/review-images/2026-12-16/dili-09-bf5ac4aba4d3.png",
+          "themes": [
+            "其他概念"
+          ]
+        },
+        {
+          "alt": "电力及燃气｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 1461,
+          "sha256": "bc7182362dd2ce882902cfeb61479d5a376853377d76bfe9db94fa2363503030",
+          "path": "assets/review-images/2026-12-16/dili-10-bc7182362dd2.png",
+          "themes": [
+            "电力及燃气"
+          ]
+        },
+        {
+          "alt": "消费｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 1461,
+          "sha256": "af2f3e1bb08a48d3ba5d509dc636646d583b38d02d286b440caef1c152915a92",
+          "path": "assets/review-images/2026-12-16/dili-11-af2f3e1bb08a.png",
+          "themes": [
+            "消费"
+          ]
+        },
+        {
+          "alt": "华为与DeepSeek｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 1461,
+          "sha256": "d8611d9e6849fa93cb0e03d09478b6631f840f53da29c88a011062f52b5da824",
+          "path": "assets/review-images/2026-12-16/dili-12-d8611d9e6849.png",
+          "themes": [
+            "华为与DeepSeek"
+          ]
+        },
+        {
+          "alt": "量子与网络安全｜首封、末封与收盘表现",
+          "width": 1200,
+          "height": 1267,
+          "sha256": "4cba4b0365ef24571677195131abeee064fb9ad826c91d3ecc13f30aabee3a7e",
+          "path": "assets/review-images/2026-12-16/dili-13-4cba4b0365ef.png",
+          "themes": [
+            "量子与网络安全"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股｜身位与人气",
+          "width": 1200,
+          "height": 2997,
+          "sha256": "e7f3594be605ed5949934134b07ef76bb8d9acce1382424071e36d3662d42fae",
+          "path": "assets/review-images/2026-12-16/gegu-01-e7f3594be605.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案｜首开股份的换手检验",
+          "width": 1200,
+          "height": 2959,
+          "sha256": "01ad32b771e244e5d05c38e655a06b8f4a1fe00976063391a28adffd6caf69b7",
+          "path": "assets/review-images/2026-12-16/longtou-01-01ad32b771e2.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划｜风险核查与情景验证",
+          "width": 1200,
+          "height": 3341,
+          "sha256": "de1fad79c7c8c66b0277e9554505740bdf7a1790798360422a9d1d5d41c2d47a",
+          "path": "assets/review-images/2026-12-16/plan-01-de1fad79c7c8.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "光伏：不足4只最低样本，实际2只；当日可核分组样本有限，全列所见，不从别组补数。",
+    "AI应用：不足4只最低样本，实际2只；当日可核分组样本有限，全列所见，不从别组补数。",
+    "AI安全：不足4只最低样本，实际2只；当日可核分组样本有限，全列所见，不从别组补数。",
+    "其他概念：不足6只常规样本，实际4只；当日可核分组样本有限，全列所见，不从别组补数。",
+    "量子与网络安全：不足6只常规样本，实际4只；当日可核分组样本有限，全列所见，不从别组补数。"
+  ]
+}
