@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-18",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时｜缩量与广度回落",
+          "width": 1200,
+          "height": 2544,
+          "sha256": "42e608c2f34a68e2ea6a23484bf347b5a7d2a8130397531ead3cca3615affd9c",
+          "path": "assets/review-images/2026-12-18/tianshi-01-42e608c2f34a.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利与题材｜机器人前排与容量分歧",
+          "width": 1200,
+          "height": 3754,
+          "sha256": "f922ea17cffca3a78f16910aaea4161043ae1f56149ba9e9f83763d3f2d83471",
+          "path": "assets/review-images/2026-12-18/dili-01-f922ea17cffc.png",
+          "themes": []
+        },
+        {
+          "alt": "海南自贸港｜首次上板与末封",
+          "width": 1200,
+          "height": 1752,
+          "sha256": "7deffcf5d7641886e761b6f41d51d31a5c343261c16b31d12017c80bbf1ae473",
+          "path": "assets/review-images/2026-12-18/dili-02-7deffcf5d764.png",
+          "themes": [
+            "海南自贸港"
+          ]
+        },
+        {
+          "alt": "机器人｜首次上板与末封",
+          "width": 1200,
+          "height": 2082,
+          "sha256": "0da98fc42ea9afc9a2fc41082a1a269e8378aa90bccfb7a6815aa0cb146d4225",
+          "path": "assets/review-images/2026-12-18/dili-03-0da98fc42ea9.png",
+          "themes": [
+            "机器人"
+          ]
+        },
+        {
+          "alt": "算力与半导体｜首次上板与末封",
+          "width": 1200,
+          "height": 2082,
+          "sha256": "1c7e813c9c2ad8f50a31c73d9998820ae9f6b259ae2c1302e6fd560f273d9e79",
+          "path": "assets/review-images/2026-12-18/dili-04-1c7e813c9c2a.png",
+          "themes": [
+            "算力与半导体"
+          ]
+        },
+        {
+          "alt": "大消费｜首次上板与末封",
+          "width": 1200,
+          "height": 1752,
+          "sha256": "8b080825ffaaae8d89c1ab38e7b4d9f3041da816cc72aa3a32548f993018a9d0",
+          "path": "assets/review-images/2026-12-18/dili-05-8b080825ffaa.png",
+          "themes": [
+            "大消费"
+          ]
+        },
+        {
+          "alt": "端侧 AI｜首次上板与末封",
+          "width": 1200,
+          "height": 1461,
+          "sha256": "ea4e00ae866feedd2b2a5012b1d4c4c972b9c908f14f82127056ff53235052f2",
+          "path": "assets/review-images/2026-12-18/dili-06-ea4e00ae866f.png",
+          "themes": [
+            "端侧 AI"
+          ]
+        },
+        {
+          "alt": "量子科技与数字经济｜首次上板与末封",
+          "width": 1200,
+          "height": 1619,
+          "sha256": "8a9728710bfb375544a8eefa77ec1a3d7d66f87889fb80af700df3c12f58fcf3",
+          "path": "assets/review-images/2026-12-18/dili-07-8a9728710bfb.png",
+          "themes": [
+            "量子科技与数字经济"
+          ]
+        },
+        {
+          "alt": "电力｜首次上板与末封",
+          "width": 1200,
+          "height": 1461,
+          "sha256": "b21788ec6c4e6aa6e432d6f72a115c57e5751a853f357b7a0792f356783bef36",
+          "path": "assets/review-images/2026-12-18/dili-08-b21788ec6c4e.png",
+          "themes": [
+            "电力"
+          ]
+        },
+        {
+          "alt": "华为与 DeepSeek｜首次上板与末封",
+          "width": 1200,
+          "height": 1461,
+          "sha256": "78a17468505f61608c5773e21b6a59182e0cb5e5b9af984b487b684df23dd0fb",
+          "path": "assets/review-images/2026-12-18/dili-09-78a17468505f.png",
+          "themes": [
+            "华为与 DeepSeek"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股｜高度与龙虎榜",
+          "width": 1200,
+          "height": 3513,
+          "sha256": "9b61496c3e9f806aa56c841370df1ccc830bf76f5b10720d5b27277c3c631d0d",
+          "path": "assets/review-images/2026-12-18/gegu-01-9b61496c3e9f.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案｜双候选七维核对",
+          "width": 1200,
+          "height": 3897,
+          "sha256": "ef34e6dcce8f8316a934af83f03d4b9e80eb267994aa548e1648dff7747282c0",
+          "path": "assets/review-images/2026-12-18/longtou-01-ef34e6dcce8f.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划｜风险与研究情景",
+          "width": 1200,
+          "height": 3400,
+          "sha256": "974cb7b135f9995f497258cdd6db01d3aa95812c497f8ecdb8d76d5f8875fa7f",
+          "path": "assets/review-images/2026-12-18/plan-01-974cb7b135f9.png",
+          "themes": []
+        },
+        {
+          "alt": "仓位节奏与两类退潮｜阶段对照",
+          "width": 1200,
+          "height": 4872,
+          "sha256": "5508632643d77fe8ae1431f2fbec140af77c9a4040f906d27fce333826e181d8",
+          "path": "assets/review-images/2026-12-18/plan-02-5508632643d7.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
