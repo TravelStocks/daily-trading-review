@@ -1,0 +1,283 @@
+/* 完整复盘图解（5 模块竖向长图常显画廊）
+ * 无浮卡全宽 band，白底青绿克制风格，零 JS，不裁切长图，桌面最多 2 列，手机单列无水平溢出。
+ */
+
+section#review-image-gallery.review-image-gallery,
+.review-image-gallery {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin: 0 0 24px;
+  padding: 20px 0;
+  border: 0;
+  border-top: 3px solid var(--accent, #0d9275);
+  border-bottom: 1px solid var(--line, rgba(18, 75, 66, 0.14));
+  border-radius: 0;
+  background: transparent;
+  color: var(--text, #15352f);
+  box-shadow: none;
+  overflow-x: clip;
+}
+
+.review-image-gallery *,
+.review-image-gallery *::before,
+.review-image-gallery *::after {
+  box-sizing: border-box;
+}
+
+/* 顶部标题区：克制文档层级，不做营销 Hero */
+.review-image-gallery > h2 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: var(--text, #15352f);
+  overflow-wrap: anywhere;
+}
+
+.review-image-gallery > p {
+  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: var(--muted, #607970);
+  overflow-wrap: anywhere;
+}
+
+/* 5 模块简洁文本锚点导航（无胶囊） */
+.review-image-gallery nav.rig-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+  margin: 0 0 20px;
+  padding: 4px 0 14px;
+  border-bottom: 1px solid var(--line, rgba(18, 75, 66, 0.14));
+  min-width: 0;
+}
+
+.review-image-gallery nav.rig-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  max-width: 100%;
+  padding: 4px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #0b6a60;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: rgba(13, 146, 117, 0.42);
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+  transition: color 0.16s ease, text-decoration-color 0.16s ease;
+}
+
+.review-image-gallery nav.rig-nav a:hover {
+  color: #07534b;
+  text-decoration-color: var(--accent, #0d9275);
+}
+
+.review-image-gallery nav.rig-nav a:focus-visible {
+  outline: 2px solid var(--accent, #0d9275);
+  outline-offset: 3px;
+}
+
+/* 五组常显模块容器 */
+.review-image-gallery .rig-groups {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  min-width: 0;
+}
+
+.review-image-gallery section.rig-module {
+  min-width: 0;
+  padding-top: 20px;
+  border-top: 1px solid #dbe7e2;
+  scroll-margin-top: 20px;
+}
+
+.review-image-gallery section.rig-module:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+
+.review-image-gallery section.rig-module > h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 12px;
+  padding-left: 10px;
+  border-left: 3px solid var(--accent, #0d9275);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.4;
+  color: #0f4d44;
+  overflow-wrap: anywhere;
+}
+
+/* 图片网格：桌面最多 2 列；单张限宽防 1:3 竖图撑爆 */
+.review-image-gallery .rig-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+  min-width: 0;
+}
+
+.review-image-gallery .rig-images:has(> .rig-image:only-child) {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.review-image-gallery .rig-images:has(> .rig-image:only-child) > .rig-image {
+  width: 100%;
+  max-width: 680px;
+}
+
+/* 单张竖向长图：细框、小圆角 <=4px、无 hover 阴影、不固定高度裁切 */
+.review-image-gallery figure.rig-image {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid #d5e3dd;
+  border-radius: 4px;
+  background: #ffffff;
+  box-shadow: none;
+  overflow: hidden;
+  transition: border-color 0.16s ease;
+}
+
+.review-image-gallery figure.rig-image:hover {
+  border-color: var(--accent, #0d9275);
+  box-shadow: none;
+}
+
+.review-image-gallery figure.rig-image > a {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  background: #ffffff;
+  color: inherit;
+  text-decoration: none;
+  cursor: zoom-in;
+}
+
+.review-image-gallery figure.rig-image > a:focus-visible {
+  outline: 2px solid var(--accent, #0d9275);
+  outline-offset: -2px;
+}
+
+.review-image-gallery figure.rig-image img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: #ffffff;
+}
+
+.review-image-gallery figure.rig-image figcaption {
+  margin: 0;
+  padding: 9px 12px;
+  border-top: 1px solid #e3ece8;
+  background: #f6faf8;
+  color: #244a43;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* 触屏热区增强 */
+@media (pointer: coarse) {
+  .review-image-gallery nav.rig-nav a {
+    min-height: 44px;
+    padding: 8px 2px;
+  }
+}
+
+/* 手机与窄屏：全宽无圆角 band、严格单列、零水平溢出 */
+@media (max-width: 760px) {
+  section#review-image-gallery.review-image-gallery,
+  .review-image-gallery {
+    padding: 16px 0;
+    margin-bottom: 18px;
+    border-radius: 0;
+  }
+
+  .review-image-gallery > h2 {
+    font-size: 19px;
+    margin-bottom: 8px;
+  }
+
+  .review-image-gallery nav.rig-nav {
+    gap: 4px 14px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+  }
+
+  .review-image-gallery nav.rig-nav a {
+    font-size: 13px;
+  }
+
+  .review-image-gallery .rig-groups {
+    gap: 18px;
+  }
+
+  .review-image-gallery section.rig-module {
+    padding-top: 16px;
+  }
+
+  .review-image-gallery section.rig-module > h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .review-image-gallery .rig-images,
+  .review-image-gallery .rig-images:has(> .rig-image:only-child) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .review-image-gallery .rig-images:has(> .rig-image:only-child) > .rig-image {
+    max-width: 100%;
+  }
+
+  .review-image-gallery figure.rig-image figcaption {
+    padding: 8px 10px;
+    font-size: 12.5px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .review-image-gallery nav.rig-nav a,
+  .review-image-gallery figure.rig-image {
+    transition: none;
+  }
+}
+
+@media print {
+  .review-image-gallery {
+    box-shadow: none;
+    border-top: 2px solid #0d9275;
+    border-bottom: 1px solid #c7d6cf;
+  }
+
+  .review-image-gallery nav.rig-nav {
+    display: none;
+  }
+
+  .review-image-gallery figure.rig-image {
+    break-inside: avoid;
+  }
+}

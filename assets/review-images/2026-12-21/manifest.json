@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-21",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时｜普涨与量能",
+          "width": 1200,
+          "height": 2138,
+          "sha256": "3af5688e066432528f5568cbea1776c075b7b51fd5ba85bd9e64a7d6c3bd929d",
+          "path": "assets/review-images/2026-12-21/tianshi-01-3af5688e0664.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利与题材｜量子与网安",
+          "width": 1200,
+          "height": 2514,
+          "sha256": "b4d361cd16de16d0e05985ebab299ab36a3ba51a675b88bbb401a36f12ca70e4",
+          "path": "assets/review-images/2026-12-21/dili-01-b4d361cd16de.png",
+          "themes": []
+        },
+        {
+          "alt": "量子科技｜首次上板与末封",
+          "width": 1200,
+          "height": 1828,
+          "sha256": "94fd9409a3d62f981c474c8da93d95d174751b447129176b6d7938aae1b73fa2",
+          "path": "assets/review-images/2026-12-21/dili-02-94fd9409a3d6.png",
+          "themes": [
+            "量子科技"
+          ]
+        },
+        {
+          "alt": "网络安全｜首次上板与末封",
+          "width": 1200,
+          "height": 1794,
+          "sha256": "19e09120312f5809745ea24fa07ffe44e11afc39621ee7f49835c0b7df02ffab",
+          "path": "assets/review-images/2026-12-21/dili-03-19e09120312f.png",
+          "themes": [
+            "网络安全"
+          ]
+        },
+        {
+          "alt": "AI应用｜首次上板与末封",
+          "width": 1200,
+          "height": 1610,
+          "sha256": "a7cbe6791e5087395e134e644fa2db85949d8b087f459a8244ff6514b9038dd8",
+          "path": "assets/review-images/2026-12-21/dili-04-a7cbe6791e50.png",
+          "themes": [
+            "AI应用"
+          ]
+        },
+        {
+          "alt": "机器人｜首次上板与末封",
+          "width": 1200,
+          "height": 1828,
+          "sha256": "b70b34c5d696798b5284a26d22c830e1c2a5e780f60eb0b3f8686a8cb7a57ff0",
+          "path": "assets/review-images/2026-12-21/dili-05-b70b34c5d696.png",
+          "themes": [
+            "机器人"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股｜身位与席位",
+          "width": 1200,
+          "height": 3078,
+          "sha256": "b4fb258c98299483ec08cb7c3d0af740bfee6f76207a19cef7f99cf89f69d3dc",
+          "path": "assets/review-images/2026-12-21/gegu-01-b4fb258c9829.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案｜三候选四档研判",
+          "width": 1200,
+          "height": 4351,
+          "sha256": "1203785ce796ec2943dca356099decf1f1e4fdb1c0df6c078e689aa2e2a3b5e5",
+          "path": "assets/review-images/2026-12-21/longtou-01-1203785ce796.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划｜逐股风险与四档应对",
+          "width": 1200,
+          "height": 4928,
+          "sha256": "d2fe47b410982f437138dd8248ad846dad72b2cb030bd347a76ff5ffd62eed9a",
+          "path": "assets/review-images/2026-12-21/plan-01-d2fe47b41098.png",
+          "themes": []
+        },
+        {
+          "alt": "仓位节奏与两类退潮｜阶段对照",
+          "width": 1200,
+          "height": 3071,
+          "sha256": "ebc1d19c7ba120228e086247ceca30d2a14a275cc6042700fe78e83419f54a43",
+          "path": "assets/review-images/2026-12-21/plan-02-ebc1d19c7ba1.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
