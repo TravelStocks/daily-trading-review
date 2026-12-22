@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-22",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时｜放量下跌与退潮",
+          "width": 1200,
+          "height": 2352,
+          "sha256": "8e350092c0750a2c8471ab6a6e15e1c72ea91b5c5140016e155c051b4d5148d5",
+          "path": "assets/review-images/2026-12-22/tianshi-01-8e350092c075.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利与题材｜题材强度与分歧",
+          "width": 1200,
+          "height": 2699,
+          "sha256": "83dc9f85a7fbd0649538ca537817e27352f7094c03d6db556bda363b2308c100",
+          "path": "assets/review-images/2026-12-22/dili-01-83dc9f85a7fb.png",
+          "themes": []
+        },
+        {
+          "alt": "量子安全｜首次上板与末封",
+          "width": 1200,
+          "height": 2156,
+          "sha256": "9129b9cc34734241f1c36003230386c79c396e9e5d6bf7e24ea6342fe9cf4441",
+          "path": "assets/review-images/2026-12-22/dili-02-9129b9cc3473.png",
+          "themes": [
+            "量子安全"
+          ]
+        },
+        {
+          "alt": "机器人｜首次上板与末封",
+          "width": 1200,
+          "height": 2249,
+          "sha256": "0f56e296de14346f8d4d1e28ad6a259c4e10209002953b2898b3f04630bfed51",
+          "path": "assets/review-images/2026-12-22/dili-03-0f56e296de14.png",
+          "themes": [
+            "机器人"
+          ]
+        },
+        {
+          "alt": "华为算力｜首次上板与末封",
+          "width": 1200,
+          "height": 1746,
+          "sha256": "7009df6f394d46b97dc3f7399d1d355508ece00bc4a034ddd944400b9c4c0f35",
+          "path": "assets/review-images/2026-12-22/dili-04-7009df6f394d.png",
+          "themes": [
+            "华为算力"
+          ]
+        },
+        {
+          "alt": "消费与旅游｜首次上板与末封",
+          "width": 1200,
+          "height": 2006,
+          "sha256": "acf15cfdbc2a0111453d85426a847f1bd82a189185b28cc63ac3aa28d842b4ed",
+          "path": "assets/review-images/2026-12-22/dili-05-acf15cfdbc2a.png",
+          "themes": [
+            "消费与旅游"
+          ]
+        },
+        {
+          "alt": "新能源车｜首次上板与末封",
+          "width": 1200,
+          "height": 1972,
+          "sha256": "db631d86c1745db0937b0cf8e27809baca4b0b031cf21820f9c452c2767036b5",
+          "path": "assets/review-images/2026-12-22/dili-06-db631d86c174.png",
+          "themes": [
+            "新能源车"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股｜身位与席位",
+          "width": 1200,
+          "height": 3279,
+          "sha256": "4c2ad1001d2a0d3a90ec55f237feeb3c2d12a1ebbf4b8fa4f6b7adc86925eda7",
+          "path": "assets/review-images/2026-12-22/gegu-01-4c2ad1001d2a.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案｜三候选四档研判",
+          "width": 1200,
+          "height": 4280,
+          "sha256": "8f3698d1130d0a64e79ed852cf2c274ce14ab82e4bd458ec7c8c077c021c2f31",
+          "path": "assets/review-images/2026-12-22/longtou-01-8f3698d1130d.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划｜逐股风险与四档应对",
+          "width": 1200,
+          "height": 4774,
+          "sha256": "32da592a3677c4119a8331fea7e1e4d81bc22b305b99f7ab892fcbfc5da63d81",
+          "path": "assets/review-images/2026-12-22/plan-01-32da592a3677.png",
+          "themes": []
+        },
+        {
+          "alt": "仓位节奏与两类退潮｜阶段对照",
+          "width": 1200,
+          "height": 5894,
+          "sha256": "d3e24f97c69762cdec2437bc6813bd15e841c14791d2398bdb1acee29b91a391",
+          "path": "assets/review-images/2026-12-22/plan-02-d3e24f97c697.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
