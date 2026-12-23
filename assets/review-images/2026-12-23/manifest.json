@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-23",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时｜缩量探底与二冰",
+          "width": 1200,
+          "height": 2414,
+          "sha256": "edf61a759fc6b981096eddc423d9b073d4b3ff7c14bd724e7df1107f856f636d",
+          "path": "assets/review-images/2026-12-23/tianshi-01-edf61a759fc6.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利与题材｜题材强度与分歧",
+          "width": 1200,
+          "height": 2724,
+          "sha256": "6e90d4b28e9016bf17ae94119a60acbf642272f3cb3bbef15b978550c06b8d0b",
+          "path": "assets/review-images/2026-12-23/dili-01-6e90d4b28e90.png",
+          "themes": []
+        },
+        {
+          "alt": "消费与文旅｜首次上板与末封",
+          "width": 1200,
+          "height": 2022,
+          "sha256": "386d80bb6abf7170843d51156330334aa9c60bb251a61c9deafb6a61215d136e",
+          "path": "assets/review-images/2026-12-23/dili-02-386d80bb6abf.png",
+          "themes": [
+            "消费与文旅"
+          ]
+        },
+        {
+          "alt": "华为与信创｜首次上板与末封",
+          "width": 1200,
+          "height": 1746,
+          "sha256": "ad47139acfea0c3f6e77c09541b11fe3dfcfa7fc0a224f4e611487aa86f02ce7",
+          "path": "assets/review-images/2026-12-23/dili-03-ad47139acfea.png",
+          "themes": [
+            "华为与信创"
+          ]
+        },
+        {
+          "alt": "量子与网络安全｜首次上板与末封",
+          "width": 1200,
+          "height": 1930,
+          "sha256": "744b2e32e26006aeb4911324c0e21d121211be22a002aae668619bedb85723e3",
+          "path": "assets/review-images/2026-12-23/dili-04-744b2e32e260.png",
+          "themes": [
+            "量子与网络安全"
+          ]
+        },
+        {
+          "alt": "机器人｜首次上板与末封",
+          "width": 1200,
+          "height": 1746,
+          "sha256": "b25395e440228a73082c33712f25dba800a5460bdddb1ceb781c2c907f056d9a",
+          "path": "assets/review-images/2026-12-23/dili-05-b25395e44022.png",
+          "themes": [
+            "机器人"
+          ]
+        },
+        {
+          "alt": "芯片与算力｜首次上板与末封",
+          "width": 1200,
+          "height": 1838,
+          "sha256": "76ce501ede4c51e4b357f4c68302023a5d04173143125a1ea79cd79a8de75981",
+          "path": "assets/review-images/2026-12-23/dili-06-76ce501ede4c.png",
+          "themes": [
+            "芯片与算力"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "个股｜身位与席位",
+          "width": 1200,
+          "height": 2978,
+          "sha256": "1a6608d7e66b8aea7c96fd14ad1f3e7d85fe75bbc77d0b4706068b0abc2d0727",
+          "path": "assets/review-images/2026-12-23/gegu-01-1a6608d7e66b.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "龙头预案｜高度与二波四档研判",
+          "width": 1200,
+          "height": 4226,
+          "sha256": "c9fb15c465c54c3b4a2c246d64aae532385a0525609e45928b80ef84faa2219a",
+          "path": "assets/review-images/2026-12-23/longtou-01-c9fb15c465c5.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "交易计划｜逐股风险与四档应对",
+          "width": 1200,
+          "height": 4173,
+          "sha256": "f757cdf20fecfbf3e01d547deccfc15b8fa578d37dbebb402f47b1a72311b517",
+          "path": "assets/review-images/2026-12-23/plan-01-f757cdf20fec.png",
+          "themes": []
+        },
+        {
+          "alt": "仓位节奏与两类退潮｜阶段对照",
+          "width": 1200,
+          "height": 3666,
+          "sha256": "59a944dcda38bd0acd6d954dbc74cab99643c34374915a830d4fa25034b1d8ec",
+          "path": "assets/review-images/2026-12-23/plan-02-59a944dcda38.png",
+          "themes": []
+        },
+        {
+          "alt": "指数共振与趋势对照",
+          "width": 1200,
+          "height": 2429,
+          "sha256": "93ca3f873c16e3bddbf1748fb9a1ea75c851cf6c646b09eb30729510607f443d",
+          "path": "assets/review-images/2026-12-23/plan-03-93ca3f873c16.png",
+          "themes": []
+        },
+        {
+          "alt": "逐股风险与披露时点",
+          "width": 1200,
+          "height": 2422,
+          "sha256": "cb006c132555770cf110575d634d35feacb5101774b9f7f1a43dc797972bc41b",
+          "path": "assets/review-images/2026-12-23/plan-04-cb006c132555.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}
