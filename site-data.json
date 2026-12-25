@@ -8,28 +8,43 @@
     "page_path": "pages/章盟主式超短全景复盘（2026.12.24 周四）+12.25个股板块预案.html",
     "author": "A股复盘",
     "intro": "沪深成交 11,982.70 亿元。机器人回流，连板梯队仍有缺口。12月25日为条件预案。",
-    "emotion_summary": "",
+    "emotion_summary": "缩量修复，退潮第三天转入混沌。",
     "emotion_label": "混沌期",
-    "emotion_score": "待核",
-    "main_line_summary": [],
-    "core_stock_summary": "",
-    "core_stock_list": [],
-    "next_focus_lines": [],
-    "risk_summary": "",
+    "emotion_score": "52",
+    "main_line_summary": [
+      "机器人先有三板、后有回流，二板断档。"
+    ],
+    "core_stock_summary": "广东鸿图看接力，宇树科技看容量，粤宏远 A 看负反馈。",
+    "core_stock_list": [
+      "广东鸿图",
+      "宇树科技",
+      "粤宏远A"
+    ],
+    "next_focus_lines": [
+      "看指数放量、容量企稳和机器人首板晋级。"
+    ],
+    "risk_summary": "周内常规新增为 0，未设冰点例外。",
     "personal_reflection": "",
     "operation_emotion_analysis": "",
     "manual_rhythm_note": "",
     "stock_annotations": [],
-    "board_tags": [],
-    "status_tags": [],
+    "board_tags": [
+      "机器人",
+      "量子科技",
+      "消费"
+    ],
+    "status_tags": [
+      "完整复盘",
+      "混沌期"
+    ],
     "summary_headline": "机器人回流，接力梯队仍有缺口",
     "research_bucket": "完整复盘",
     "has_reflection": true,
     "market_style_note": "",
-    "main_line_focus": "",
-    "core_focus_note": "",
-    "tomorrow_focus_note": "",
-    "risk_focus_note": "",
+    "main_line_focus": "机器人先有三板、后有回流，二板断档。",
+    "core_focus_note": "广东鸿图看接力，宇树科技看容量，粤宏远 A 看负反馈。",
+    "tomorrow_focus_note": "看指数放量、容量企稳和机器人首板晋级。",
+    "risk_focus_note": "周内常规新增为 0，未设冰点例外。",
     "word_count_hint": 24967,
     "updated_at": "",
     "risk_policy_version": ""
