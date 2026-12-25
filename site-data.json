@@ -1,5 +1,56 @@
 [
   {
+    "date_iso": "2026-12-25",
+    "date_label": "12/25",
+    "date_display": "2026.12.25",
+    "title": "章盟主式超短全景复盘（2026.12.25 周五）+12.28个股板块预案",
+    "source_docx": "12月25日完整复盘",
+    "page_path": "pages/2026-12-25.html",
+    "author": "A股复盘",
+    "intro": "沪深成交 12,264.97 亿元，连板高度回升，非 ST 跌停增加。12 月 28 日为条件预案。",
+    "emotion_summary": "短线修复失败，按新一轮退潮首日观察。",
+    "emotion_label": "冰点期",
+    "emotion_score": "28",
+    "main_line_summary": [
+      "数字经济强度排名第一，机器人回流失败。"
+    ],
+    "core_stock_summary": "广东鸿图看高度，电科网安看趋势，天融信看梯队。",
+    "core_stock_list": [
+      "广东鸿图",
+      "电科网安",
+      "天融信"
+    ],
+    "next_focus_lines": [
+      "观察指数放量与非 ST 跌停收敛能否同步。"
+    ],
+    "risk_summary": "跌停扩散，默认 D 等待。",
+    "personal_reflection": "",
+    "operation_emotion_analysis": "",
+    "manual_rhythm_note": "",
+    "stock_annotations": [],
+    "board_tags": [
+      "网络安全",
+      "锂电池",
+      "机器人",
+      "稀土永磁"
+    ],
+    "status_tags": [
+      "完整复盘",
+      "冰点期"
+    ],
+    "summary_headline": "连板升至四板，跌停增至 66 家",
+    "research_bucket": "完整复盘",
+    "has_reflection": false,
+    "market_style_note": "",
+    "main_line_focus": "数字经济强度排名第一，机器人回流失败。",
+    "core_focus_note": "广东鸿图看高度，电科网安看趋势，天融信看梯队。",
+    "tomorrow_focus_note": "观察指数放量与非 ST 跌停收敛能否同步。",
+    "risk_focus_note": "跌停扩散，默认 D 等待。",
+    "word_count_hint": 51115,
+    "updated_at": "",
+    "risk_policy_version": ""
+  },
+  {
     "date_iso": "2026-12-24",
     "date_label": "12/24",
     "date_display": "2026.12.24",
