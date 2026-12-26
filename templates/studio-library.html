@@ -1,0 +1,20 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>知识与工具 · 每日 A 股复盘</title><link rel="stylesheet" href="./studio.css"><link rel="stylesheet" href="./library.css"></head>
+<body class="library"><header class="mast"><div class="frame"><a class="identity" href="./"><i class="insignia"></i>每日 A 股复盘</a><nav aria-label="站点"><a href="./">收盘概览</a><a href="./#all-records">复盘档案</a><a href="./library.html" aria-current="page">知识与工具</a><a href="./operation-emotion.html">操作与情绪</a></nav><a class="desk-link" href="../daily-trading-workbench/">交易工作台 ↗</a></div></header>
+<main class="frame"><h1>知识与工具</h1>
+<nav id="topics" aria-label="知识目录"><a href="./pages/董事长交易模式研究-龙头接力作战图.html">专题研究</a></nav>
+<!--NOTICE-->
+<!--FIXED-->
+<!--CALC-->
+</main><script>
+document.querySelectorAll('main>section').forEach((block,i)=>{
+ if(!block.id)block.id='topic-'+i;
+ const link=document.createElement('a');
+ link.href='#'+block.id;link.textContent=['交易提醒','情绪周期图','体系优缺点','隔日预期','知识总结','题材节奏','风控计算器'][i]||block.querySelector('h2')?.textContent;
+ document.querySelector('#topics').append(link)
+})
+document.querySelectorAll('.limit-up-calc-field').forEach((field,i)=>{
+ const input=field.querySelector('input');
+ input.id ||= 'calc-field-'+i;
+ field.querySelector('label').htmlFor=input.id;
+});
+</script></body></html>

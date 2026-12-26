@@ -1,0 +1,47 @@
+/* Shared archive reading layer: keep dated blocks, original DOM and editor keys intact. */
+html body{--ink:#151b19;--text:#151b19;--line:#dce4e0;--accent:#075b49;--muted:#55665f;--soft:#f5f8f6;--shadow:none;--shadow-sm:none;font-family:var(--font)!important;color:var(--dark);background:#fff!important;font-variant-numeric:tabular-nums}
+body .content,body .main,body .page,body .wrap,body .workbench,body .layout>*{min-width:0}
+body :is(.layout,.page,.wrap,.shell){max-width:1560px}
+body :is(.section-card,.summary-panel,.panel,.topbar,.decision-step,.record,.toc,.sidebar,.side-card,.mini-card,.item-card,.hero-stat,.hero-patterns,.coach-card,.coach-hero,.stats .stat,.review-kiss-card){border-color:var(--rule)!important;box-shadow:none!important;border-radius:8px!important}
+body :is(.page,.layout,.main,.content,.workbench,.shell) :is(.hero,.section-card,.toc,.panel,.summary-panel,.record,.hero-stat,.step-head,.coach-hero),body>.shell>.topbar{background:white!important;color:var(--dark)!important}
+body :is(.page,.layout,.main,.content,.workbench,.shell) .hero{border:1px solid var(--rule)!important;box-shadow:none!important;border-radius:8px!important;padding:clamp(18px,2.2vw,34px)!important}
+body :is(.page,.layout,.main,.content,.workbench,.shell) .hero:before,body :is(.page,.layout,.main,.content,.workbench,.shell) .hero:after{display:none!important}
+body :is(.page,.layout,.hero,.workbench,.shell) h1,body:is(.review-workbench,.tesla-review) .hero h1{font-size:clamp(26px,2.7vw,42px)!important;line-height:1.38!important;letter-spacing:-.035em!important;color:var(--dark)!important;background:none!important;-webkit-text-fill-color:currentColor!important;text-shadow:none!important;filter:none!important;text-wrap:balance}
+body .hero :is(.hero-kicker,.eyebrow,.hero-meta,.back-link,.hero-copy,.hero-stat,.hero-stat strong,.hero-stat span,.hero-summary>p),body .hero>p{color:#38534a!important;text-shadow:none!important}
+body .hero .back-link{display:inline-flex;align-items:center;min-height:40px;background:var(--paper)!important;border-radius:5px}
+body :is(.content,.main,.page,.layout) :is(.chapter-title,.step-head h2,.section-head h2){font-size:clamp(22px,2vw,31px)!important;line-height:1.4!important;letter-spacing:-.02em!important;color:var(--dark)!important;text-shadow:none!important;text-wrap:pretty}
+body :is(.content,.main) .subchapter-title{font-size:clamp(18px,1.45vw,22px)!important;line-height:1.55!important;color:#183a2e!important}
+body :is(.section-card,.chapter,.workbench,.panel) :is(p,li){line-height:1.85;text-wrap:pretty}
+body :is(.section-card,.chapter,.workbench,.panel) p:not([class]){font-size:16px}
+body :is(.toc,.sidebar){background:white!important;box-shadow:none!important}
+body .toc a{font-size:14px;line-height:1.52}
+body .toc :is(.toc-children,.sub) a{font-weight:400;font-size:13px}
+body .toc a:is(.active,.here,[aria-current=true]){color:var(--pine)!important;background:#e6f2ed!important;font-weight:650!important}
+body :is(.section-card,.chapter,.panel) table{font-size:15px;line-height:1.7}
+body :is(.section-card,.chapter,.panel) thead th{color:#213b31!important;background:#edf4f0!important;text-shadow:none!important}
+body :is(.section-card,.chapter,.panel) table thead th *{color:inherit!important}
+body :is(.panel,.section-card,.hero) :is(.mantra-line,.mantra-line span){font-size:clamp(19px,2vw,28px)!important;color:var(--dark)!important;background:none!important;-webkit-text-fill-color:currentColor!important;filter:none!important;text-shadow:none!important}
+body :is(.shell,.wrap) :is(.btn,.nav a){border-radius:5px}
+body .shell .topbar{border-top:0;border-radius:0!important;top:0}
+body #searchInput{scroll-margin-top:110px}
+body .archive-gallery{padding:clamp(12px,2vw,22px)!important;background:white!important;border:1px solid var(--rule)!important;border-radius:8px!important;box-shadow:none!important;min-width:0}
+body .archive-gallery :is(h2,h3){color:var(--dark)!important;font-size:clamp(20px,1.8vw,26px)!important}
+body .archive-gallery .rig-nav{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));gap:0!important;padding:0!important;margin:14px 0!important;border:1px solid var(--rule)!important;border-radius:6px!important;overflow:hidden;scroll-margin-top:90px}
+body .archive-gallery .rig-nav a{display:flex;justify-content:center;align-items:center;text-align:center;min-width:0;white-space:normal;min-height:46px;border:0!important;border-radius:0!important;background:white!important;color:var(--dark)!important;font-size:14px!important;font-weight:600;line-height:1.35;padding:6px 3px!important}
+body .archive-gallery .rig-nav a[aria-current]{background:var(--pine)!important;color:#fff!important}
+body .archive-gallery .rig-groups{display:block!important}
+body .archive-gallery .rig-module{margin:0!important;padding:0!important;background:none!important;border:0!important;scroll-margin-top:140px}
+body .archive-gallery .rig-images{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))!important;gap:16px}
+body .archive-gallery .rig-image{display:block;background:var(--paper);border:1px solid var(--rule);margin:0;min-width:0;border-radius:6px;cursor:zoom-in;text-align:center;padding:10px;box-shadow:none}
+body .archive-gallery .rig-image img{display:block;width:100%!important;max-height:55vh!important;object-fit:contain;height:auto!important;margin:auto}
+body .archive-gallery .rig-image :is(span,figcaption){color:var(--pine);display:block;font-size:14px;line-height:1.6;margin-top:8px}
+body .archive-gallery [hidden]{display:none!important}
+@media(max-width:760px){
+ body .archive-gallery .rig-nav a{font-size:13px!important;overflow-wrap:anywhere}
+ body .archive-gallery .rig-images{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+ body .archive-gallery .rig-image:only-child{grid-column:1/-1}
+ body .archive-gallery .rig-image{padding:6px}
+ body .archive-gallery .rig-image :is(span,figcaption){font-size:13px}
+ body .content .chapter-title,body .main .chapter-title{overflow-wrap:anywhere}
+}
+@media print{body .archive-gallery .rig-nav{display:none!important}}

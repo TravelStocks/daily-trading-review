@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日 A 股复盘 · 收盘观察</title><link rel="stylesheet" href="./studio.css">
+<script defer src="./edition.js"></script><script defer src="./home.js"></script></head>
+<body class="journal">
+<header class="mast"><div class="frame"><a href="./" class="identity"><i class="insignia" aria-hidden="true"></i>每日 A 股复盘</a>
+<nav aria-label="站点"><a href="#closing" aria-current="page">收盘概览</a><a href="#all-records">复盘档案</a><a href="./library.html">知识与工具</a><a href="./operation-emotion.html">操作与情绪</a></nav>
+<a class="desk-link" href="../daily-trading-workbench/">交易工作台 <span aria-hidden="true">↗</span></a></div></header>
+<main id="closing">
+<section class="frame opening">
+<div class="news"><div class="date-stamp"><i></i>最新复盘<span id="stamp"></span></div><h1 id="lead"></h1><p id="deck"></p>
+<div class="actions"><a class="filled" id="read">阅读完整复盘 <span>→</span></a><a class="outlined" id="tomorrow">明日交易计划 <span>↗</span></a></div></div>
+<div class="market-plot">
+<div class="plot-head"><div><span>上证指数</span><strong id="quote"></strong><b id="move"></b></div><div class="segments" aria-label="图表区间"><button data-count="10">10 日</button><button data-count="20" aria-pressed="true">20 日</button></div></div>
+<div class="plot" tabindex="0" role="group" aria-label="上证指数收盘点位，按左右方向键查看各交易日"><svg viewBox="0 0 540 194" width="540" height="194" aria-hidden="true"></svg><div id="pop" role="status" hidden></div></div>
+</div></section>
+<section class="numbers" aria-label="最新收盘数据"><dl class="frame" id="numbers"></dl></section>
+<div class="frame">
+<div class="boards" id="brief"><section class="reading"><div class="headline"><h2>盘面速览</h2><a id="openSummary">查看分析 <span>↗</span></a></div><div id="decisions"></div></section>
+<section class="ranking"><div class="headline"><h2>题材强度</h2><a id="rankSource">近四日对照 <span>↗</span></a></div><div class="rank-label"><span id="rankDate"></span><span>短线侠原始强度</span><span id="priorDate"></span></div><ol id="ranks"></ol><p id="rankNote"></p></section></div>
+<section class="ladder"><div class="headline"><h2>三板及以上</h2><a id="openStocks">查看量能与抱团观察 <span>↗</span></a></div><div id="stocks"></div></section>
+<section id="all-records"><div class="headline"><h2>复盘档案 <small id="record-count"></small></h2>
+<div class="segments"><button id="listMode" aria-pressed="true">列表</button><button id="monthMode">日历</button></div></div>
+<div class="filters"><input id="find" type="search" aria-label="搜索复盘" placeholder="搜索日期、题材、个股或情绪"><select id="month" aria-label="月份"><option value="">全部月份</option></select><button id="pinned" aria-pressed="false">只看置顶</button><a href="./archive-tools.html#searchInput">高级筛选</a></div>
+<div id="entries"></div><button id="more" class="outlined">加载更多</button>
+</section>
+<footer>每日 A 股复盘<span>数据沿用同日收盘记录与原稿，缺失项不记为零。<a id="evidence">核对来源 ↗</a></span></footer>
+</div></main></body></html>

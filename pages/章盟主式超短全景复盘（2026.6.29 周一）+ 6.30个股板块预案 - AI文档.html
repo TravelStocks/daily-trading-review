@@ -17,7 +17,7 @@
     .plan-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}.plan-toolbar button,.plan-row-delete,.plan-row-save{border:0;border-radius:999px;padding:9px 13px;background:var(--accent);color:#fff;font-weight:900;cursor:pointer}.plan-toolbar button:nth-child(3){background:var(--blue)}.plan-toolbar button:nth-child(4),.plan-row-delete{background:#f0f5f2;color:#18443c;border:1px solid var(--line)}.plan-save-status{margin-left:auto;color:var(--muted);font-size:12px}.plan-table-wrap,.holding-table-wrap{overflow-x:visible;border:1px solid var(--line);border-radius:16px;background:#fff}.plan-table,.holding-table{width:100%;border-collapse:collapse;table-layout:fixed}.plan-table th,.plan-table td,.holding-table th,.holding-table td{padding:7px;border-bottom:1px solid rgba(20,74,66,.1);border-right:1px solid rgba(20,74,66,.08);vertical-align:top;text-align:left;font-size:11.5px;line-height:1.38;word-break:break-word;overflow-wrap:anywhere}.plan-table th,.holding-table th{background:#e9f7f1;color:#0a6259;font-weight:900}.plan-table td[contenteditable],.holding-table td[contenteditable]{outline:0;background:rgba(255,255,255,.96);cursor:text;border-radius:8px}.plan-table td[contenteditable]:focus,.holding-table td[contenteditable]:focus{background:#fff9df;box-shadow:inset 0 0 0 2px rgba(13,146,117,.26)}.multi-select-control{display:flex;flex-wrap:wrap;gap:4px}.multi-chip{font-size:10.5px;padding:4px 6px}.multi-add{display:flex;gap:4px;margin-top:5px}.multi-add input{width:64px;border:1px solid var(--line);border-radius:999px;padding:5px 7px}.multi-add button{border:1px solid var(--line);border-radius:999px;padding:5px 7px;background:#f0f5f2;color:#18443c;font-weight:900}.plan-row-actions{display:flex;flex-direction:column;gap:5px}.plan-row-save,.plan-row-delete{padding:6px 7px;border-radius:10px;font-size:11px}.holding-plan-editor{margin-top:18px}.source-note{margin-top:18px;color:var(--muted);font-size:13px}
     @media (max-width:1180px){.layout{grid-template-columns:1fr}.toc{position:relative}.plan-table-wrap,.holding-table-wrap{overflow-x:auto}.plan-table{min-width:1080px}.holding-table{min-width:1480px}.effect-grid,.kiss-grid,.question-grid{grid-template-columns:1fr}}
     </style>
-</head>
+<link rel="stylesheet" href="../studio.css"><link rel="stylesheet" data-studio="archive" href="../archive.css"></head>
 <body>
   <div class="layout">
     <aside class="toc">
@@ -516,5 +516,5 @@
 })();
 </script>
 
-</body>
+<script src="../archive.js"></script></body>
 </html>

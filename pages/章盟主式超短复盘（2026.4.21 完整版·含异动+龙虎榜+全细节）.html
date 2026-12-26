@@ -103,7 +103,7 @@
     @media (max-width: 900px) { .summary-grid-top,.summary-card-grid,.annotation-grid { grid-template-columns: 1fr; } }
     @media (max-width: 720px) { .page { width: min(100vw - 18px, 100%); margin: 10px auto 24px; } .hero,.content,.toc { padding: 20px; } .hero h1 { font-size: 1.9rem; } .metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); } .item-card { grid-template-columns: 1fr; } .item-index { width: fit-content; } .to-top { right: 14px; bottom: 14px; } }
   </style>
-</head>
+<link rel="stylesheet" href="../studio.css"><link rel="stylesheet" data-studio="archive" href="../archive.css"></head>
 <body>
   <div class="page" id="top">
     <section class="hero">
@@ -176,5 +176,5 @@
     sections.forEach(section => observer.observe(section));
   </script>
   <a class="to-top" href="#top" aria-label="回到顶部">回到顶部</a>
-</body>
+<script src="../archive.js"></script></body>
 </html>

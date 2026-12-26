@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24 07:29:45",
+  "generated_at": "2026-12-26T12:22:15.284Z",
   "site_dir": ".",
   "index_path": "index.html",
   "desktop_entry": "index.html",
-  "record_count": 110,
+  "record_count": 112,
   "records": {
     "2026-03-19": {
       "title": "A股超短全复盘（2026年3月19日）——板块+标的+情绪+操作全梳理",
@@ -83,9 +83,9 @@
       "missing_preview": []
     },
     "2026-04-16": {
-      "title": "主线板块详细复盘（含核心关键票）",
+      "title": "A股超短全复盘（2026年4月16日）——章盟主视角·完整版",
       "source_docx": "A股超短全复盘（2026年4月16日）——章盟主视角·完整版 (1).docx",
-      "page_path": "pages\\主线板块详细复盘（含核心关键票）.html",
+      "page_path": "pages\\A股超短全复盘（2026年4月16日）——章盟主视角·完整版.html",
       "missing_count": 0,
       "missing_preview": []
     },
@@ -774,29 +774,54 @@
       "page_path": "pages\\章盟主式超短全景复盘（2026.12.23 周三）+12.24至12.25个股板块预案.html",
       "missing_count": 0,
       "missing_preview": []
+    },
+    "2026-12-25": {
+      "title": "章盟主式超短全景复盘（2026.12.25 周五）+12.28个股板块预案",
+      "source_docx": "12月25日完整复盘",
+      "page_path": "pages\\2026-12-25.html"
+    },
+    "2026-12-24": {
+      "title": "章盟主式超短全景复盘（2026.12.24 周四）+12.25个股板块预案",
+      "source_docx": "12月24日完整复盘",
+      "page_path": "pages\\章盟主式超短全景复盘（2026.12.24 周四）+12.25个股板块预案.html"
     }
   },
-  "latest_date": "2026-12-23",
+  "latest_date": "2026-12-25",
   "latest_validation": {
-    "missing_count": 0,
     "detail_page_exists": true,
-    "stock_name_check": true,
-    "leader_uniqueness_columns": true,
-    "toc_details_collapsible": true,
-    "editable_plan_table": true,
-    "editable_holding_table": true,
-    "delete_buttons": true,
-    "homepage_fixed_modules": {
-      "twenty_word_mantra": true,
-      "emotion_cycle_chart": true,
-      "next_day_expectation": true,
-      "daily_knowledge_summary": true,
-      "theme_rhythm_run": true
-    },
-    "mandatory_modules": {
-      "effect_positioning": true,
-      "operation_plan": true,
-      "holding_plan": true
+    "missing_count": 0,
+    "images": 28,
+    "plan_rows": 8
+  },
+  "previous_validation": {
+    "date": "2026-12-23",
+    "result": {
+      "missing_count": 0,
+      "detail_page_exists": true,
+      "stock_name_check": true,
+      "leader_uniqueness_columns": true,
+      "toc_details_collapsible": true,
+      "editable_plan_table": true,
+      "editable_holding_table": true,
+      "delete_buttons": true,
+      "homepage_fixed_modules": {
+        "twenty_word_mantra": true,
+        "emotion_cycle_chart": true,
+        "next_day_expectation": true,
+        "daily_knowledge_summary": true,
+        "theme_rhythm_run": true
+      },
+      "mandatory_modules": {
+        "effect_positioning": true,
+        "operation_plan": true,
+        "holding_plan": true
+      }
     }
+  },
+  "studio": {
+    "pages": 116,
+    "archive": 112,
+    "baseline": "2026-12-25",
+    "reference": "library.html"
   }
 }
