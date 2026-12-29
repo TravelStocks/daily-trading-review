@@ -1,0 +1,362 @@
+{
+  "date": "2026-12-28",
+  "modules": [
+    {
+      "id": "tianshi",
+      "images": [
+        {
+          "path": "01-1.png",
+          "alt": "天时｜首板回暖，连板仍弱",
+          "sha256": "214e112b342e2831f814e4544c02b20bc2f062e40f865fc7b59fa5a1b2b211cd",
+          "title": "天时｜首板回暖，连板仍弱",
+          "size": [
+            1200,
+            2097
+          ],
+          "src": "../assets/review-images/2026-12-28/01-1.png"
+        },
+        {
+          "path": "2026-12-28-01-02-7a623ddb20.png",
+          "alt": "监管压力与赚钱效应",
+          "themes": [],
+          "manual_items": [
+            "大盘指数波段",
+            "监管压力",
+            "连板高度限制",
+            "空间高度与前高突破",
+            "实际晋级与高标负反馈",
+            "赚钱模式与持续性",
+            "晋级",
+            "溢价",
+            "炸板",
+            "大面来源与亏损扩散"
+          ],
+          "weather_digest": "f594cf680098cb4f5cf116927b29542d1bb13518023de74b42633c9048665587",
+          "weather_png": "7a623ddb202612dfbd16ceb62624a67a7fa50734397e2b6ed37db09b9e736321",
+          "sha256": "7a623ddb202612dfbd16ceb62624a67a7fa50734397e2b6ed37db09b9e736321",
+          "title": "监管压力与赚钱效应",
+          "size": [
+            1200,
+            1695
+          ],
+          "src": "../assets/review-images/2026-12-28/2026-12-28-01-02-7a623ddb20.png"
+        },
+        {
+          "path": "2026-12-28-01-03-3253034a88.png",
+          "alt": "情绪周期与主导风格",
+          "themes": [],
+          "manual_items": [
+            "市场情绪周期",
+            "短线炒作情绪",
+            "风险偏好",
+            "连板接力",
+            "趋势抱团",
+            "容量核心",
+            "20cm",
+            "低价股",
+            "ETF",
+            "模式匹配与暂停"
+          ],
+          "weather_digest": "566d5647624c7ec6fec191a10bb533a0332de1c4a9902767d9017297825cfdaa",
+          "weather_png": "3253034a889c9abcf0626be806dfd1e44733b389212a7646836eef05f88ae876",
+          "sha256": "3253034a889c9abcf0626be806dfd1e44733b389212a7646836eef05f88ae876",
+          "title": "情绪周期与主导风格",
+          "size": [
+            1200,
+            1695
+          ],
+          "src": "../assets/review-images/2026-12-28/2026-12-28-01-03-3253034a88.png"
+        },
+        {
+          "path": "2026-12-28-01-04-7cdc70b734.png",
+          "alt": "政策导向与周期轮动",
+          "themes": [],
+          "manual_items": [
+            "宏观定调",
+            "监管窗口",
+            "产业政策",
+            "风险偏好与盘面验证",
+            "主线演进与新老切换",
+            "科技成长",
+            "顺周期",
+            "消费",
+            "防御",
+            "轮动速度与持续性"
+          ],
+          "weather_digest": "629bbc321f7d361c0b2d99e9ac35459f59d9c4bf0aeea387e339c6f84d6ff6f9",
+          "weather_png": "7cdc70b7342d880183af83383e837030fa3b1a35533853d2283e198bf29514f8",
+          "sha256": "7cdc70b7342d880183af83383e837030fa3b1a35533853d2283e198bf29514f8",
+          "title": "政策导向与周期轮动",
+          "size": [
+            1200,
+            1695
+          ],
+          "src": "../assets/review-images/2026-12-28/2026-12-28-01-04-7cdc70b734.png"
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "images": [
+        {
+          "path": "02-1.png",
+          "alt": "地利｜低位回流，高位分化",
+          "sha256": "488901682bb2381e6f35e1b4f24245da6b7c5d5a7f7ab7c7df4ab8a9385fcc86",
+          "title": "地利｜低位回流，高位分化",
+          "size": [
+            1200,
+            1983
+          ],
+          "src": "../assets/review-images/2026-12-28/02-1.png"
+        },
+        {
+          "path": "02-ladder-01-a4a0e23fc436.png",
+          "alt": "量子与网络安全 · 梯队、地位与上涨高度",
+          "themes": [
+            "量子与网络安全"
+          ],
+          "compact_key": "02-ladder-01",
+          "compact_digest": "418ffc6fe7d1b17260b3222cbf426ca31cbef29ea4ffb4faa891cf20d9aadcd1",
+          "compact_png": "a4a0e23fc436df23c8053d2828882e33b80680bdd0c93b59c6613ac4b87d5cfc",
+          "sha256": "a4a0e23fc436df23c8053d2828882e33b80680bdd0c93b59c6613ac4b87d5cfc",
+          "title": "量子与网络安全 · 梯队、地位与上涨高度",
+          "size": [
+            1200,
+            2842
+          ],
+          "src": "../assets/review-images/2026-12-28/02-ladder-01-a4a0e23fc436.png"
+        },
+        {
+          "path": "02-ladder-02-6faf9fbff295.png",
+          "alt": "机器人与加工设备 · 梯队、地位与上涨高度",
+          "themes": [
+            "机器人与加工设备"
+          ],
+          "compact_key": "02-ladder-02",
+          "compact_digest": "5e47ed7a0c44dd5604bffb87f42192a6465e523bd40291dcd29669d3be899cc0",
+          "compact_png": "6faf9fbff29537b52f13f6268771f13a26c9b6f9604ecec29fabe549ac792dd5",
+          "sha256": "6faf9fbff29537b52f13f6268771f13a26c9b6f9604ecec29fabe549ac792dd5",
+          "title": "机器人与加工设备 · 梯队、地位与上涨高度",
+          "size": [
+            1200,
+            2118
+          ],
+          "src": "../assets/review-images/2026-12-28/02-ladder-02-6faf9fbff295.png"
+        },
+        {
+          "path": "02-ladder-03-ce59c56a3240.png",
+          "alt": "光通信与硬件 · 梯队、地位与上涨高度",
+          "themes": [
+            "光通信与硬件"
+          ],
+          "compact_key": "02-ladder-03",
+          "compact_digest": "1d5e7b04a8e819c3b8df400aba3b17be634deb86fb90bfccb315e7ff35a265a3",
+          "compact_png": "ce59c56a3240b75ffc0f37e67799ad407968e3093a034250a6d75c995bb93afa",
+          "sha256": "ce59c56a3240b75ffc0f37e67799ad407968e3093a034250a6d75c995bb93afa",
+          "title": "光通信与硬件 · 梯队、地位与上涨高度",
+          "size": [
+            1200,
+            1904
+          ],
+          "src": "../assets/review-images/2026-12-28/02-ladder-03-ce59c56a3240.png"
+        },
+        {
+          "path": "02-ladder-04-584ef1727dca.png",
+          "alt": "消费与旧周期 · 梯队、地位与上涨高度",
+          "themes": [
+            "消费与旧周期"
+          ],
+          "compact_key": "02-ladder-04",
+          "compact_digest": "f32be587128f543e01685690f502e8851888aafacc755b64f54df699f5f3ca44",
+          "compact_png": "584ef1727dcad15de62b5b85605101c64b6c81605a1e601a1582abdbabf6d1d5",
+          "sha256": "584ef1727dcad15de62b5b85605101c64b6c81605a1e601a1582abdbabf6d1d5",
+          "title": "消费与旧周期 · 梯队、地位与上涨高度",
+          "size": [
+            1200,
+            1756
+          ],
+          "src": "../assets/review-images/2026-12-28/02-ladder-04-584ef1727dca.png"
+        },
+        {
+          "path": "02-ladder-05-242b314d7051.png",
+          "alt": "锂电与材料 · 梯队、地位与上涨高度",
+          "themes": [
+            "锂电与材料"
+          ],
+          "compact_key": "02-ladder-05",
+          "compact_digest": "f2662c2472291eb349ff735a53400af6352496a5ebc90b13827ec04117b4d979",
+          "compact_png": "242b314d7051e7653e19836f057352e9e7d1eb6e843eb6eac6269355b8eb1167",
+          "sha256": "242b314d7051e7653e19836f057352e9e7d1eb6e843eb6eac6269355b8eb1167",
+          "title": "锂电与材料 · 梯队、地位与上涨高度",
+          "size": [
+            1200,
+            1723
+          ],
+          "src": "../assets/review-images/2026-12-28/02-ladder-05-242b314d7051.png"
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "images": [
+        {
+          "path": "03-1.png",
+          "alt": "个股｜唯一三板，五只二板",
+          "sha256": "0a339f84d362a7eb7ceb73f47582b57377ce954305ce0fc251ebb697497603e7",
+          "title": "个股｜唯一三板，五只二板",
+          "size": [
+            1200,
+            2529
+          ],
+          "src": "../assets/review-images/2026-12-28/03-1.png"
+        },
+        {
+          "path": "03-2.png",
+          "alt": "人气与席位｜单日、三日分列",
+          "sha256": "021f229dc33ab9328673751fde8b6ea3e28e84457b3141871011cc800b37f81a",
+          "title": "人气与席位｜单日、三日分列",
+          "size": [
+            1200,
+            1764
+          ],
+          "src": "../assets/review-images/2026-12-28/03-2.png"
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "images": [
+        {
+          "path": "04-1.png",
+          "alt": "龙头预案｜高度不等于总龙",
+          "sha256": "d86ab9e712fee4a5b99a9ecb7f6646ca884b50ec284cb730ee8642a383c5e756",
+          "title": "龙头预案｜高度不等于总龙",
+          "size": [
+            1200,
+            2407
+          ],
+          "src": "../assets/review-images/2026-12-28/04-1.png"
+        },
+        {
+          "path": "04-2.png",
+          "alt": "龙头四档｜补涨与趋势",
+          "sha256": "d51c41c44f4e82705f4dac9438e54b776522cd969b8f24f763e39edf4d85be68",
+          "title": "龙头四档｜补涨与趋势",
+          "size": [
+            1200,
+            1492
+          ],
+          "src": "../assets/review-images/2026-12-28/04-2.png"
+        },
+        {
+          "path": "04-3.png",
+          "alt": "龙头四档｜等待与共振",
+          "sha256": "44cc75b8774e7d213226ba4b2e73a8b71bda9108e647bf3bafe60ce27bf7c8b6",
+          "title": "龙头四档｜等待与共振",
+          "size": [
+            1200,
+            1626
+          ],
+          "src": "../assets/review-images/2026-12-28/04-3.png"
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "images": [
+        {
+          "path": "05-1.png",
+          "alt": "交易计划｜空仓优先",
+          "sha256": "6bf8a6814184ecf5b10dc037a3c1cd383a92774313034740e3c0757a40b771e1",
+          "title": "交易计划｜空仓优先",
+          "size": [
+            1200,
+            1556
+          ],
+          "src": "../assets/review-images/2026-12-28/05-1.png"
+        },
+        {
+          "path": "05-2.png",
+          "alt": "前置判断｜天时七项与地利五项",
+          "sha256": "7efcbcafdc3247eba5d1ca4cb06fabeb131fbed0cc45ee7c50f590798d67eca6",
+          "title": "前置判断｜天时七项与地利五项",
+          "size": [
+            1200,
+            1720
+          ],
+          "src": "../assets/review-images/2026-12-28/05-2.png"
+        },
+        {
+          "path": "05-3.png",
+          "alt": "交易四档｜三只个股",
+          "sha256": "891e6ca78537a77d2e7c705cb69fbc2052d9738bce3405d14440eba5309f15d4",
+          "title": "交易四档｜三只个股",
+          "size": [
+            1200,
+            1558
+          ],
+          "src": "../assets/review-images/2026-12-28/05-3.png"
+        },
+        {
+          "path": "05-4.png",
+          "alt": "交易四档｜C 与 D",
+          "sha256": "729347caf457545247371e6cdf6924c338a4c53397cae53eca31050737919411",
+          "title": "交易四档｜C 与 D",
+          "size": [
+            1200,
+            1709
+          ],
+          "src": "../assets/review-images/2026-12-28/05-4.png"
+        },
+        {
+          "path": "cycle-1.png",
+          "alt": "仓位节奏与两类退潮",
+          "sha256": "b56da00e062daebdc07fec0a1ad0addf926914524e2a2240b28654e0281a35eb",
+          "title": "仓位节奏与两类退潮",
+          "size": [
+            1240,
+            2564
+          ],
+          "src": "../assets/review-images/2026-12-28/cycle-1.png"
+        },
+        {
+          "path": "cycle-2.png",
+          "alt": "新方向的四层观察",
+          "sha256": "9c45ebe0b8d2a2736fb55e3b6c15e1c75748a92cacfbd25359766fc693a1b064",
+          "title": "新方向的四层观察",
+          "size": [
+            1240,
+            2610
+          ],
+          "src": "../assets/review-images/2026-12-28/cycle-2.png"
+        },
+        {
+          "path": "cycle-3.png",
+          "alt": "旧周期的退潮顺序",
+          "sha256": "76a4770df1b2e272845f72855288b24fab330ca23d3967afb6e8e784a0c3dd20",
+          "title": "旧周期的退潮顺序",
+          "size": [
+            1240,
+            2298
+          ],
+          "src": "../assets/review-images/2026-12-28/cycle-3.png"
+        },
+        {
+          "path": "05-brief-47ac9e37eb61.png",
+          "alt": "五行交易预案 · 2026-12-29",
+          "themes": [],
+          "compact_key": "05-brief",
+          "compact_digest": "f3c0e89307c055b54617f2951a219bda0c51f89e7db07c772631ce2b9b72618b",
+          "compact_png": "47ac9e37eb61ac38dfef9a08ddaa1b8a966d3b3dc3c8548feaba9097a29d1785",
+          "sha256": "47ac9e37eb61ac38dfef9a08ddaa1b8a966d3b3dc3c8548feaba9097a29d1785",
+          "title": "五行交易预案 · 2026-12-29",
+          "size": [
+            1200,
+            1250
+          ],
+          "src": "../assets/review-images/2026-12-28/05-brief-47ac9e37eb61.png"
+        }
+      ]
+    }
+  ]
+}
