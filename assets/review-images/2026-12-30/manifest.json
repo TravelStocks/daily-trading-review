@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-30",
+  "public_safe": true,
+  "visual_checked": true,
+  "modules": [
+    {
+      "id": "tianshi",
+      "title": "天时",
+      "images": [
+        {
+          "alt": "天时总览 · 沪指试稳，短线仍在退潮",
+          "width": 1200,
+          "height": 2052,
+          "sha256": "458df76482429e2dcf21bc95b3a2959c038eb70f1ee30f644fc4b8d817e8db9f",
+          "path": "assets/review-images/2026-12-30/tianshi-01-458df7648242.png",
+          "themes": []
+        },
+        {
+          "alt": "监管压力与赚钱效应",
+          "width": 1200,
+          "height": 1741,
+          "sha256": "c3895dd5b56b0a4e910bd0284723bcefa560726b9b7655d3166c3c112ed5ff73",
+          "path": "assets/review-images/2026-12-30/tianshi-02-c3895dd5b56b.png",
+          "themes": []
+        },
+        {
+          "alt": "情绪周期与主导风格",
+          "width": 1200,
+          "height": 1718,
+          "sha256": "045f8ac52f142b0b040c359879bdeda38d5ee2f3baa57067f11c796570d26261",
+          "path": "assets/review-images/2026-12-30/tianshi-03-045f8ac52f14.png",
+          "themes": []
+        },
+        {
+          "alt": "政策导向与周期轮动",
+          "width": 1200,
+          "height": 1718,
+          "sha256": "e068d6f4d057cfb976340194c1ac1a5a6c7b3bf4c21c1c6235353fa57471368b",
+          "path": "assets/review-images/2026-12-30/tianshi-04-e068d6f4d057.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "dili",
+      "title": "地利与题材",
+      "images": [
+        {
+          "alt": "地利概览 · 四日强度与修复条件",
+          "width": 1200,
+          "height": 2224,
+          "sha256": "30f0d0cb34b061c9d8a8d10d4a5c247960c8c6f56baa9e9f2eb045815cd6b762",
+          "path": "assets/review-images/2026-12-30/dili-01-30f0d0cb34b0.png",
+          "themes": []
+        },
+        {
+          "alt": "锂电池 · 梯队、地位与上涨高度",
+          "width": 1200,
+          "height": 2454,
+          "sha256": "3373cec23fc12f83cac78c2b02b48bce51a6dc9f2506c1d82d05c7a0f2cc4713",
+          "path": "assets/review-images/2026-12-30/dili-02-3373cec23fc1.png",
+          "themes": [
+            "锂电池"
+          ]
+        },
+        {
+          "alt": "中字头 · 梯队、地位与上涨高度",
+          "width": 1200,
+          "height": 1826,
+          "sha256": "8cdb779962f3891ad761c666ff8960549f74f4091c7fcdb9b636372df30bb5c6",
+          "path": "assets/review-images/2026-12-30/dili-03-8cdb779962f3.png",
+          "themes": [
+            "中字头"
+          ]
+        },
+        {
+          "alt": "数字经济与网络安全 · 梯队、地位与上涨高度",
+          "width": 1200,
+          "height": 2942,
+          "sha256": "e9463360800981a97186914862edef621a1b360f2e6092fecc37c97ef6fbcdc4",
+          "path": "assets/review-images/2026-12-30/dili-04-e94633608009.png",
+          "themes": [
+            "数字经济与网络安全"
+          ]
+        },
+        {
+          "alt": "稀土永磁 · 梯队、地位与上涨高度",
+          "width": 1200,
+          "height": 1793,
+          "sha256": "591032d13569af9d8d4ec88b3067b66b228dd15a63bed20d7451172138b8fbfd",
+          "path": "assets/review-images/2026-12-30/dili-05-591032d13569.png",
+          "themes": [
+            "稀土永磁"
+          ]
+        },
+        {
+          "alt": "银行 · 梯队、地位与上涨高度",
+          "width": 1200,
+          "height": 1628,
+          "sha256": "db8ca7dad81e237ece0c026dc33413656dfc3fa89de85739d369027794ec19da",
+          "path": "assets/review-images/2026-12-30/dili-06-db8ca7dad81e.png",
+          "themes": [
+            "银行"
+          ]
+        },
+        {
+          "alt": "机器人 · 梯队、地位与上涨高度",
+          "width": 1200,
+          "height": 2007,
+          "sha256": "e99fd2b69eb6c88a3951ef465d5394dd35dbcaf1faa6cc822a86c827c3e00b27",
+          "path": "assets/review-images/2026-12-30/dili-07-e99fd2b69eb6.png",
+          "themes": [
+            "机器人"
+          ]
+        },
+        {
+          "alt": "AI应用 · 梯队、地位与上涨高度",
+          "width": 1200,
+          "height": 1856,
+          "sha256": "bde659e7a49a8c2133dd4c26d10617c5fff0b338b303658b4fdb0a299f311fb1",
+          "path": "assets/review-images/2026-12-30/dili-08-bde659e7a49a.png",
+          "themes": [
+            "AI应用"
+          ]
+        },
+        {
+          "alt": "光通信 · 梯队、地位与上涨高度",
+          "width": 1200,
+          "height": 1760,
+          "sha256": "2ffc3dcd4de1348e9e4fdf6ab14e2c2bada1325ccb801a1680ff521bf471dc45",
+          "path": "assets/review-images/2026-12-30/dili-09-2ffc3dcd4de1.png",
+          "themes": [
+            "光通信"
+          ]
+        },
+        {
+          "alt": "消费与旅游 · 梯队、地位与上涨高度",
+          "width": 1200,
+          "height": 1826,
+          "sha256": "7bfd75999820f38cf8053d249e825d03cb6407e871269f8410e45a1fedb4e0f5",
+          "path": "assets/review-images/2026-12-30/dili-10-7bfd75999820.png",
+          "themes": [
+            "消费与旅游"
+          ]
+        },
+        {
+          "alt": "房地产 · 梯队、地位与上涨高度",
+          "width": 1200,
+          "height": 1694,
+          "sha256": "d6a29be7c36f53cefc6e29aabf4060b26c13d6a8cdb6c6f3436dc60cdff247a6",
+          "path": "assets/review-images/2026-12-30/dili-11-d6a29be7c36f.png",
+          "themes": [
+            "房地产"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gegu",
+      "title": "个股",
+      "images": [
+        {
+          "alt": "八只二板以上个股及六只断板股",
+          "width": 1200,
+          "height": 2072,
+          "sha256": "82f03e85231df0662382ec4a244ef271dae244f2ede25d8b3991fd722e805e1f",
+          "path": "assets/review-images/2026-12-30/gegu-01-82f03e85231d.png",
+          "themes": []
+        },
+        {
+          "alt": "二板及以上八只个股逐板量能与换手",
+          "width": 1200,
+          "height": 2240,
+          "sha256": "01ee0cecdec545af50adc6ab96617aa5e4d62a19e3321dfd2f5eebcc920dc24f",
+          "path": "assets/review-images/2026-12-30/gegu-02-01ee0cecdec5.png",
+          "themes": []
+        },
+        {
+          "alt": "二波形态与四板后观察池",
+          "width": 1200,
+          "height": 2469,
+          "sha256": "84233491df7e8f7bd4bc25ec8363f379534514467ba915b5fd2120862df9097a",
+          "path": "assets/review-images/2026-12-30/gegu-03-84233491df7e.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "longtou",
+      "title": "龙头预案",
+      "images": [
+        {
+          "alt": "04-A  五只观察股，谁能带动板块",
+          "width": 1680,
+          "height": 3372,
+          "sha256": "76de48b10fccd0b5b38471afd8be6a117c8cbc5f7b3811a89fc32141882a1617",
+          "path": "assets/review-images/2026-12-30/longtou-01-76de48b10fcc.png",
+          "themes": []
+        },
+        {
+          "alt": "04-B  四条路径的地位验证",
+          "width": 1680,
+          "height": 3207,
+          "sha256": "6bcc8a9ffe0d0efd5a247226636e3a0e30a8aaf0ec1273ef589b4e5786fe6d42",
+          "path": "assets/review-images/2026-12-30/longtou-02-6bcc8a9ffe0d.png",
+          "themes": []
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "交易计划",
+      "images": [
+        {
+          "alt": "05-A  风险先行，确认次日约束",
+          "width": 1680,
+          "height": 4808,
+          "sha256": "54819875923ec5934bb4eafd7646ef33bbbba313e49ad4f96c344ed574268932",
+          "path": "assets/review-images/2026-12-30/plan-01-54819875923e.png",
+          "themes": []
+        },
+        {
+          "alt": "仓位节奏与两类退潮 · 数字经济及机器人",
+          "width": 1240,
+          "height": 2657,
+          "sha256": "393436de57d534de2c7ac6eeb9abfe04a5bb0eb76ad71b1a6bde84beea9c5185",
+          "path": "assets/review-images/2026-12-30/plan-02-393436de57d5.png",
+          "themes": []
+        },
+        {
+          "alt": "首板轮动 · 锂电池、中字头和稀土永磁",
+          "width": 1240,
+          "height": 2624,
+          "sha256": "ae4a5c5e47823f0807d6400042283503355fe630e62149ac7fc8646a62403d86",
+          "path": "assets/review-images/2026-12-30/plan-03-ae4a5c5e4782.png",
+          "themes": []
+        },
+        {
+          "alt": "银行权重、旧消费和地产链",
+          "width": 1240,
+          "height": 2656,
+          "sha256": "b796806881feb82c0d0764abec8ce4a0de04aa23c73106dba846c6263dbbf2f2",
+          "path": "assets/review-images/2026-12-30/plan-04-b796806881fe.png",
+          "themes": []
+        },
+        {
+          "alt": "仓位节奏与两类退潮 · AI应用与光通信分层追踪",
+          "width": 1200,
+          "height": 2051,
+          "sha256": "46c0be668eba487779cb3caee09042fe07816cd7ff52a2921f3a689b6146f423",
+          "path": "assets/review-images/2026-12-30/plan-05-46c0be668eba.png",
+          "themes": []
+        },
+        {
+          "alt": "05-B  先管存量，再核四条路径",
+          "width": 1680,
+          "height": 3291,
+          "sha256": "a5ce4208ff8ad3329056441687e9d4858798572ec931c99f60e9ec677055a641",
+          "path": "assets/review-images/2026-12-30/plan-06-a5ce4208ff8a.png",
+          "themes": []
+        },
+        {
+          "alt": "五行交易预案 · 2026-12-31",
+          "width": 1200,
+          "height": 1250,
+          "sha256": "4acc214bcf8b66287e2659a0c91c576a11e0a7099e0eb063cc7bfbb667e3abcf",
+          "path": "assets/review-images/2026-12-30/plan-07-4acc214bcf8b.png",
+          "themes": []
+        }
+      ]
+    }
+  ],
+  "warnings": []
+}

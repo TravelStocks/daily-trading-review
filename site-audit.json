@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T01:34:58.660896+00:00",
+  "generated_at": "2026-12-31T00:48:10.747069+00:00",
   "site_dir": ".",
   "index_path": "index.html",
   "desktop_entry": "index.html",
-  "record_count": 114,
+  "record_count": 115,
   "records": {
     "2026-03-19": {
       "title": "A股超短全复盘（2026年3月19日）——板块+标的+情绪+操作全梳理",
@@ -798,14 +798,22 @@
       "page_path": "pages/2026-12-29.html",
       "missing_count": 0,
       "missing_preview": []
+    },
+    "2026-12-30": {
+      "title": "章盟主式超短全景复盘（2026.12.30 周三）与 12.31 个股板块预案",
+      "source_docx": "12月30日完整复盘",
+      "page_path": "pages/2026-12-30.html",
+      "missing_count": 0,
+      "missing_preview": []
     }
   },
-  "latest_date": "2026-12-25",
+  "latest_date": "2026-12-30",
   "latest_validation": {
-    "detail_page_exists": true,
     "missing_count": 0,
-    "images": 28,
-    "plan_rows": 8
+    "detail_page_exists": true,
+    "images": 27,
+    "plans": 5,
+    "validators": "passed"
   },
   "previous_validation": {
     "date": "2026-12-23",
