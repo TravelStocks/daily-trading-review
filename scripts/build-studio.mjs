@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import {closingRanks, dailyBrief} from './brief.mjs';
+import {buildOldLeaders} from './build-old-leaders.mjs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createRequire} from 'node:module';
@@ -58,8 +59,11 @@ audit.unindexed=reports.filter(f=>!indexed.some(r=>r.page_path==='pages/'+f));
 const previousDate=days[date]?.previousDate;
 if(audit.missing.length)throw Error('Missing archive pages: '+audit.missing.join(', '));
 const latestTables=tables(latest);
-const prior=rankByDate.get(previousDate)||closingRanks('',[],days[previousDate]);
-const leaders=rankByDate.get(date).slice(0,5);
+const existing=fs.existsSync(path.join(repo,'edition.js'))?read('edition.js').match(/^window\.edition=(.*?);?\s*$/s):null;
+const saved=existing?JSON.parse(existing[1]):null;
+const approved=saved?.rows?.[0]?.date_iso===date?saved:null;
+const prior=rankByDate.get(previousDate)?.length?rankByDate.get(previousDate):approved?.prior||closingRanks('',[],days[previousDate]);
+const leaders=(rankByDate.get(date)?.length?rankByDate.get(date):approved?.leaders||[]).slice(0,5);
 // Only reconcile complete rankings sourced on that date. Never infer a rank from the fixed sector sheet.
 for(const [day,ranks] of rankByDate){
  if(ranks.length<5)continue;
@@ -80,11 +84,14 @@ const market=Object.keys(days).sort().map(d=>{
  if(gaps.length)audit.dateGaps[d]=gaps;
  return row
 });
-const ladder=latestTables.find(t=>t[0]?.includes('连板放量情况'))?.slice(1).map(r=>[r[1],r[0],r[2],r[5]])||[];
+const ladder=basis.oldLeaders?.[date]?.ladder?.map(r=>[r.name,r.theme||'题材待核',r.boards+'板',r.ratio==null?'量比待核':r.ratio.toFixed(2)+'倍'])||
+ (latestTables.find(t=>t[0]?.includes('连板放量情况'))?.slice(1).map(r=>[r[1],r[0],r[2],r[5]])||[]).filter(r=>parseInt(r[2],10)>=3);
 const stockPlan=latestTables.find(t=>t[0]?.includes('仓位')&&t[0].includes('个股')&&t[0].includes('地位'));
-const brief=dailyBrief({last,sections:byDate.get(date).sections,today:leaders,prior,plan:stockPlan,
+if(!stockPlan&&!approved?.brief&&!latest.includes('id="stock-pool"'))throw Error('未识别新复盘版式，保留现有首页并检查个股表。');
+const brief=(!stockPlan&&approved?.brief)||dailyBrief({last,sections:byDate.get(date).sections,today:leaders,prior,plan:stockPlan,
  expectations:latestTables.find(([h])=>h?.[0]==='标的'&&h[3]?.includes('转强确定'))});
 const sheets=JSON.parse(latest.match(/const sheets=(\[.*?\]);<\/script>/s)?.[1]||'[]');
+if(!sheets.length)for(const img of latest.matchAll(/<img\b[^>]*\bsrc="(\.\.\/assets\/review-images\/[^"]+)"/g))sheets.push({src:img[1]});
 for(const s of sheets)if(!fs.existsSync(path.join(repo,'pages',s.src)))throw Error(s.src);
 audit.coverage={sheets:sheets.length,stocks:stockPlan?.length-1,top:leaders,ladder:ladder.length,objective:market.length,history:byDate.size};
 if(audit.corrected.length){
@@ -157,4 +164,5 @@ if(JSON.stringify(JSON.parse(read('site-audit.json')))!==JSON.stringify(site)){
  put('site-audit.json',JSON.stringify(site,null,2));
 }
 put('index.html',read('templates/studio-home.html'));
+buildOldLeaders(basis,last);
 console.log(JSON.stringify({date,pages:reports.length,...audit.coverage,missing:audit.missing.length,corrected:audit.corrected}));

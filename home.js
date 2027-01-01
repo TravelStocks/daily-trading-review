@@ -57,7 +57,7 @@ leaders.forEach(({name,strength},i)=>{
 });
 if(!leaders.length)el('ranks').after(make('p','本期没有可核对的完整五强。'));
 el('rankNote').textContent=prior.length?'榜外：未进入上一交易日可核对的前 '+prior.length+' 名。':'上一交易日的收盘排名待核。';
-for(const [name,sector,height,volume] of ladder){
+for(const [name,sector,height,volume] of ladder.filter(row=>parseInt(row[2],10)>=3)){
  const link=make('a','');link.href=url(last,'#c13');link.append(make('strong',name),make('span',height),make('small',sector),make('p',volume));el('stocks').append(link);
 }
 const plot=document.querySelector('.plot'),svg=plot.querySelector('svg');
