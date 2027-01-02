@@ -9,7 +9,7 @@
   if(text!=null)el.textContent=text;
   return el;
  };
- const css=node('link');css.rel='stylesheet';css.href=new URL('old-leaders.css',document.currentScript.src);
+ const css=node('link');css.rel='stylesheet';css.href=new URL('old-leaders.css?v=2',document.currentScript.src);
  const num=n=>Number.isFinite(n)?n.toFixed(2):'待核';
  const time=t=>t?new Date(Date.parse(t)+28800000).toISOString().slice(11,16):'';
  const rank=(name,r,prev,complete)=>name+' '+(r?'#'+r+(prev&&prev!==r?(prev>r?' ↑':' ↓')+Math.abs(prev-r):''):complete?'榜外':'待核');
@@ -35,33 +35,102 @@
   for(const [cx,cy] of points)add('circle',{cx,cy,r:2.3,fill:'#0b6653'});
   return svg;
  }
- const columns=['个股 / 所属题材','双榜人气','前波高度 / 断板天数','上方异动空间','当前题材最有辨识度新个股','近 5 日走势 / 量能与承接','龙头类型 / 当前模式'];
+ const columns=['观察顺位','类型与识别信号','原题材持续性与轮动','量价与人气','当前题材最有辨识度新个股','上方异动空间'];
  const small=t=>node('small',t),bold=t=>node('strong',t);
+ const breadth=o=>o.points.map(p=>p.count??'缺').join(' → ');
+ const promotion=p=>p.base>0?p.promoted+'/'+p.base:p.base===0?'无样本':'待核';
+ const signed=n=>(n>0?'+':'')+num(n)+'%';
+ function verdict(data){
+  const all=[...data.rows,...data.long],top=all.filter(r=>data.leaders.includes(r.code));
+  const box=node('div',null,'verdict');
+  const heading=top.length?(top.length>1?'并列优先':'优先观察'):'暂不选首位';
+  const names=top.map(r=>r.name+(r.long?'（长期）':'')).join('、');
+  const label=wrap(small('综合顺位 · 近期与长期合排'),bold(heading+(names?'　'+names:'')));
+  const limit=data.kpl<10||data.total<20||data.gap||data.pending.length?'仅比较已核样本，资料未齐。':'';
+  const r=top[0],o=r?.evidence.original;
+  const next=all.filter(t=>t.priority===2);
+  const compare=next.length===1?next[0].name+'：'+next[0].reason+'，'+next[0].check+'。':'';
+  const reason=top.length===1?r.reason+'，'+(r.ratio==null?'量能待核':'成交量为前五日均量的 '+num(r.ratio)+' 倍')+'。'+
+   o.name+'涨停由 '+o.points.at(-2).count+' 只变为 '+o.today+' 只，'+r.check+'。':
+   top.length?top.map(t=>t.name+'：'+t.reason).join('；')+'。':'已核样本中，没有同时满足形态与题材条件的标的。';
+  box.append(label,wrap(node('span',reason),...(compare?[node('span',compare)]:[]),small(limit+'顺位比较的是信号证据，不是上涨概率。')));
+  return box;
+ }
+ function timeline(r){
+  const e=r.evidence,o=e.original,block=node('div',null,'timeline');
+  function line(label,values){
+   block.append(node('span',label));
+   for(const value of values)block.append(node('span',value??'待核'));
+  }
+  line('交易日',e.history.map(h=>h.date.slice(5).replace('-','/')));
+  line('原题材涨停',o.points.map(p=>p.count));
+  line('其他首板',o.points.map(p=>p.first));
+  line('其他连板',o.points.map(p=>p.continuing));
+  line('首板晋级',o.points.map(promotion));
+  line('原题材强度',o.points.map(p=>p.strength));
+  line('强度排名',o.points.map(p=>p.rank?'#'+p.rank:null));
+  if(e.current)line('现题材涨停',e.current.points.map(p=>p.count));
+  line('同花顺',e.history.map(h=>h.ths?'#'+h.ths:null));
+  line('开盘啦',e.history.map(h=>h.kpl?'#'+h.kpl:null));
+  line('个股涨跌',e.history.map(h=>signed(h.pct)));
+  line('日内低点',e.history.map(h=>num(h.low)));
+  line('收盘',r.trend.map(t=>num(t[0])));
+  line('较前五日量',e.history.map(h=>h.volumeRatio?num(h.volumeRatio)+'×':null));
+  return block;
+ }
+ function breakdown(r){
+  const e=r.evidence,o=e.original;
+  const out=node('div',null,'breakdown');
+  const right=node('div');
+  const line=(name,text)=>{const p=node('p');p.append(bold(name+'　'),document.createTextNode(text));right.append(p)};
+  const pass=o.pass?'达标，最近一次 '+o.lastHit.slice(5):o.pass===false?'未达标':'待核';
+  line('原题材',(o.name||'待核')+' · '+o.source.split(':')[0]+'。近三日单日三只门槛'+pass+'。'+
+   (o.lastSeen?'最近出现 '+o.lastSeen.slice(5)+'。':'')+(o.absent?'最近连续缺席 '+o.absent+' 日。':'')+
+   (o.full?'近三日有 '+o.refills+' 天出现其他首板。':'分组缺测，不跨日推断。'));
+  line('股与题材', (e.weakDays?'断板以来近五日内，原题材收窄 '+e.weakDays+' 次，'+(e.held?'个股低点均未下移。':'并非每次都守住前低。'):'近期分歧承接待核。')+
+    (e.response?e.response+'。':'')+(e.current?'当日涨停分组为'+r.theme+'，不替代原题材。':''));
+  line('价格与量能','断板日 '+r.entry+'。MA5 / MA10：'+num(r.ma5)+' / '+num(r.ma10)+'。'+
+    (e.upLows?'近三日低点抬高。':'')+(e.volumeRun?'近五日有连续两日高于各自前五日均量。':'')+
+    (r.bounds?'平台 '+num(r.bounds.low)+' 至 '+num(r.bounds.high)+'（'+r.bounds.from+' 至 '+r.bounds.to+'）。':'平台待核。')+
+    (r.previousReversal?'反包记录 '+r.previousReversal+'。':''));
+  line('反证与核验',(e.risk?e.risk+'。':'')+e.invalid+'，或原题材回流而个股未跟随，重新评估。核对主动性、后排晋级及其他方向分流。');
+  const list=node('details');list.append(node('summary','查看近三日原题材涨停名单'));
+  for(const p of o.points.slice(-3))list.append(node('p',p.date+'　'+(p.count===null?'待核':p.names.join('、')||'无')));
+  right.append(list);
+  out.append(timeline(r),right);
+  return out;
+ }
  function table(rows,data){
   const el=node('table'),thead=el.createTHead().insertRow(),body=el.createTBody();
   for(const label of columns){const th=node('th',label);th.scope='col';thead.append(th)}
   for(const r of rows){
-   const tr=body.insertRow();
+   const tr=body.insertRow(),e=r.evidence,o=e?.original;
    function cell(...items){
     const td=tr.insertCell();td.dataset.label=columns[td.cellIndex];td.append(wrap(...items));
    }
-   cell(bold(r.name),small(r.code),node('span',r.theme||'题材待核'),...(r.original&&r.original!==r.theme?[small('首波 '+r.original)]:[]));
-   cell(node('span',rank('同花顺',r.ths,r.prevThs,data.total===20)),node('span',rank('开盘啦',r.kpl,r.prevKpl,data.kpl===10)));
-   cell(bold(r.height+' 板'),small(r.peak.slice(5)+' 封板'),node('span',r.days?'断板后 '+r.days+' 日':'今日断板'),small(r.loss.days?'连跌 '+r.loss.days+' 日 '+num(r.loss.pct)+'%':'近五日无连跌'));
-   const distance=(label,n,k)=>node('span',label+' · '+(n===null?'待核':n<=0?'已达':num(n)),r.space.near===k?'near':'');
-   cell(distance('10日 100%',r.space.ten,10),distance('30日 200%',r.space.thirty,30),small((r.space.index||'指数待核')+' · 百分点'));
-   cell(bold(r.fresh.join('、')||'待核'),small(r.fresh.length>1?'同组并列前排':r.fresh.length?'同题材前排':'缺少同组新前排证据'));
-   cell(plot(r.trend),small(r.ratio==null?'量比待核':'前五日均量的 '+num(r.ratio)+' 倍'),small(r.ma5==null?'均线待核':r.trend.at(-1)[0]>=r.ma5?'守住五日线':'低于五日线'));
-   cell(bold(r.type),node('span',r.mode==='等待确认'&&r.type===r.mode?'模式未定':r.mode,r.mode==='等待确认'?'':'mode'));
+   const badge=node('span',r.priority?'#'+r.priority+' · '+e.level:e?.level||'旧版记录','badge'+(e?.tier<=1?' active':''));
+   cell(badge,bold(r.name),small(r.code+' · '+r.height+'板'),small(r.peak.slice(5)+' 末板'),small(r.days?'断板后 '+r.days+' 日':'今日断板'));
+   cell(bold(r.type),...(r.mode==='等待确认'?[]:[node('span',r.mode,'mode')]),node('span',r.reason),small('收盘 '+num(r.trend.at(-1)[0])+' 元'));
+   const theme=[bold(r.original||'首波待核')];
+   if(o){
+    theme.push(node('span',breadth(o),'breadth'),node('span',o.label+(e.response?' · '+e.response:'')),
+     small(o.full?'近三日出现 '+o.active+' 天 · '+(o.sustained?'每日 ≥3 只':o.pass?'单日达标':'未达标'):'三日覆盖待核'),
+     small('昨日首板晋级 '+promotion(o.points.at(-1))));
+    if(e.current)theme.push(small('现属 '+r.theme+' · '+(e.current.today??'待核')+' 只'));
+   }
+   cell(...theme);
+   cell(plot(r.trend),small(r.ratio==null?'量能待核':'前五日均量 × '+num(r.ratio)),
+    ...(e?[node('span',e.attention),small('近五日 '+e.hits+' 次前20')]:[]),
+    small(rank('同花顺',r.ths,r.prevThs,data.total===20)),small(rank('开盘啦',r.kpl,r.prevKpl,data.kpl===10)));
+   cell(bold(r.fresh.join('、')||'待核'),small(r.theme||'题材待核'),small(r.fresh.length>1?'同组并列前排':r.fresh.length?'同题材前排':'未核到新前排'));
+   const distance=(label,n,k)=>node('span',label+' · '+(n==null?'待核':n<=0?'已达':num(n)),r.space.near===k?'near':'');
+   cell(distance('10日 100%',r.space.ten,10),distance('30日 200%',r.space.thirty,30),small((r.space.index||'指数待核')+' · 百分点'),
+    small(r.loss.days?'连跌 '+r.loss.days+' 日 '+num(r.loss.pct)+'%':'近五日无连跌'));
    const note=body.insertRow();note.className='note';
    const td=note.insertCell();td.colSpan=columns.length;
    const details=node('details'),summary=node('summary');
-   summary.append(bold('核心判断'),document.createTextNode(r.reason+'。'+r.check+'。'));
-   const evidence=['断板日 '+r.entry,'近五日'+(r.loss.days?'最大连跌 '+r.loss.days+' 日，累计 '+num(r.loss.pct)+'%':'无连续两日收跌'),
-    '收盘 '+num(r.trend.at(-1)[0])+' 元','MA5 / MA10 '+num(r.ma5)+' / '+num(r.ma10),
-    r.bounds?'参考平台 '+num(r.bounds.low)+' 至 '+num(r.bounds.high)+' 元（'+r.bounds.from+' 至 '+r.bounds.to+'）':'平台边界待核',
-    r.previousReversal?'反包记录 '+r.previousReversal:''].filter(Boolean);
-   details.append(summary,node('p',evidence.join('　·　')),node('p','近五日收盘价 / 成交量（手）：'+r.trend.map(([p,v])=>num(p)+' / '+v.toLocaleString('zh-CN')).join('，')));
+   summary.append(bold('下一步'),document.createTextNode(r.check+(e?'　/　复核条件：'+e.invalid:'')),node('span','五日明细','expand'));
+   details.append(summary,e?breakdown(r):node('p',r.reason));
    td.append(details);
   }
   return el;
@@ -102,7 +171,7 @@
    }
   }
   buttons.forEach((b,i)=>{b.type='button';b.onclick=()=>show(i);tabs.append(b)});
-  title.append(tabs);show(0);
+  title.append(tabs);show(data.long.some(r=>data.leaders?.includes(r.code))&&!data.rows.some(r=>data.leaders?.includes(r.code))?1:0);
   const subtitle=node('div',null,'meta');
   const status=(label,n,max,t)=>node('span',label+' '+(n?n+'/'+max+(t?' · '+t:''):'待核'),n<max?'pending':'');
   subtitle.append(status('同花顺',data.total,20,time(data.thsTime)),status('开盘啦',data.kpl,10,data.kplTime?.slice(0,5)),
@@ -114,7 +183,14 @@
    node('p','长期档案 '+data.tracking+' 只。入选后，前波末板移出 30 日窗口即转长期观察，重回榜单、靠近或突破平台、题材回流时再展示。新前排须晚于老龙首波启动，按同题材板数优先，平级参考人气，排除自身。'),
    node('p','异动空间为截至当日各窗口内最大累计收盘偏离值距阈值的差额，深色为更近的一档。未模拟公告重置及特殊交易日处理，不代表还可上涨的幅度。'),
    node('p','日线与涨停池：工作台同日行情。题材：短线侠及市场雷达。开盘啦取 ReadHot 盘后转载，缺榜不推断未入榜。折线为收盘价，柱为成交量。候选仅供复盘，不代表交易信号。'));
-  container.append(title,subtitle,content,notes);
+  if(data.version===2){
+   notes.append(node('p','顺位：先看破位、回流未跟涨、连续低点下移和异动风险；有反证或缺关键数据不排名。再看放量触发、突破后守稳、题材跟随与新首板、低点承接和人气持续性。相同证据并列，只有等待触发的样本不选首位。'),
+    node('p','原题材数字是五个交易日的收盘涨停家数，按同口径涨停池、题材分组或标签去重。复合题材取并集，不等于单一分支。首板和连板补充均剔除自身。首板晋级为昨日同题材首板中今日仍属该题材且封二板的家数 / 昨日首板家数。强度和排名只用短线侠原值，未收录不填零。'),
+    node('p','近三日至少一天有三只涨停是数量门槛。看涨停家数收窄或低于三只后，恢复到至少三只且其他个股同步增加，一次记修复，两次记反复轮动。这是广度信号，不等于主升或资金流向。近五日同花顺前20至少三次且今日在列记持续，未核到不视作掉榜。量能比较前五日均量。'));
+  }
+  container.append(title,subtitle);
+  if(data.version===2&&(data.rows.length||data.long.length))container.append(verdict(data));
+  container.append(content,notes);
   root.replaceChildren(css,container);
   if(home)ladder(data);
  }
@@ -123,7 +199,7 @@
   fetch('../daily-trading-workbench/data/old-leaders.json',{cache:'no-cache',signal:AbortSignal.timeout(5000)})
    .then(r=>r.ok?r.json():null).then(d=>{
     if(d?.date>=initial.date&&Array.isArray(d.rows)&&Array.isArray(d.long)&&
-      (d.date>initial.date||d.total+d.kpl>initial.total+initial.kpl))render(d);
+      (d.date>initial.date||d.version===2&&d.total>=initial.total&&d.kpl>=initial.kpl&&JSON.stringify(d)!==JSON.stringify(initial)))render(d);
    }).catch(()=>{}); // Keep the dated, embedded snapshot offline.
  }
 })();

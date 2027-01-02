@@ -16,12 +16,29 @@ button[aria-pressed=true]{background:#075b49;color:white}
 table{border-spacing:0;border-collapse:separate;table-layout:fixed;width:100%;border:1px solid #dce4e0;border-radius:9px;overflow:hidden}
 th{background:#f1f6f4;color:#355449;font-size:14px;font-weight:600;vertical-align:middle}
 th,td{padding:13px 11px;overflow-wrap:anywhere}
-th:nth-child(1){width:13%}th:nth-child(2){width:12%}th:nth-child(3){width:12%}th:nth-child(4){width:16%}th:nth-child(5){width:15%}th:nth-child(6){width:16%}
+th:nth-child(1){width:14%}th:nth-child(2){width:19%}th:nth-child(3){width:20%}th:nth-child(4){width:16%}th:nth-child(5){width:15%}th:nth-child(6){width:16%}
 td{vertical-align:top;padding-top:18px;padding-bottom:8px}
 td:first-child,th:first-child{padding-left:18px}
-td div{display:grid;gap:4px;justify-items:start}
+td>div{display:grid;gap:4px;justify-items:start}
 td:first-child strong{font-size:18px}
-td:first-child small{margin-top:-5px}
+td:first-child small{line-height:1.4}
+.verdict{display:grid;grid-template-columns:minmax(220px,26%) 1fr;align-items:center;gap:16px 32px;padding:19px 24px;background:linear-gradient(110deg,#e7f4ee,#f7faf8);border-left:3px solid #0b7058;margin-bottom:16px;border-radius:0 8px 8px 0}
+.verdict>div{display:grid;gap:4px}
+.verdict strong{font-size:20px;color:#075b49}
+.badge{color:#725228;background:#fbf3e5;padding:2px 7px;border-radius:4px;font-size:13px;font-weight:600}
+.badge.active{background:#075b49;color:white}
+.breadth{font-weight:600;color:#075b49;word-spacing:1px}
+.expand{color:#075b49;float:right;margin-left:12px}
+.note summary{display:flow-root}
+.note summary::before{content:'+';color:#075b49}
+.note details[open]>summary::before{content:'−'}
+.breakdown{display:grid;grid-template-columns:1.2fr 1fr;gap:22px;padding-top:14px;align-items:start}
+.breakdown p:first-child{margin-top:0}
+.breakdown p strong{font-size:14px;color:#223e34}
+.timeline{display:grid;grid-template-columns:1.5fr repeat(5,minmax(0,1fr));background:#f6f9f7;border-radius:6px;overflow:hidden}
+.timeline span{padding:5px 2px;border-bottom:1px solid #e2eae6;text-align:center;font-size:13px;line-height:1.5}
+.timeline span:nth-child(6n+1){color:#51675c}
+.timeline span:nth-child(-n+6),.timeline span:nth-child(6n){font-weight:650;color:#075b49;background:#e9f3ee}
 strong{font-weight:650}
 .near{font-weight:650;color:#075b49}
 .mode{font-size:14px;background:#e5f4ed;color:#075b49;padding:2px 8px;border-radius:4px}
@@ -39,6 +56,7 @@ p{margin:8px 0;line-height:1.8}
 .tracked>div{display:grid;gap:6px;padding:16px;border:1px solid #dce4e0;border-radius:8px}
 .tracked span{color:#075b49;font-size:14px}
 @container (max-width:1080px){
+ .breakdown{grid-template-columns:1fr}
  table,tbody,tr{display:block}thead{display:none}
  tr:not(.note){display:grid;grid-template-columns:repeat(3,1fr);padding:16px 18px;gap:16px}
  tr:not(.note) td,tr:not(.note) td:first-child{display:block;padding:0}
@@ -47,20 +65,29 @@ p{margin:8px 0;line-height:1.8}
  .note td{display:block}
 }
 @container (max-width:660px){
+ .verdict{grid-template-columns:1fr;padding:16px;gap:8px}
+ .verdict strong{font-size:18px}
+ .timeline{grid-template-columns:72px repeat(5,minmax(48px,1fr));overflow-x:auto}
+ .timeline span{font-size:12px;white-space:nowrap}
+ .timeline span:nth-child(6n+1){position:sticky;left:0;background:#ebf3ef}
+ .breakdown{grid-template-columns:minmax(0,1fr)}
+ .expand{display:block;float:none;margin:4px 0 0 12px}
  .sheet{padding:24px 0;font-size:14px}
  h2,h3{font-size:22px}
  .heading{gap:6px 12px}
  .tabs{margin-left:0}
  .meta,.date,small,.rules{font-size:13px}
  tr:not(.note){grid-template-columns:1fr 1fr;padding:14px;gap:14px 10px}
- td:nth-child(5){grid-column:1/-1}
- td:nth-child(5) div,td:first-child div{display:flex;align-items:baseline;gap:4px 8px;flex-wrap:wrap}
- td:nth-child(5)::before{margin-bottom:3px}
+ td:nth-child(3){grid-column:1/-1}
+ td:nth-child(3) div{display:flex;align-items:baseline;gap:4px 8px;flex-wrap:wrap}
+ td:nth-child(4){grid-row:3/5}
+ td:nth-child(3)::before{margin-bottom:3px}
  .note td{padding:0 14px}
  .note details{font-size:14px}
  .note p{overflow-wrap:anywhere}
 }
 @container (max-width:310px){
  tr:not(.note){grid-template-columns:1fr}
+ td:nth-child(4){grid-row:auto}
 }
 @media print{.tabs{display:none}.note details>p{display:block}tr{break-inside:avoid}}

@@ -14,7 +14,7 @@ function block(snapshot,detail){
  const {archive,...data}=snapshot;
  return tag('<section class="ol-watch" id="old-leaders" aria-label="老龙头观察"'+(detail?'':' data-latest')+'>'+
   '<script type="application/json">'+safe(data)+'</script></section>'+
-  '<link rel="stylesheet" href="'+prefix+'old-leaders.css"><script defer src="'+prefix+'old-leaders.js"></script>');
+  '<link rel="stylesheet" href="'+prefix+'old-leaders.css?v=2"><script defer src="'+prefix+'old-leaders.js?v=2"></script>');
 }
 
 export function buildOldLeaders(base,record){
